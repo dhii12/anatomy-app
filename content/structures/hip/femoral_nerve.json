@@ -1,0 +1,14 @@
+{
+  "id": "femoral_nerve",
+  "name": "Femoral Nerve",
+  "short_name": "Femoral Nerve",
+  "category": "nerve",
+  "color": "#facc15",
+  "summary": "Major anterior thigh nerve (L2\u2013L4) innervating the quadriceps, sartorius, and pectineus plus anterior thigh/medial leg sensation (saphenous branch).",
+  "sonographic_appearance": "Classic triangular or flattened oval hyperechoic 'honeycomb' structure composed of dark round nerve fascicles surrounded by bright echogenic epineurium.",
+  "how_to_find": "On short axis, look immediately LATERAL to the pulsatile femoral artery, resting directly on top of the iliopsoas muscle beneath the bright fascia iliaca.",
+  "clinical_pearls": [
+    "NAVEL mnemonic (Lateral \u2192 Medial): Nerve, Artery, Vein, Empty space, Lymphatics.",
+    "Remember the femoral nerve lies deep to fascia iliaca while the femoral artery and vein lie outside it in the femoral sheath."
+  ]
+}

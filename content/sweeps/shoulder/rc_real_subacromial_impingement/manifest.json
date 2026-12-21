@@ -1,0 +1,101 @@
+{
+  "id": "rc_real_subacromial_impingement",
+  "title": "Real clinical clip — dynamic subacromial impingement",
+  "short_label": "REAL · Subacromial Impingement (Dynamic)",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_supraspinatus",
+  "mode": "pathological",
+  "pathology_name": "Subacromial impingement (dynamic)",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 3.3,
+  "fps": 15,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.178,
+        "y": 0.258,
+        "z": 0.062
+      },
+      "normal": {
+        "x": 0.62,
+        "y": 0.56,
+        "z": 0.55
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.194,
+        "y": 0.265,
+        "z": 0.028
+      },
+      "normal": {
+        "x": 0.76,
+        "y": 0.57,
+        "z": 0.31
+      },
+      "t": 0.4
+    },
+    {
+      "point": {
+        "x": 0.198,
+        "y": 0.264,
+        "z": -0.008
+      },
+      "normal": {
+        "x": 0.82,
+        "y": 0.56,
+        "z": -0.1
+      },
+      "t": 0.75
+    },
+    {
+      "point": {
+        "x": 0.19,
+        "y": 0.256,
+        "z": -0.036
+      },
+      "normal": {
+        "x": 0.76,
+        "y": 0.51,
+        "z": -0.4
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Real emergency-department recording (Critical Ultrasound Journal 2013): transducer between the acromion and greater tuberosity while the arm is abducted.",
+  "teaching_prompt": "Watch the supraspinatus tendon and bursa as the greater tuberosity moves under the acromion. Look for bunching or pooling of the bursa and the tendon failing to glide smoothly under the acromion.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "REAL CLIP · PATHOLOGY · Dynamic Coronal-Oblique · orientation as recorded",
+    "start": "Clip Start",
+    "end": "Clip End"
+  },
+  "source_credit": {
+    "authors": "Riley DC, Kaufman M, Ward TM, Acevedo Y, Guerra R, Folorunsho A",
+    "article": "Emergency department diagnosis of supraspinatus tendon calcification and shoulder impingement syndrome using bedside ultrasonography",
+    "journal": "Critical Ultrasound Journal",
+    "year": 2013,
+    "pmcid": "PMC3675373",
+    "doi": "10.1186/2036-7902-5-2",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_file": "2036-7902-5-2-S2.mov",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3675373/",
+    "segment": "10.5s to 14.9s",
+    "depth_note": "3.3 cm as displayed on the source machine",
+    "modifications": "Trimmed to a label-free segment, cropped to the B-mode image (burned-in titles, text and machine UI removed), resampled to 60 greyscale frames and letterboxed to 640x480. No anatomy altered."
+  }
+}

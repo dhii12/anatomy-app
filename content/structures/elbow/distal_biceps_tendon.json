@@ -1,0 +1,13 @@
+{
+  "id": "distal_biceps_tendon",
+  "name": "Distal Biceps Brachii Tendon",
+  "short_name": "Distal Biceps Tendon",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Powerful forearm supinator & elbow flexor diving steeply through the cubital fossa to insert on the radial tuberosity.",
+  "sonographic_appearance": "Taut parallel bright fibrillar tendon obliquely descending to the radial tuberosity (prone to steep anisotropy unless heel-toed).",
+  "how_to_find": "Use the anterior/medial pronator window in full forearm supination, following the tendon deep alongside the brachial artery.",
+  "clinical_pearls": [
+    "Always heel-toe the distal end of the transducer to strike the diving tendon perpendicularly and avoid false tear artifacts."
+  ]
+}

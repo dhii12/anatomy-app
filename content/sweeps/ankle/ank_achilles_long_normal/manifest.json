@@ -1,0 +1,72 @@
+{
+  "id": "ank_achilles_long_normal",
+  "title": "Posterior Ankle \u2014 Achilles Tendon, Bursa & Kager's Fat Pad (Long Axis)",
+  "short_label": "Achilles Tendon \u00b7 Long Axis",
+  "region": "ankle",
+  "scan_window_id": "ankle_achilles",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.004,
+        "y": 0.082,
+        "z": -0.068
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.05,
+        "z": -0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.0,
+        "y": 0.03,
+        "z": -0.071
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.05,
+        "z": -0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": -0.022,
+        "z": -0.074
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.05,
+        "z": -0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Patient prone with foot hanging off edge in gentle dorsiflexion; place probe longitudinally from mid-Achilles down to the posterior calcaneal tuberosity.",
+  "teaching_prompt": "Trace the uniform bright parallel Achilles Tendon arching onto the calcaneus, spotting the tiny dark Retrocalcaneal Bursa wedge and mottled Kager's Fat Pad deep to it.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (CALF) \u25c0 \u25b6 DIST (CALCANEUS) \u00b7 Achilles Long Axis",
+    "start": "Medial Margin",
+    "end": "Lateral Margin"
+  }
+}

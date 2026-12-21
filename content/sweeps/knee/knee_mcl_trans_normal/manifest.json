@@ -1,0 +1,72 @@
+{
+  "id": "knee_mcl_trans_normal",
+  "title": "Medial Knee \u2014 MCL & Medial Femoral Condyle (Short Axis)",
+  "short_label": "MCL \u00b7 Short Axis",
+  "region": "knee",
+  "scan_window_id": "knee_mcl",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.056,
+        "y": 0.042,
+        "z": 0.012
+      },
+      "normal": {
+        "x": 0.95,
+        "y": 0.02,
+        "z": 0.3
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.055,
+        "y": 0.0,
+        "z": 0.013
+      },
+      "normal": {
+        "x": 0.95,
+        "y": 0.02,
+        "z": 0.3
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.054,
+        "y": -0.042,
+        "z": 0.014
+      },
+      "normal": {
+        "x": 0.95,
+        "y": 0.02,
+        "z": 0.3
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 transversely across the medial femoral condyle and glide distally across the joint line to trace the full anteroposterior width of the MCL.",
+  "teaching_prompt": "Inspect the thin taut curved MCL band hugging the convex medial condyle cortex cleanly without periligamentous fluid.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "ANT \u25c0 \u25b6 POST \u00b7 Medial Collateral Ligament Short Axis",
+    "start": "Proximal Femoral Origin",
+    "end": "Distal Tibial Insertion"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "pectineus_muscle",
+  "name": "Pectineus Muscle",
+  "short_name": "Pectineus",
+  "category": "muscle",
+  "color": "#fb923c",
+  "summary": "Quadrangular anterior medial hip flexor and adductor forming the medial floor of the femoral triangle.",
+  "sonographic_appearance": "Homogeneous hypoechoic skeletal muscle with linear echogenic perimysial septa.",
+  "how_to_find": "Immediately deep to the femoral artery and femoral vein, medial to the iliopsoas muscle.",
+  "clinical_pearls": [
+    "Separates the superficial femoral vessels from the deeper obturator externus and superior pubic ramus."
+  ]
+}

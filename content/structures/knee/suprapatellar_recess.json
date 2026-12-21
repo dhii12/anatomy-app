@@ -1,0 +1,13 @@
+{
+  "id": "suprapatellar_recess",
+  "name": "Suprapatellar Recess & Fat Pads",
+  "short_name": "Suprapatellar Recess",
+  "category": "bursa",
+  "color": "#38bdf8",
+  "summary": "Main superior synovial recess of the knee joint tucked between the suprapatellar and prefemoral fat pads.",
+  "sonographic_appearance": "Whisper-thin (< 2 mm) dark slit separating the echogenic suprapatellar fat pad (above) from the prefemoral fat pad (below).",
+  "how_to_find": "Deep to the distal quadriceps tendon immediately superior to the patella over the distal femoral shaft.",
+  "clinical_pearls": [
+    "Even small knee joint effusions (> 3 mm) distend this recess first, especially when squeezing the lateral parapatellar gutter."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "iliopsoas_muscle",
+  "name": "Iliopsoas Muscle",
+  "short_name": "Iliopsoas",
+  "category": "muscle",
+  "color": "#f87171",
+  "summary": "Primary hip flexor formed by the confluence of psoas major and iliacus passing beneath the inguinal ligament across the anterior hip joint toward the lesser trochanter.",
+  "sonographic_appearance": "Broad hypoechoic muscular belly cradling the bright, densely fibrillar iliopsoas tendon medially/posteriorly.",
+  "how_to_find": "Directly deep to sartorius and the femoral nerve, resting immediately superficial to the anterior hip capsule and femoral head.",
+  "clinical_pearls": [
+    "The iliopsoas bursa sits deep to this musculotendinous unit and communicates with the hip joint in ~15% of adults."
+  ]
+}

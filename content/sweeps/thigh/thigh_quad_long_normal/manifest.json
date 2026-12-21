@@ -1,0 +1,86 @@
+{
+  "id": "thigh_quad_long_normal",
+  "title": "Anterior Thigh & Quadriceps \u2014 Long Axis (50% \u2192 30% Real Scan)",
+  "short_label": "REAL \u00b7 Quadriceps Long Axis",
+  "region": "thigh",
+  "scan_window_id": "thigh_rectus_femoris",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 4.4,
+  "fps": 15,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.092,
+        "y": -0.195,
+        "z": 0.086
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.09,
+        "y": -0.265,
+        "z": 0.08
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.088,
+        "y": -0.335,
+        "z": 0.07
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.03,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Align the linear transducer longitudinally along the anterior thigh axis (probe marker cranial / screen-left) and slide from mid-thigh (50% femur) distally toward ~10 cm above the patella (30% femur). Keep the probe perpendicular to the bright deep aponeurosis to avoid anisotropy.",
+  "teaching_prompt": "Observe classic pennate quadriceps fascicles coursing obliquely between the superficial fascia lata and the bright deep intermuscular aponeurosis, thinning cleanly as you sweep distally toward the quadriceps tendon over M. vastus intermedius.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (CRAN) \u25c0 \u25b6 DIST (PATELLA) \u00b7 Anterior Thigh Long Axis (90\u00b0)",
+    "start": "Mid-Thigh (50% Femur)",
+    "end": "Distal Thigh (30% \u00b7 ~10 cm above Patella)"
+  },
+  "source_credit": {
+    "authors": "Sarto F, Franchi MV, McPhee JS, Stashuk DW, Paganini M, Monti E, Rossi M, Sirago G, Zampieri S, Narici MV",
+    "article": "NeuAge_YOUNG: Longitudinal and Extended-Field-of-View Quadriceps Ultrasound Dataset in Healthy Young Adults",
+    "journal": "J Cachexia Sarcopenia Muscle (2024;15(5):1797-1810) / OSF bf8ut",
+    "year": 2024,
+    "pmcid": "PMC11446718",
+    "doi": "10.17605/OSF.IO/BF8UT",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://osf.io/bf8ut/",
+    "source_file": "NeuAge_Young_Images/NAY_5/timepoint1/ANON_48, ANON_50, ANON_51.tiff",
+    "depth_note": "Esaote MyLab 70 (7.5 MHz 47mm linear array), 4.4 cm depth",
+    "modifications": "Cropped Esaote scanner chrome/annotations strictly to B-mode field (x=248..730, y=114..586), optical-flow interpolated to 60 frames at 640x480 greyscale with interactive layer polygons."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "acj_capsule",
+  "name": "Superior Acromioclavicular Ligament & Capsule",
+  "short_name": "ACJ Capsule",
+  "category": "ligament",
+  "color": "#38bdf8",
+  "summary": "Fibrous superior stabilizing ligament and joint capsule bridging the distal clavicle and acromion.",
+  "sonographic_appearance": "Crisp flat taut hyperechoic fibrillar band spanning smoothly over the narrow central V-shaped hypoechoic AC joint cleft.",
+  "how_to_find": "Directly superficial to the bony joint cleft between distal clavicle (left) and acromion (right).",
+  "clinical_pearls": [
+    "Superior capsular bulging > 3 mm above the cortical line suggests AC joint effusion, synovitis, or early OA.",
+    "Compare side-to-side during dynamic cross-body adduction to assess ACJ instability."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "toe_mortons_trans_normal",
+  "title": "Plantar Forefoot \u2014 Intermetatarsal Webspace / Morton Zone (Short Axis)",
+  "short_label": "Morton Webspace \u00b7 Short Axis",
+  "region": "toes",
+  "scan_window_id": "toes_mortons",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.2,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.018,
+        "y": -0.022,
+        "z": 0.006
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.004,
+        "y": -0.022,
+        "z": 0.006
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.026,
+        "y": -0.022,
+        "z": 0.006
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Span two adjacent metatarsal heads transversely on the plantar forefoot (2nd\u20133rd or 3rd\u20134th webspace) and apply gentle lateral forefoot squeeze (sonographic Mulder maneuver).",
+  "teaching_prompt": "Inspect the uniform echogenic intermetatarsal webspace framed between the two convex metatarsal heads: the normal Interdigital Nerve measures < 3 mm with zero plantar herniation.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "MED MT HEAD \u25c0 \u25b6 LAT MT HEAD \u00b7 Intermetatarsal Webspace Short Axis",
+    "start": "Proximal Webspace",
+    "end": "Distal Toe Web"
+  }
+}

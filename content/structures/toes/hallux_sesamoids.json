@@ -1,0 +1,13 @@
+{
+  "id": "hallux_sesamoids",
+  "name": "Medial & Lateral Hallux Sesamoids + Intersesamoid Ligament",
+  "short_name": "Hallux Sesamoids",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "summary": "Twin ossicles embedded inside the flexor hallucis brevis tendons beneath the 1st metatarsal head, linked by the intersesamoid ligament.",
+  "sonographic_appearance": "Two symmetric bright convex bony domes casting deep pitch-black shadows side-by-side in short axis, joined by a bright taut central ligament.",
+  "how_to_find": "Plantar 1st MTP head in transverse short axis and medial sagittal long axis.",
+  "clinical_pearls": [
+    "Smooth rounded cortices in bipartite sesamoids distinguish them from sharp cortical steps and surrounding edema in acute stress fractures."
+  ]
+}

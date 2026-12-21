@@ -1,0 +1,13 @@
+{
+  "id": "knee_skin_subcut",
+  "name": "Skin & Subcutaneous Tissue",
+  "short_name": "Skin & Subcutis",
+  "category": "soft_tissue",
+  "color": "#94a3b8",
+  "summary": "Anterior, medial, or posterior dermal and subcutaneous adipose envelope of the knee.",
+  "sonographic_appearance": "Thin bright epidermal line above dark lobulated subcutaneous fat with horizontal fibrous septa.",
+  "how_to_find": "Topmost layer directly beneath the transducer footprint.",
+  "clinical_pearls": [
+    "Look for subcutaneous fluid over the anterior patella in prepatellar bursitis ('housemaid's knee')."
+  ]
+}

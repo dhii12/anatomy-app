@@ -1,0 +1,72 @@
+{
+  "id": "elb_cft_trans_normal",
+  "title": "Medial Elbow \u2014 Common Flexor Tendon (Short Axis)",
+  "short_label": "Common Flexor \u00b7 Short Axis",
+  "region": "elbow",
+  "scan_window_id": "elbow_medial_cft",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.05,
+        "y": 0.026,
+        "z": 0.016
+      },
+      "normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": 0.38
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.049,
+        "y": 0.0,
+        "z": 0.014
+      },
+      "normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": 0.38
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.048,
+        "y": -0.026,
+        "z": 0.012
+      },
+      "normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": 0.38
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 transversely over the medial epicondyle and sweep proximodistally to rule out partial deep interstitial flexor tears.",
+  "teaching_prompt": "Highlight Common Flexor Tendon to inspect its compact oval speckled cross-section directly atop the smooth convex medial epicondyle.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "ANT \u25c0 \u25b6 POST \u00b7 Common Flexor Short Axis",
+    "start": "Proximal Epicondyle",
+    "end": "Distal Flexor Origin"
+  }
+}

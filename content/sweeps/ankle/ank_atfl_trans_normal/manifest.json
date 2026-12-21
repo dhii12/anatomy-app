@@ -1,0 +1,72 @@
+{
+  "id": "ank_atfl_trans_normal",
+  "title": "Lateral Ankle \u2014 Anterior Talofibular Ligament (ATFL, Short Axis)",
+  "short_label": "ATFL Ligament \u00b7 Short Axis",
+  "region": "ankle",
+  "scan_window_id": "ankle_lateral_atfl",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.8,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.045,
+        "y": 0.016,
+        "z": 0.014
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.05,
+        "z": 0.47
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.0445,
+        "y": 0.001,
+        "z": 0.019
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.05,
+        "z": 0.47
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.044,
+        "y": -0.014,
+        "z": 0.024
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.05,
+        "z": 0.47
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 perpendicularly across the mid-substance of the ATFL to evaluate both superior and inferior fascicles in short axis over the lateral talar dome.",
+  "teaching_prompt": "Highlight ATFL Ligament to confirm its compact uniform oval fibrillar cross-section directly above the smooth convex talar cortex.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "SUP \u25c0 \u25b6 INF \u00b7 ATFL Short Axis",
+    "start": "Fibular Attachment",
+    "end": "Talar Attachment"
+  }
+}

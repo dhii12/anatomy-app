@@ -1,0 +1,13 @@
+{
+  "id": "wrist_skin_subcut",
+  "name": "Skin & Subcutaneous Tissue",
+  "short_name": "Skin & Subcutis",
+  "category": "soft_tissue",
+  "color": "#94a3b8",
+  "summary": "Thin volar/dorsal dermal and subcutaneous layer overlying the carpal tunnel and extensor compartments.",
+  "sonographic_appearance": "Thin bright epidermal line above compact hypoechoic adipose with fine fibrous septa.",
+  "how_to_find": "Topmost 2\u20134 mm immediately beneath the transducer footprint.",
+  "clinical_pearls": [
+    "Use generous acoustic gel over bony prominences (pisiform, Lister's tubercle) to avoid edge dropout."
+  ]
+}

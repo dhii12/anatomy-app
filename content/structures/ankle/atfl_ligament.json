@@ -1,0 +1,24 @@
+{
+  "id": "atfl_ligament",
+  "name": "Anterior talofibular ligament (ATFL)",
+  "region": "ankle",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "appears_in": [
+    "ank_atfl_long_normal"
+  ],
+  "how_to_find": "Straight, taut fibrillar band spanning directly between the lateral malleolus and lateral talar neck.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "symptoms_suggesting_involvement": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

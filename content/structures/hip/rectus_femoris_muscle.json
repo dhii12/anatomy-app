@@ -1,0 +1,13 @@
+{
+  "id": "rectus_femoris_muscle",
+  "name": "Rectus Femoris Muscle",
+  "short_name": "Rectus Femoris",
+  "category": "muscle",
+  "color": "#f472b6",
+  "summary": "Anterior quadriceps head arising via direct (AIIS) and reflected (superior acetabular rim) tendons, crossing both hip and knee joints.",
+  "sonographic_appearance": "Pennate hypoechoic muscle fibers arranged around a bright central intramuscular aponeurosis distally along the anterior femoral neck.",
+  "how_to_find": "In long-axis anterior hip view, forms the superficial caudal/distal muscle belly gliding over the anterior hip capsule and femoral neck.",
+  "clinical_pearls": [
+    "Common site of proximal myotendinous strain ('bull's-eye' central tendon injury) in kicking athletes."
+  ]
+}

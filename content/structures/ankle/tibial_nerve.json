@@ -1,0 +1,24 @@
+{
+  "id": "tibial_nerve",
+  "name": "Tibial nerve",
+  "region": "ankle",
+  "category": "nerve",
+  "color": "#eab308",
+  "appears_in": [
+    "ank_tarsal_trans_normal"
+  ],
+  "how_to_find": "Honeycomb fascicular nerve immediately posterior to the posterior tibial vessels inside the tarsal tunnel.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "symptoms_suggesting_involvement": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

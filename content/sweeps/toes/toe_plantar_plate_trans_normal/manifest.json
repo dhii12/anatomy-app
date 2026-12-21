@@ -1,0 +1,72 @@
+{
+  "id": "toe_plantar_plate_trans_normal",
+  "title": "Plantar 2nd MTP \u2014 Plantar Plate & FDL Tendon (Short Axis)",
+  "short_label": "2nd MTP Plantar Plate \u00b7 Short Axis",
+  "region": "toes",
+  "scan_window_id": "toes_plantar_plate",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.022,
+        "y": -0.022,
+        "z": -0.004
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.06
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.003,
+        "y": -0.022,
+        "z": -0.004
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.06
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.028,
+        "y": -0.022,
+        "z": -0.004
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.06
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 transversely directly beneath the 2nd metatarsal head and glide distally across the phalangeal attachment to rule out eccentric medial/lateral plate tears.",
+  "teaching_prompt": "Inspect the symmetric crescent echogenic Plantar Plate cradling the convex 2nd metatarsal head directly underneath the central oval FDL tendon.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "MED \u25c0 \u25b6 LAT \u00b7 2nd MTP Plantar Plate Short Axis",
+    "start": "Metatarsal Head",
+    "end": "Proximal Phalanx Base"
+  }
+}

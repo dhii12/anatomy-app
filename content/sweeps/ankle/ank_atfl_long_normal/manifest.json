@@ -1,0 +1,72 @@
+{
+  "id": "ank_atfl_long_normal",
+  "title": "Lateral Ankle \u2014 Anterior Talofibular Ligament (ATFL, Long Axis)",
+  "short_label": "ATFL Ligament \u00b7 Long Axis",
+  "region": "ankle",
+  "scan_window_id": "ankle_lateral_atfl",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.8,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.045,
+        "y": 0.016,
+        "z": 0.014
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.05,
+        "z": 0.47
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.0445,
+        "y": 0.001,
+        "z": 0.019
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.05,
+        "z": 0.47
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.044,
+        "y": -0.014,
+        "z": 0.024
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.05,
+        "z": 0.47
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place transducer obliquely-transverse (nearly parallel to sole) bridging the anterior distal tip of the lateral malleolus (left) straight across to the lateral talar neck (right).",
+  "teaching_prompt": "Inspect the crisp straight horizontal fibrillar ATFL Ligament bridging tautly between the lateral malleolus and talus (gently invert ankle dynamically to test laxity).",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "POST (FIBULA) \u25c0 \u25b6 ANT (TALUS) \u00b7 ATFL Long Axis",
+    "start": "Superior Fascicle",
+    "end": "Inferior Fascicle"
+  }
+}

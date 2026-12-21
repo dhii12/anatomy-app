@@ -1,0 +1,13 @@
+{
+  "id": "plantar_fascia",
+  "name": "Plantar Fascia (Plantar Aponeurosis)",
+  "short_name": "Plantar Fascia",
+  "category": "ligament",
+  "color": "#14b8a6",
+  "summary": "Dense longitudinal fibrous band supporting the medial longitudinal arch from the medial calcaneal tubercle to the toes.",
+  "sonographic_appearance": "Crisp uniform taut bright parallel fibrillar band (< 4.0 mm thick at calcaneal origin) deep to the thick plantar heel fat pad.",
+  "how_to_find": "Sagittal longitudinal plane over the medial plantar heel arising directly off the bright sloping calcaneal tubercle.",
+  "clinical_pearls": [
+    "Thickness > 4.0 mm with loss of fibrillar echogenicity and perifascial edema is diagnostic of plantar fasciopathy."
+  ]
+}

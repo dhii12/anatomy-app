@@ -1,0 +1,13 @@
+{
+  "id": "toe_extensor_tendons",
+  "name": "Dorsal EHL / EDL Extensor Tendons & MTP Capsule",
+  "short_name": "Extensor Tendon (EHL/EDL)",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Extensor hallucis longus and extensor digitorum longus tendon slips crossing the dorsal MTP joints.",
+  "sonographic_appearance": "Sleek superficial bright parallel fibrillar band gliding directly beneath dorsal skin over the flat dorsal MTP capsule.",
+  "how_to_find": "Dorsal 1st and 2nd MTP joints in sagittal long axis and transverse short axis.",
+  "clinical_pearls": [
+    "Dorsal joint capsule distension with cortical osteophytes at the 1st MTP is typical of hallux rigidus or gouty synovitis."
+  ]
+}

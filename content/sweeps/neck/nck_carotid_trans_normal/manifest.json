@@ -1,0 +1,86 @@
+{
+  "id": "nck_carotid_trans_normal",
+  "title": "Real clinical scan — Common Carotid Artery, IJV & Vagus Nerve (Short Axis)",
+  "short_label": "REAL · Carotid & IJV Short Axis",
+  "region": "neck",
+  "scan_window_id": "neck_carotid",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.042,
+        "y": 0.048,
+        "z": 0.022
+      },
+      "normal": {
+        "x": -0.78,
+        "y": 0.04,
+        "z": 0.62
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.045,
+        "y": 0.012,
+        "z": 0.026
+      },
+      "normal": {
+        "x": -0.78,
+        "y": 0.04,
+        "z": 0.62
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.048,
+        "y": -0.024,
+        "z": 0.03
+      },
+      "normal": {
+        "x": -0.78,
+        "y": 0.04,
+        "z": 0.62
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Real Mindray L13-3s linear scan (Momot 2022, Mendeley Data CC BY 4.0): place transducer transversely on the lateral neck deep to sternocleidomastoid (SCM) and glide cranial ↔ caudal along the carotid sheath.",
+  "teaching_prompt": "Hover or click Common Carotid Artery to highlight its pixel-exact ground-truth lumen contour (CC BY 4.0 mask). Notice the collapsible elliptical Internal Jugular Vein anterolaterally and homogeneous thyroid lobe medially.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "REAL SCAN · MED (THYROID) ◀ ▶ LAT (IJV) · Neck Carotid Sheath Short Axis",
+    "start": "Inferior Neck",
+    "end": "Mid-Carotid"
+  },
+  "source_credit": {
+    "authors": "Momot A",
+    "article": "Common Carotid Artery Ultrasound Images (Mindray UMT-500Plus, L13-3s linear probe)",
+    "journal": "Mendeley Data (v1)",
+    "year": 2022,
+    "pmcid": "DOI:10.17632/d4xt63mgjm.1",
+    "doi": "10.17632/d4xt63mgjm.1",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_file": "202201121748100022VAS_slice_1420..2680.png",
+    "url": "https://data.mendeley.com/datasets/d4xt63mgjm/1",
+    "depth_note": "Mindray UMT-500Plus L13-3s linear probe, ~3.5 cm depth",
+    "modifications": "Selected 15 consecutive healthy transverse carotid frames + ground-truth CCA lumen masks from series 202201121748100022VAS, cropped to 4:3 B-mode field (640x480), optical-flow interpolated to 48 greyscale WebP frames with exact mask-derived CCA overlays."
+  }
+}

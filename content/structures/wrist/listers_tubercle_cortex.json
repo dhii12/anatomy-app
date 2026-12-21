@@ -1,0 +1,13 @@
+{
+  "id": "listers_tubercle_cortex",
+  "name": "Dorsal Radius & Lister's Tubercle",
+  "short_name": "Lister's Tubercle",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "summary": "Sharp dorsal osseous pulley peak on the distal radius separating extensor compartments II and III.",
+  "sonographic_appearance": "Unmistakable sharp peaked bright white bony ridge projecting superficially off the dorsal distal radius cortex.",
+  "how_to_find": "Center of the dorsal distal radius in transverse short axis \u2014 the master anatomical lighthouse of the dorsal wrist!",
+  "clinical_pearls": [
+    "ECRL & ECRB (Compartment II) sit immediately radial (left) of Lister's tubercle; EPL (Compartment III) sits directly ulnar (right)."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "talus_cortex",
+  "name": "Lateral talar neck cortex",
+  "region": "ankle",
+  "category": "bone",
+  "color": "#cbd5e1",
+  "appears_in": [
+    "ank_atfl_long_normal"
+  ],
+  "how_to_find": "Bright curved bony cortex on the right/anterior side receiving the talar insertion of the ATFL.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "symptoms_suggesting_involvement": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

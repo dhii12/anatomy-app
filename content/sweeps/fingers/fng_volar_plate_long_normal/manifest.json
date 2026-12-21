@@ -1,0 +1,72 @@
+{
+  "id": "fng_volar_plate_long_normal",
+  "title": "Palmar PIP Joint \u2014 Volar Plate & Flexor Tendons (Long Axis)",
+  "short_label": "PIP Volar Plate \u00b7 Long Axis",
+  "region": "fingers",
+  "scan_window_id": "fingers_volar_plate",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.6,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.004,
+        "y": -0.02,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.024,
+        "y": -0.019,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.044,
+        "y": -0.018,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Center the 18 MHz probe longitudinally over the palmar PIP joint crease; apply gentle passive hyperextension to tension the volar plate and check its distal phalangeal attachment.",
+  "teaching_prompt": "Hover Volar Plate to highlight the crisp homogeneous echogenic wedge spanning cleanly across the dark PIP joint cleft directly deep to the FDS/FDP tendons.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX PHALANX \u25c0 \u25b6 MID PHALANX \u00b7 Palmar PIP Long Axis",
+    "start": "Radial PIP Margin",
+    "end": "Ulnar PIP Margin"
+  }
+}

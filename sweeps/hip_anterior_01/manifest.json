@@ -1,0 +1,29 @@
+{
+  "id": "hip_anterior_01",
+  "region": "hip",
+  "view": "Hip - anterior",
+  "orientation": "longitudinal",
+  "sweepDirection": "medial-to-lateral",
+  "frameCount": 0,
+  "fps": 30,
+  "frames": null,
+  "crop": null,
+  "probeTrack": {
+    "mesh": "hip_skin",
+    "points": [
+      [0.032, 0.068, 0.095],
+      [-0.008, 0.068, 0.100],
+      [-0.048, 0.068, 0.092]
+    ],
+    "longAxis": [-0.18, -0.98, 0.0],
+    "t0": 0.0,
+    "t1": 1.0,
+    "startLabel": "Medial (femoral vessels / iliopsoas)",
+    "endLabel": "Lateral (anterior hip joint / rectus)"
+  },
+  "labelTrack": null,
+  "presets": [],
+  "source": null,
+  "status": "placeholder_awaiting_derek_scan",
+  "placeholderNote": "Awaiting a continuous normal anterior hip cine sweep (Derek's own recording or an approved CC BY / CC0 source)."
+}

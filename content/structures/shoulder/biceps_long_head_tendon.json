@@ -1,0 +1,22 @@
+{
+  "id": "biceps_long_head_tendon",
+  "name": "Biceps long head tendon",
+  "region": "shoulder",
+  "category": "tendon",
+  "color": "#a855f7",
+  "appears_in": [
+    "rc_supraspinatus_trans_normal",
+    "rc_biceps_trans_normal",
+    "rc_biceps_long_normal"
+  ],
+  "how_to_find": "Compact bright oval tendon nestled in the U-shaped bicipital groove on transverse (or anterior rotator interval), and a parallel fibrillar ribbon on longitudinal.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": ["PLACEHOLDER — Derek to confirm"],
+  "symptoms_suggesting_involvement": ["PLACEHOLDER — Derek to confirm"],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

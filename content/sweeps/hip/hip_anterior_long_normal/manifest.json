@@ -1,0 +1,72 @@
+{
+  "id": "hip_anterior_long_normal",
+  "title": "Anterior Hip \u2014 Long Axis (Femoral Head, Neck & Capsule)",
+  "short_label": "Anterior Hip \u00b7 Long Axis",
+  "region": "hip",
+  "scan_window_id": "hip_anterior_joint",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 5.5,
+  "fps": 15,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.115,
+        "y": -0.015,
+        "z": 0.086
+      },
+      "normal": {
+        "x": -0.18,
+        "y": 0.05,
+        "z": 0.98
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.095,
+        "y": -0.02,
+        "z": 0.088
+      },
+      "normal": {
+        "x": -0.1,
+        "y": 0.05,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.075,
+        "y": -0.025,
+        "z": 0.086
+      },
+      "normal": {
+        "x": -0.02,
+        "y": 0.05,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate transducer obliquely along the long axis of the femoral neck (~15\u201320\u00b0 superomedial to inferolateral). Visualize the acetabular rim, solid triangular labrum, convex femoral head, anterior joint capsule / iliofemoral ligament, and normal concave anterior joint recess.",
+  "teaching_prompt": "Follow the echogenic anterior joint capsule from the acetabular labrum across the femoral head down into the concave neck recess (effusions bulge this capsule convexly anteriorly).",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "CRAN (ACETABULUM) \u25c0 \u25b6 CAUD (NECK) \u00b7 Anterior Hip Long Axis",
+    "start": "Lateral Neck",
+    "end": "Medial Neck"
+  }
+}

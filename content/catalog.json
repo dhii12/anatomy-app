@@ -1,0 +1,295 @@
+{
+  "version": "1.0.0",
+  "default_region": "shoulder",
+  "regions": [
+    {
+      "id": "shoulder",
+      "label": "Shoulder \u2014 Rotator Cuff, Biceps & ACJ",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "rc_real_supraspinatus_trans_normal",
+      "sweeps": [
+        "rc_real_supraspinatus_trans_normal",
+        "rc_real_supraspinatus_long_normal",
+        "rc_real_supraspinatus_calcific_long",
+        "rc_real_subacromial_impingement",
+        "rc_biceps_trans_normal",
+        "rc_biceps_long_normal",
+        "rc_subscapularis_long_normal",
+        "rc_subscapularis_trans_normal",
+        "rc_infraspinatus_long_normal",
+        "rc_infraspinatus_trans_normal",
+        "rc_acj_long_normal",
+        "rc_acj_trans_normal",
+        "rc_supraspinatus_trans_normal",
+        "rc_supraspinatus_long_normal",
+        "rc_supraspinatus_trans_tear",
+        "rc_supraspinatus_trans_calcific",
+        "rc_supraspinatus_trans_bursitis"
+      ],
+      "structures": [
+        "acj_capsule",
+        "acromion_clavicle_coracoid",
+        "axillary_vessels",
+        "biceps_long_head_tendon",
+        "bicipital_groove_cortex",
+        "calcific_tendinosis_focus",
+        "cephalic_vein",
+        "deltoid_muscle",
+        "glenohumeral_labrum",
+        "humeral_head_cortex",
+        "infraspinatus_tendon",
+        "sasd_bursa",
+        "sasd_bursitis_effusion",
+        "shoulder_nerves",
+        "skin_subcut",
+        "subscapularis_tendon",
+        "supraspinatus_full_tear",
+        "supraspinatus_tendon"
+      ]
+    },
+    {
+      "id": "elbow",
+      "label": "Elbow \u2014 CET, Cubital, CFT, Biceps & Triceps",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "elb_cet_long_normal",
+      "sweeps": [
+        "elb_cet_long_normal",
+        "elb_cet_trans_normal",
+        "elb_ulnar_trans_normal",
+        "elb_ulnar_long_normal",
+        "elb_cft_long_normal",
+        "elb_cft_trans_normal",
+        "elb_biceps_long_normal",
+        "elb_biceps_trans_normal",
+        "elb_triceps_long_normal",
+        "elb_triceps_trans_normal"
+      ],
+      "structures": [
+        "brachial_artery",
+        "common_extensor_tendon",
+        "common_flexor_tendon",
+        "cubital_retinaculum",
+        "distal_biceps_tendon",
+        "distal_triceps_tendon",
+        "elbow_skin_subcut",
+        "lateral_epicondyle_cortex",
+        "medial_epicondyle_cortex",
+        "medial_ucl",
+        "olecranon_cortex",
+        "posterior_fat_pad",
+        "radial_collateral_ligament",
+        "radial_head_cortex",
+        "ulnar_nerve"
+      ]
+    },
+    {
+      "id": "wrist",
+      "label": "Wrist \u2014 Carpal Tunnel, Extensors & Radial Artery",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "wri_ct_trans_normal",
+      "sweeps": [
+        "wri_ct_trans_normal",
+        "wri_ct_long_normal",
+        "wri_flex_long_normal",
+        "wri_ext_trans_normal",
+        "wri_ext_long_normal",
+        "wri_rad_trans_normal",
+        "wri_rad_long_normal"
+      ],
+      "structures": [
+        "carpal_bone_cortex",
+        "dorsal_extensor_tendons",
+        "flexor_retinaculum",
+        "listers_tubercle_cortex",
+        "median_nerve",
+        "radial_artery",
+        "volar_flexor_tendons",
+        "wrist_skin_subcut"
+      ]
+    },
+    {
+      "id": "fingers",
+      "label": "Fingers \u2014 Pulleys, Volar Plate, Hood & Digital NV",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "fng_flexor_long_normal",
+      "sweeps": [
+        "fng_flexor_long_normal",
+        "fng_flexor_trans_normal",
+        "fng_volar_plate_long_normal",
+        "fng_volar_plate_trans_normal",
+        "fng_extensor_long_normal",
+        "fng_extensor_trans_normal",
+        "fng_nv_trans_normal",
+        "fng_nv_long_normal"
+      ],
+      "structures": [
+        "a1_annular_pulley",
+        "dorsal_extensor_hood",
+        "finger_flexor_tendons",
+        "finger_skin_subcut",
+        "palmar_digital_nv",
+        "phalanx_metacarpal_cortex",
+        "pip_volar_plate"
+      ]
+    },
+    {
+      "id": "hip",
+      "label": "Hip \u2014 Anterior Joint, Femoral Vessels & Gluteus Medius",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "hip_anterior_trans_normal",
+      "sweeps": [
+        "hip_anterior_trans_normal",
+        "hip_anterior_long_normal",
+        "hip_fem_long_normal",
+        "hip_glut_long_normal",
+        "hip_glut_trans_normal"
+      ],
+      "structures": [
+        "acetabular_labrum",
+        "anterior_hip_capsule",
+        "femoral_artery",
+        "femoral_head_neck_cortex",
+        "femoral_nerve",
+        "femoral_vein",
+        "gluteus_medius_tendon",
+        "gluteus_minimus_tendon",
+        "greater_trochanter_cortex",
+        "hip_skin_subcut",
+        "iliopsoas_muscle",
+        "iliopsoas_tendon",
+        "iliotibial_band",
+        "pectineus_muscle",
+        "rectus_femoris_muscle",
+        "sartorius_muscle"
+      ]
+    },
+    {
+      "id": "thigh",
+      "label": "Anterior Thigh \u2014 Quadriceps (Real Scans)",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "thigh_rf_trans_normal",
+      "sweeps": [
+        "thigh_rf_trans_normal",
+        "thigh_quad_panoramic_trans",
+        "thigh_quad_long_normal",
+        "thigh_quad_cine_long_normal"
+      ],
+      "structures": [
+        "femur_cortex",
+        "quadriceps_aponeurosis",
+        "rectus_femoris_muscle",
+        "thigh_skin_subcut",
+        "vastus_intermedius_muscle",
+        "vastus_lateralis_muscle",
+        "vastus_medialis_muscle"
+      ]
+    },
+    {
+      "id": "knee",
+      "label": "Knee \u2014 Quad, Patellar, MCL/Meniscus & Popliteal",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "knee_quad_long_normal",
+      "sweeps": [
+        "knee_quad_long_normal",
+        "knee_quad_trans_normal",
+        "knee_pat_long_normal",
+        "knee_pat_trans_normal",
+        "knee_mcl_long_normal",
+        "knee_mcl_trans_normal",
+        "knee_pop_trans_normal",
+        "knee_pop_long_normal"
+      ],
+      "structures": [
+        "knee_bone_cortex",
+        "knee_mcl",
+        "knee_skin_subcut",
+        "medial_meniscus",
+        "patellar_tendon",
+        "popliteal_tibial_nerve",
+        "popliteal_vessels",
+        "quadriceps_tendon",
+        "suprapatellar_recess"
+      ]
+    },
+    {
+      "id": "ankle",
+      "label": "Ankle \u2014 Achilles, ATFL, Tarsal Tunnel & Plantar Fascia",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "ank_achilles_long_normal",
+      "sweeps": [
+        "ank_achilles_long_normal",
+        "ank_achilles_trans_normal",
+        "ank_atfl_long_normal",
+        "ank_atfl_trans_normal",
+        "ank_tarsal_trans_normal",
+        "ank_tarsal_long_normal",
+        "ank_plantar_long_normal",
+        "ank_plantar_trans_normal"
+      ],
+      "structures": [
+        "achilles_tendon",
+        "ankle_skin_subcut",
+        "atfl_ligament",
+        "calcaneus_cortex",
+        "fdl_tendon",
+        "heel_fat_pad",
+        "kagers_fat_pad",
+        "lateral_malleolus_cortex",
+        "medial_malleolus_cortex",
+        "plantar_fascia",
+        "posterior_tibial_vessels",
+        "retrocalcaneal_bursa",
+        "talus_cortex",
+        "tibial_nerve",
+        "tibialis_posterior_tendon"
+      ]
+    },
+    {
+      "id": "toes",
+      "label": "Toes \u2014 Plantar Plate, Sesamoids, Morton's & Dorsal MTP",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "toe_plantar_plate_long_normal",
+      "sweeps": [
+        "toe_plantar_plate_long_normal",
+        "toe_plantar_plate_trans_normal",
+        "toe_sesamoid_trans_normal",
+        "toe_sesamoid_long_normal",
+        "toe_mortons_trans_normal",
+        "toe_mortons_long_normal",
+        "toe_extensor_long_normal",
+        "toe_extensor_trans_normal"
+      ],
+      "structures": [
+        "hallux_sesamoids",
+        "interdigital_nerve_webspace",
+        "metatarsal_phalanx_cortex",
+        "mtp_plantar_plate",
+        "toe_extensor_tendons",
+        "toe_flexor_tendons",
+        "toe_skin_subcut"
+      ]
+    },
+    {
+      "id": "neck",
+      "label": "Neck \u2014 Carotid Sheath (Real) & Brachial Plexus",
+      "system": "Musculoskeletal",
+      "default_sweep_id": "nck_carotid_trans_normal",
+      "sweeps": [
+        "nck_carotid_trans_normal",
+        "nck_carotid_long_normal",
+        "nck_plexus_trans_normal",
+        "nck_plexus_long_normal"
+      ],
+      "structures": [
+        "common_carotid_artery",
+        "internal_jugular_vein",
+        "interscalene_plexus",
+        "neck_skin_subcut",
+        "scalene_muscles",
+        "scm_muscle",
+        "thyroid_lobe",
+        "vagus_nerve"
+      ]
+    }
+  ]
+}

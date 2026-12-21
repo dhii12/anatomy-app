@@ -1,0 +1,72 @@
+{
+  "id": "wri_rad_trans_normal",
+  "title": "Volar-Radial Wrist \u2014 Radial Artery & FCR Tendon (Short Axis)",
+  "short_label": "Radial Artery \u00b7 Short Axis",
+  "region": "wrist",
+  "scan_window_id": "wrist_radial_artery",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.2,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.028,
+        "y": -0.052,
+        "z": 0.022
+      },
+      "normal": {
+        "x": 0.42,
+        "y": 0.04,
+        "z": 0.9
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.027,
+        "y": -0.028,
+        "z": 0.022
+      },
+      "normal": {
+        "x": 0.42,
+        "y": 0.04,
+        "z": 0.9
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.026,
+        "y": -0.004,
+        "z": 0.022
+      },
+      "normal": {
+        "x": 0.42,
+        "y": 0.04,
+        "z": 0.9
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place transducer lightly (zero compression!) transversely over the radial pulse groove just proximal to the wrist crease.",
+  "teaching_prompt": "Identify the crisp round pulsatile anechoic Radial Artery with tiny flanking veins (left-of-center) paired beside the bright oval FCR tendon (right-of-center) over the flat volar radius.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "RAD (ARTERY) \u25c0 \u25b6 ULN (FCR TENDON) \u00b7 Volar-Radial Short Axis",
+    "start": "Proximal Forearm",
+    "end": "Distal Wrist Crease"
+  }
+}

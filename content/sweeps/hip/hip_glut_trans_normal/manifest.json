@@ -1,0 +1,72 @@
+{
+  "id": "hip_glut_trans_normal",
+  "title": "Lateral Hip \u2014 Greater Trochanter Facets & Gluteus Medius/Minimus (Short Axis)",
+  "short_label": "Gluteus Medius \u00b7 Short Axis",
+  "region": "hip",
+  "scan_window_id": "hip_gluteus_medius",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 5.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.098,
+        "y": 0.062,
+        "z": -0.012
+      },
+      "normal": {
+        "x": -0.96,
+        "y": 0.12,
+        "z": 0.24
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.098,
+        "y": 0.019,
+        "z": 0.003
+      },
+      "normal": {
+        "x": -0.96,
+        "y": 0.12,
+        "z": 0.24
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.098,
+        "y": -0.024,
+        "z": 0.018
+      },
+      "normal": {
+        "x": -0.96,
+        "y": 0.12,
+        "z": 0.24
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Orient transducer transversely over the lateral hip and glide cranial \u2194 caudal to locate the iconic peaked 'roof' apex of the greater trochanter separating anterior and lateral facets.",
+  "teaching_prompt": "Use the bright peaked bony apex as your lighthouse: Gluteus Minimus drapes the anterior facet (left) while Gluteus Medius drapes the broad lateral facet (right) deep to the ITB.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "ANT (G. MINIMUS) \u25c0 \u25b6 POST (G. MEDIUS) \u00b7 Trochanter Short Axis",
+    "start": "Proximal Trochanter",
+    "end": "Distal Trochanter"
+  }
+}

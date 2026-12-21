@@ -1,0 +1,192 @@
+{
+  "disclaimer": "For education only — not for clinical diagnosis or patient care. All bundled ultrasound sweeps use either verified commercially permissible open-access clinical datasets (CC BY 4.0 / CC BY 3.0 / CC BY 2.0 / CC0) or original Patch & Pixel illustrative 12–18 MHz B-mode educational simulations.",
+  "entries": [
+    {
+      "id": "z_anatomy_full_body",
+      "title": "Full-Body Layered 3D Human Anatomy Systems (2,914 meshes across 7 systems)",
+      "asset_type": "3d_model",
+      "author": "BodyParts3D (\u00a9 The Database Center for Life Science, Mitsuhashi et al. 2009) \u2192 Z-Anatomy \u2192 Web GLB system export by Dr. Murat Altun",
+      "licence": "CC BY-SA 4.0 / CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+      "notes": "Isolated strictly in assets-3d-models/z-anatomy-full-body/ separately from application code. Z-Anatomy derived meshes licensed under CC BY-SA 4.0 International; upstream BodyParts3D 4.0 dataset licensed under CC BY 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). Includes 2,914 meshes across 7 systems powering both Full-Body Explorer and Regional Part Breakdown."
+    },
+    {
+      "id": "human_atlas_inspiration",
+      "title": "Human Atlas (thehumanatlas.app) \u2014 UI Layout & 2D Shelf-Packed Parts-Grid Explode Reference",
+      "asset_type": "code_reference",
+      "author": "ashemag (Human Atlas open-source project)",
+      "licence": "MIT License",
+      "licence_url": "https://opensource.org/licenses/MIT",
+      "source_url": "https://github.com/ashemag/human-atlas",
+      "notes": "Referenced for calm light-gallery floating-card layout and shelf-packed 2D parts-grid explosion layout concept (explosion-layout.ts). Original BodyParts3D 4.0 dataset credited under CC BY 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html)."
+    },
+    {
+      "id": "makehuman_torso_v1",
+      "title": "3D Full-Body Male & Female Surface Skin, Layered Hair, Eyebrows, Eyelashes & High-Poly Eyes (MakeHuman System Assets)",
+      "asset_type": "3d_model",
+      "author": "MakeHuman Team / Data Collection AB (morphed, muscle-proxy bound & hierarchical-SLERP pose-aligned by Patch & Pixel)",
+      "licence": "CC0 1.0 Universal (Public Domain)",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.makehumancommunity.org/assetpacks.html",
+      "notes": "Isolated in assets-3d-models/makehuman-skin-hair/ and assets-3d-models/makehuman-torso/ separately from application code. Uses official MakeHuman CC0 hm08 base mesh, male_muscle_13290 & female_muscle_13442 muscle-topology proxies, young_lightskinned_male & young_lightskinned_female photographic skin diffuses (with derived micro-pore normal & roughness maps), short02 & ponytail01 layered hair cards, eyebrow001 & eyebrow004, eyelashes01, and high-poly brown eyes."
+    },
+    {
+      "id": "nlm_visible_human_fullbody",
+      "title": "Head-to-Toe Clinical CT & Full-Color Anatomical Cadaver Cross-Sections (Visible Human Project)",
+      "asset_type": "ct_volume",
+      "author": "Courtesy of the U.S. National Library of Medicine (NIH) & University of Colorado Health Sciences Center (Center for Human Simulation), distributed via NCI Imaging Data Commons & NLM LHNCBC",
+      "licence": "U.S. NLM Terms & Conditions (Open Access, 2019)",
+      "licence_url": "https://www.nlm.nih.gov/databases/download/terms_and_conditions.html",
+      "source_url": "https://www.nlm.nih.gov/research/visible/getting_data.html",
+      "notes": "Courtesy of the U.S. National Library of Medicine. The U.S. National Library of Medicine (NLM/NIH) does not endorse Patch & Pixel or this application. Bundled CT (vhp_fullbody_ct.niigz) and cryosection cadaver (vhp_fullbody_cryo.rgbz) volumes are downsampled and processed interactive derivatives created for educational display and do not necessarily reflect the most current, complete, or diagnostic-grade data available from NLM. Isolated strictly in assets-ct-volumes/nlm-visible-human/."
+    },
+    {
+      "id": "totalsegmentator_v2",
+      "title": "Voxel-Accurate Whole-Body CT Anatomical Segmentation Labels (TotalSegmentator v2)",
+      "asset_type": "ct_volume",
+      "author": "Jakob Wasserthal et al., University Hospital Basel (TotalSegmentator v2, Radiology: Artificial Intelligence 2023)",
+      "licence": "Apache License 2.0",
+      "licence_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "source_url": "https://github.com/wasserth/TotalSegmentator",
+      "notes": "Open-source Apache 2.0 whole-body CT segmentation model used to generate voxel-aligned anatomical structure masks (bones, organs, vessels, muscles, CNS) directly on the NIH Visible Human CT volume (vhp_fullbody_labels.segz). Royalty-free commercial and educational use permitted."
+    },
+    {
+      "id": "synthetic_sweeps_v1",
+      "title": "Original Photorealistic 12\u201318 MHz Illustrative Ultrasound Cinesweeps (All 10 Regions)",
+      "asset_type": "ultrasound_sweep",
+      "author": "Patch & Pixel (original AI-keyframed high-frequency B-mode educational simulations)",
+      "licence": "Original project work \u2014 All Rights Reserved (Patch & Pixel)",
+      "notes": "Covers dual-plane (Long & Trans) illustrative sweeps across Shoulder (ACJ, Infraspinatus Trans, Supraspinatus normal/pathology), Elbow, Wrist, Fingers, Hip, Knee, Ankle, Toes, and Neck (Carotid Long, Brachial Plexus). 100% original Patch & Pixel work \u2014 zero non-commercial, CC BY-NC, CC BY-SA, or copyrighted third-party ultrasound frames are copied or shipped. Uses the exact same manifest/frame/label-track schema as real clinical sweeps so Derek's own de-identified clinical cineclips can be swapped in anytime."
+    },
+    {
+      "id": "essr_shoulder_guidelines",
+      "title": "ESSR Musculoskeletal Ultrasound Technical Guidelines (I. Shoulder)",
+      "asset_type": "clinical_reference",
+      "author": "Carlo Martinoli et al. (European Society of Musculoskeletal Radiology), Insights into Imaging (2010)",
+      "licence": "Open-Access Clinical Guideline (Reference & Calibration Study Only)",
+      "licence_url": "https://doi.org/10.1007/s13244-010-0032-9",
+      "source_url": "https://www.essr.org/content-essr/uploads/2016/10/shoulder.pdf",
+      "notes": "Referenced for standard transducer placement, Modified Crass positioning, and anatomical plane definitions."
+    },
+    {
+      "id": "zitek_wjem_pmc12591634",
+      "title": "Real Clinical Shoulder Ultrasound \u2014 Normal Supraspinatus Tendon (Long Axis)",
+      "asset_type": "ultrasound_sweep",
+      "author": "Zitek T, Farrow RA 2nd, Shalaby M, Puebla D, Sanoja A, Lopez E (2025), Western Journal of Emergency Medicine (PMC12591634)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12591634/",
+      "notes": "Clean, homogeneous normal longitudinal supraspinatus 'bird's beak' tendon scan derived from Figure 2b (wjem-26-1431-g002.jpg) under CC BY 4.0 (commercial use permitted with attribution). Cropped to clean B-mode field (640\u00d7480 greyscale) with interactive structure highlight polygons."
+    },
+    {
+      "id": "corvino_hip_pmc13256531",
+      "title": "Anterior Hip Musculoskeletal Ultrasound Reference (Short & Long Axis)",
+      "asset_type": "clinical_reference",
+      "author": "Corvino A, Tagliati C, Ricci V, Corvino F, Tafuri D, Catalano O (2026), Diagnostics (PMC13256531) & Ruiz Santiago et al. (Wikimedia Commons, CC BY 4.0)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256531/",
+      "notes": "Open-access CC BY 4.0 clinical sonoanatomy references studied for authentic Anterior Hip Short-Axis (femoral artery, femoral vein, femoral nerve, iliopsoas, sartorius, pectineus, femoral head) and Long-Axis (acetabular labrum, femoral head & neck, anterior joint capsule / iliofemoral ligament, iliopsoas) B-mode synthesis and interactive teal structure overlays."
+    },
+    {
+      "id": "selame_cureus_pmc8553233",
+      "title": "Real Clinical Shoulder Ultrasound Clips \u2014 Supraspinatus, Biceps Long Head, Subscapularis & Infraspinatus (6 Sweeps)",
+      "asset_type": "ultrasound_sweep",
+      "author": "Selame LAJ, Matsas B, Krauss B, Goldsmith AJ, Shokoohi H (2021), Cureus (PMC8553233)",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8553233/",
+      "notes": "Six real clinical shoulder ultrasound sweeps (rc_real_supraspinatus_trans_normal, rc_biceps_trans_normal, rc_biceps_long_normal, rc_subscapularis_long_normal, rc_subscapularis_trans_normal, rc_infraspinatus_long_normal) derived from supplementary video cureus-0013-00000018354-i01.mp4 under CC BY 3.0 (commercial use permitted with attribution). Modifications: trimmed strictly to label-free B-mode segments, cropped to clean ultrasound field, resampled to greyscale 640\u00d7480 WebP/PNG cinesweeps with calibrated interactive structure highlights."
+    },
+    {
+      "id": "riley_cuj_pmc3675373",
+      "title": "Real Clinical Shoulder Pathology Clips \u2014 Supraspinatus Calcification & Dynamic Subacromial Impingement",
+      "asset_type": "ultrasound_sweep",
+      "author": "Riley DC, Kaufman M, Ward TM, Acevedo Y, Guerra R, Folorunsho A (2013), Critical Ultrasound Journal (PMC3675373)",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3675373/",
+      "notes": "Real clinical pathology clips (rc_real_supraspinatus_calcific_long & rc_real_subacromial_impingement) derived from supplementary videos 2036-7902-5-2-S1.mov and 2036-7902-5-2-S2.mov under CC BY 2.0 (commercial use permitted with attribution). Modifications: trimmed past opening title/label frames, cropped to B-mode image, resampled to 60 greyscale frames at 640\u00d7480; no anatomy altered."
+    },
+    {
+      "id": "haggstrom_biceps_cc0",
+      "title": "Normal Biceps / Anterior Shoulder Ultrasound Reference",
+      "asset_type": "clinical_reference",
+      "author": "Mikael H\u00e4ggstr\u00f6m, M.D. (Wikimedia Commons)",
+      "licence": "CC0 1.0 Universal (Public Domain)",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Ultrasound_of_the_shoulder",
+      "notes": "Studied as a visual reference for subcutaneous/fascial texture and linear-array depth rolloff. Zero third-party pixels copied."
+    },
+    {
+      "id": "rotator_cuff_pathology_refs",
+      "title": "Rotator Cuff Tear & Adhesive Capsulitis Ultrasound Clinical Literature",
+      "asset_type": "clinical_reference",
+      "author": "Arrillaga et al. (2025, Healthcare, PMC11765451) & Itou et al. (2026, Cureus, PMC13792849)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11765451/",
+      "notes": "Studied for clinical sonographic criteria of full-thickness/PASTA rotator cuff tears, calcific tendinopathy, SASD bursitis, and coracohumeral ligament thickening in adhesive capsulitis."
+    },
+    {
+      "id": "fysono_supraspinatus_calibration",
+      "title": "Ultrasound Demonstration \u2014 Supraspinatus Tendon (Long & Short Axis, GE 12L 0\u20134 cm)",
+      "asset_type": "clinical_reference",
+      "author": "Fysono | MSK Ultrasound | Niek Vink Msc. (YouTube)",
+      "licence": "Standard YouTube Licence (Visual Proportion Calibration Study Only \u2014 Zero Frames Copied)",
+      "licence_url": "https://www.youtube.com/t/terms",
+      "source_url": "https://www.youtube.com/watch?v=ebfvBopv-ig",
+      "notes": "Studied strictly as a clinical sonoanatomy proportion reference (0\u20134 cm depth ratios, compact upward ski-slope greater tuberosity enthesis, sleek deltoid/subcutis thickness, uniform short-axis 'bicycle tire' arch, and inline horizontally oval anterior biceps tendon). Zero video frames or third-party pixels are copied or shipped."
+    },
+    {
+      "id": "umud_quadriceps_ccby4",
+      "title": "Real Clinical Anterior Thigh Ultrasound — M. rectus femoris Transverse Scans (UMUD Benchmark RF ACSA v0.1.0)",
+      "asset_type": "ultrasound_sweep",
+      "author": "Ritsche P, Cronin NJ, Seynnes O, Krähenbühl P, Sarto F, Santini F (UMUD Data Repository, OSF xbawc)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://osf.io/xbawc/",
+      "notes": "Real Siemens Acuson Juniper 12L3 (THI 8.4 MHz linear array) transverse anterior thigh B-mode scans (rf_img_15.tif, rf_img_19.tif) powering thigh_rf_trans_normal under CC BY 4.0 (commercial use permitted with attribution). Scanner UI and depth ticks cropped strictly to the clean B-mode field, converted to 640×480 greyscale WebP, and interpolated mid-to-distal with interactive structure overlays."
+    },
+    {
+      "id": "tichter_riley_quadriceps_ccby2",
+      "title": "Real Clinical Normal Quadriceps Ultrasound Cine — Longitudinal Sweep (Critical Ultrasound Journal 5:3)",
+      "asset_type": "ultrasound_sweep",
+      "author": "Tichter A, Riley DC (2013), Critical Ultrasound Journal 5:3 (PMC3598820, DOI: 10.1186/2036-7902-5-3, Additional File 1)",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3598820/",
+      "notes": "Real uninterrupted 9-second bedside longitudinal ultrasound clip of normal anterior thigh / quadriceps muscle (2036-7902-5-3-S1.mov/.ogv, healthy control limb) powering Real Cine thigh_quad_long_01 (180 real frames at native 30 fps, uniform 434×376 B-mode crop with zero rescaling or interpolation) under CC BY 2.0 (commercial use permitted with attribution). Opening 3.0 s title card trimmed and scanner chrome/scale cropped."
+    },
+    {
+      "id": "neuage_young_quadriceps_ccby4",
+      "title": "Real Clinical Anterior Thigh Ultrasound \u2014 Panoramic Quadriceps (70%\u219250%\u219230%) & Longitudinal Sweep (NeuAge_YOUNG)",
+      "asset_type": "ultrasound_sweep",
+      "author": "Sarto F, Franchi MV, McPhee JS, Stashuk DW, Paganini M, Monti E, Rossi M, Sirago G, Zampieri S, Narici MV (2024), J Cachexia Sarcopenia Muscle (PMC11446718 / OSF bf8ut)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://osf.io/bf8ut/",
+      "notes": "Real Esaote MyLab 70 (7.5 MHz 47mm linear array) healthy young-adult quadriceps EFOV transverse (CSA70/50/30, thigh_quad_panoramic_trans) and longitudinal (SNAP50/30, thigh_quad_long_normal) B-mode scans from Subject NAY_5 under CC BY 4.0 (commercial use permitted with attribution). Scanner chrome stripped, oriented anterior-up, optical-flow interpolated to 60 frames at 640\u00d7480 greyscale with interactive four-head quadriceps overlays."
+    },
+    {
+      "id": "momot_carotid_mendeley_ccby4",
+      "title": "Real Clinical Neck Ultrasound \u2014 Common Carotid Artery, IJV & Vagus Nerve with Ground-Truth Masks (Short Axis)",
+      "asset_type": "ultrasound_sweep",
+      "author": "Agata Momot (2022), Mendeley Data (v1, Mindray UMT-500Plus L13-3s linear probe)",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://data.mendeley.com/datasets/d4xt63mgjm/1",
+      "notes": "Real Mindray L13-3s transverse neck carotid sheath scan sequence (nck_carotid_trans_normal) and pixel-exact ground-truth CCA lumen segmentation masks from DOI: 10.17632/d4xt63mgjm.1, API-verified CC BY 4.0 (commercial use permitted with attribution). Cropped to clean 4:3 B-mode field (640\u00d7480), optical-flow interpolated to 48 greyscale WebP frames with exact mask-derived CCA contour highlights."
+    },
+    {
+      "id": "lucide_icons",
+      "title": "Lucide UI Icons",
+      "asset_type": "icon_set",
+      "author": "Lucide Contributors",
+      "licence": "ISC Licence",
+      "licence_url": "https://lucide.dev/license",
+      "source_url": "https://lucide.dev"
+    }
+  ]
+}

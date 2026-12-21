@@ -1,0 +1,287 @@
+{
+  "region": "shoulder",
+  "windows": [
+    {
+      "id": "shoulder_supraspinatus",
+      "region": "shoulder",
+      "label": "Supraspinatus",
+      "anchor_point": {
+        "x": -0.1955,
+        "y": 0.0923,
+        "z": 0.0161
+      },
+      "surface_normal": {
+        "x": -0.5806,
+        "y": 0.6302,
+        "z": 0.5155
+      },
+      "snap_radius_m": 0.026,
+      "contact_radius_m": 0.055,
+      "footprint_size_m": {
+        "width": 0.042,
+        "height": 0.012
+      },
+      "available_sweeps": [
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "rc_real_supraspinatus_trans_normal"
+        },
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "rc_real_supraspinatus_long_normal"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "rc_supraspinatus_trans_normal"
+        },
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "rc_supraspinatus_long_normal"
+        },
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "pathological",
+          "sweep_id": "rc_real_supraspinatus_calcific_long",
+          "pathology_id": "calcific_tendinosis_real"
+        },
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "pathological",
+          "sweep_id": "rc_real_subacromial_impingement",
+          "pathology_id": "subacromial_impingement_real"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "pathological",
+          "sweep_id": "rc_supraspinatus_trans_tear",
+          "pathology_id": "full_thickness_tear"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "pathological",
+          "sweep_id": "rc_supraspinatus_trans_calcific",
+          "pathology_id": "calcific_tendinosis"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "pathological",
+          "sweep_id": "rc_supraspinatus_trans_bursitis",
+          "pathology_id": "sasd_bursitis"
+        }
+      ],
+      "camera_preset": {
+        "position": {
+          "x": -0.56,
+          "y": 0.22,
+          "z": 0.28
+        },
+        "target": {
+          "x": -0.17,
+          "y": 0.075,
+          "z": 0
+        }
+      }
+    },
+    {
+      "id": "shoulder_biceps",
+      "region": "shoulder",
+      "label": "Biceps Long Head (Real)",
+      "anchor_point": {
+        "x": -0.1997,
+        "y": 0.0471,
+        "z": 0.0183
+      },
+      "surface_normal": {
+        "x": -0.3221,
+        "y": -0.283,
+        "z": 0.9034
+      },
+      "snap_radius_m": 0.024,
+      "contact_radius_m": 0.052,
+      "footprint_size_m": {
+        "width": 0.04,
+        "height": 0.012
+      },
+      "available_sweeps": [
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "rc_biceps_trans_normal"
+        },
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "rc_biceps_long_normal"
+        }
+      ],
+      "camera_preset": {
+        "position": {
+          "x": -0.44,
+          "y": 0.12,
+          "z": 0.52
+        },
+        "target": {
+          "x": -0.18,
+          "y": 0.05,
+          "z": 0.02
+        }
+      }
+    },
+    {
+      "id": "shoulder_subscapularis",
+      "region": "shoulder",
+      "label": "Subscapularis (Real)",
+      "anchor_point": {
+        "x": -0.1398,
+        "y": 0.0511,
+        "z": 0.0469
+      },
+      "surface_normal": {
+        "x": -0.4418,
+        "y": -0.0314,
+        "z": 0.8966
+      },
+      "snap_radius_m": 0.024,
+      "contact_radius_m": 0.052,
+      "footprint_size_m": {
+        "width": 0.042,
+        "height": 0.012
+      },
+      "available_sweeps": [
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "rc_subscapularis_long_normal"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "rc_subscapularis_trans_normal"
+        }
+      ],
+      "camera_preset": {
+        "position": {
+          "x": -0.26,
+          "y": 0.12,
+          "z": 0.56
+        },
+        "target": {
+          "x": -0.14,
+          "y": 0.05,
+          "z": 0.02
+        }
+      }
+    },
+    {
+      "id": "shoulder_infraspinatus",
+      "region": "shoulder",
+      "label": "Infraspinatus (Real & Short)",
+      "anchor_point": {
+        "x": -0.1977,
+        "y": 0.0507,
+        "z": -0.0735
+      },
+      "surface_normal": {
+        "x": -0.3309,
+        "y": 0.0247,
+        "z": -0.9433
+      },
+      "snap_radius_m": 0.026,
+      "contact_radius_m": 0.055,
+      "footprint_size_m": {
+        "width": 0.042,
+        "height": 0.012
+      },
+      "available_sweeps": [
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "rc_infraspinatus_long_normal"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "rc_infraspinatus_trans_normal"
+        }
+      ],
+      "camera_preset": {
+        "position": {
+          "x": -0.46,
+          "y": 0.14,
+          "z": -0.52
+        },
+        "target": {
+          "x": -0.17,
+          "y": 0.05,
+          "z": -0.02
+        }
+      }
+    },
+    {
+      "id": "shoulder_acj",
+      "region": "shoulder",
+      "label": "AC Joint (Acromioclavicular)",
+      "anchor_point": {
+        "x": -0.175,
+        "y": 0.118,
+        "z": 0.002
+      },
+      "surface_normal": {
+        "x": -0.14,
+        "y": 0.98,
+        "z": 0.12
+      },
+      "snap_radius_m": 0.024,
+      "contact_radius_m": 0.05,
+      "footprint_size_m": {
+        "width": 0.038,
+        "height": 0.012
+      },
+      "available_sweeps": [
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "rc_acj_long_normal"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "rc_acj_trans_normal"
+        }
+      ],
+      "camera_preset": {
+        "position": {
+          "x": -0.26,
+          "y": 0.36,
+          "z": 0.42
+        },
+        "target": {
+          "x": -0.16,
+          "y": 0.1,
+          "z": 0.0
+        }
+      }
+    }
+  ]
+}

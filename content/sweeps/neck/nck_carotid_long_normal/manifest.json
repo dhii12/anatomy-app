@@ -1,0 +1,72 @@
+{
+  "id": "nck_carotid_long_normal",
+  "title": "Lateral Neck \u2014 Common Carotid Artery & Intima-Media (Long Axis)",
+  "short_label": "Carotid Artery \u00b7 Long Axis",
+  "region": "neck",
+  "scan_window_id": "neck_carotid",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.046,
+        "y": 0.056,
+        "z": 0.036
+      },
+      "normal": {
+        "x": -0.78,
+        "y": 0.04,
+        "z": 0.62
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.049,
+        "y": 0.014,
+        "z": 0.039
+      },
+      "normal": {
+        "x": -0.78,
+        "y": 0.04,
+        "z": 0.62
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.052,
+        "y": -0.028,
+        "z": 0.042
+      },
+      "normal": {
+        "x": -0.78,
+        "y": 0.04,
+        "z": 0.62
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate linear transducer 90\u00b0 longitudinally directly over the common carotid centerline beneath sternocleidomastoid until crisp anterior and posterior double-line intima-media walls appear.",
+  "teaching_prompt": "Inspect the crisp posterior-wall double-line Intima-Media Thickness (IMT < 0.9 mm) of the wide horizontal Common Carotid Artery coursing cleanly deep to SCM.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "CRANIAL \u25c0 \u25b6 CAUDAL \u00b7 Common Carotid Artery Long Axis",
+    "start": "Medial Wall",
+    "end": "Lateral Wall"
+  }
+}

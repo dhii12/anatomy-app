@@ -1,0 +1,13 @@
+{
+  "id": "mtp_plantar_plate",
+  "name": "2nd MTP Plantar Plate",
+  "short_name": "Plantar Plate",
+  "category": "ligament",
+  "color": "#06b6d4",
+  "summary": "Crucial plantar fibrocartilaginous stabilizer hugging the 2nd metatarsal head and anchoring onto the proximal phalanx base.",
+  "sonographic_appearance": "Smooth homogeneous echogenic curved band (long axis) or crescent pad (short axis) directly between the FDL tendon and metatarsal cartilage.",
+  "how_to_find": "Plantar 2nd MTP joint in sagittal long axis deep to FDL; dorsiflex the toe gently to tension the plate.",
+  "clinical_pearls": [
+    "Distal focal hypoechoic clefts at the phalangeal base with dynamic widening on toe dorsiflexion indicate a plantar plate tear."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "interscalene_plexus",
+  "name": "Interscalene Brachial Plexus (C5\u2013C7 Roots)",
+  "short_name": "Brachial Plexus (C5\u2013C7)",
+  "category": "nerve",
+  "color": "#eab308",
+  "summary": "C5, C6, and C7 cervical nerve roots stacked vertically in the interscalene groove between anterior and middle scalene muscles.",
+  "sonographic_appearance": "Iconic vertical 'traffic light / stoplight' stack of three crisp round dark hypoechoic roots with bright epineurial rims in short axis; parallel tubular trunks in long axis.",
+  "how_to_find": "Trace posteriorly from the carotid sheath under the lateral border of SCM until the anterior and middle scalene muscles flank the vertical root stack.",
+  "clinical_pearls": [
+    "Look for the C7 transverse process (posterior tubercle only, no anterior tubercle) as a classic bony level check.",
+    "Phrenic nerve courses superficially on the anterior belly of the anterior scalene muscle \u2014 always identify it before interscalene procedures."
+  ]
+}

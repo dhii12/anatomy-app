@@ -1,0 +1,29 @@
+{
+  "id": "femur_cortex",
+  "name": "Anterior Femoral Cortex",
+  "region": "thigh",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "appears_in": [
+    "thigh_rf_trans_normal",
+    "thigh_quad_panoramic_trans",
+    "thigh_quad_long_normal"
+  ],
+  "how_to_find": "Deepest bright white landmark at the base of the anterior thigh window: a crisp smooth convex arc on transverse views and a straight continuous hyperechoic line on longitudinal views.",
+  "us_appearance": "Intensely hyperechoic smooth cortical reflection with complete black posterior acoustic shadowing deep to the bone surface.",
+  "function": "Primary load-bearing diaphysis of the thigh serving as the broad origin of M. vastus intermedius and deep acoustic depth landmark.",
+  "common_pathologies": [
+    "Femoral shaft stress reaction / cortical irregularity",
+    "Periosteal elevation from deep contusion or myositis ossificans",
+    "Cortical step-off in occult fracture"
+  ],
+  "symptoms_suggesting_involvement": [
+    "Deep night pain or focal hop-test bone tenderness",
+    "Focal painful periosteal thickening after blunt trauma"
+  ],
+  "normal_measurements": "Smooth uninterrupted cortical line with zero periosteal stepping or overlying hyperemia on power Doppler.",
+  "scan_tips": "Always anchor the anterior femoral cortex in the lower third of the screen to confirm you are scanning true anterior midline thigh and not drifting too far medially or laterally.",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

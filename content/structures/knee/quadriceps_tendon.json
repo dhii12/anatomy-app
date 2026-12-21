@@ -1,0 +1,13 @@
+{
+  "id": "quadriceps_tendon",
+  "name": "Quadriceps Tendon (Trilaminar)",
+  "short_name": "Quadriceps Tendon",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Three-layered confluent extensor tendon (Rectus Femoris superficial, VL/VM middle, VI deep) inserting on the superior patellar pole.",
+  "sonographic_appearance": "Thick bright parallel fibrillar band showing subtle trilaminar striations in long axis; broad flat-oval cross-section in short axis.",
+  "how_to_find": "Place transducer longitudinally/transversely just proximal to the superior patellar pole with knee flexed 20\u201330\u00b0.",
+  "clinical_pearls": [
+    "Flexing the knee ~30\u00b0 pulls the quadriceps tendon taut, eliminating wavy anisotropy and pushing fluid into the suprapatellar pouch."
+  ]
+}

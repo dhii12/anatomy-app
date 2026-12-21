@@ -1,0 +1,13 @@
+{
+  "id": "finger_skin_subcut",
+  "name": "Palmar / Dorsal Digital Skin & Subcutis",
+  "short_name": "Skin & Subcutis",
+  "category": "soft_tissue",
+  "color": "#94a3b8",
+  "summary": "Compact volar fibrous fat pad or ultra-thin dorsal dermal skin of the digits.",
+  "sonographic_appearance": "Thin bright skin line over compact echogenic fibrous subcutaneous cushion (volar) or wafer-thin subdermal layer (dorsal).",
+  "how_to_find": "Superficial 1\u20133 mm immediately beneath the 18 MHz hockey-stick footprint.",
+  "clinical_pearls": [
+    "Use a generous standoff gel mound so superficial A1 pulleys and dorsal extensor hoods sit cleanly in the focal zone."
+  ]
+}

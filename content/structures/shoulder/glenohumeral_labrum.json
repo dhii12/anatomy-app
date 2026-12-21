@@ -1,0 +1,18 @@
+{
+  "id": "glenohumeral_labrum",
+  "name": "Glenoid labrum",
+  "region": "shoulder",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "appears_in": ["live_3d_shoulder", "rc_infraspinatus_long_normal"],
+  "how_to_find": "Homogeneous bright triangular fibrocartilaginous rim seated along the posterior/anterior glenoid margin deep to the cuff.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": ["PLACEHOLDER — Derek to confirm"],
+  "symptoms_suggesting_involvement": ["PLACEHOLDER — Derek to confirm"],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

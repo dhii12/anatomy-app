@@ -1,0 +1,72 @@
+{
+  "id": "wri_ct_long_normal",
+  "title": "Volar Wrist \u2014 Median Nerve in Carpal Tunnel (Long Axis)",
+  "short_label": "Median Nerve \u00b7 Long Axis",
+  "region": "wrist",
+  "scan_window_id": "wrist_carpal_tunnel",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.006,
+        "y": -0.032,
+        "z": 0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.0,
+        "y": -0.01,
+        "z": 0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.006,
+        "y": 0.012,
+        "z": 0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 longitudinally centered directly over the median nerve from distal radius (left) across the lunate/capitate (right) to check for focal 'notch sign' flattening.",
+  "teaching_prompt": "Compare the coarser hypoechoic parallel fascicles of the superficial Median Nerve directly above the finer brighter fibrillar flexor tendons gliding beneath it.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (RADIUS) \u25c0 \u25b6 DIST (CARPUS) \u00b7 Median Nerve Long Axis",
+    "start": "Radial Border",
+    "end": "Ulnar Border"
+  }
+}

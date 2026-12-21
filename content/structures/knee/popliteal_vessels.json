@@ -1,0 +1,13 @@
+{
+  "id": "popliteal_vessels",
+  "name": "Popliteal Artery & Vein",
+  "short_name": "Popliteal Vessels",
+  "category": "vessel",
+  "color": "#ef4444",
+  "summary": "Major posterior neurovascular trunks coursing through the popliteal fossa deep to the tibial nerve.",
+  "sonographic_appearance": "In short axis: thin-walled compressible dark popliteal vein superficial to the round thick-walled pulsatile popliteal artery (N-V-A staircase).",
+  "how_to_find": "Posterior popliteal crease in prone position with knee slightly extended.",
+  "clinical_pearls": [
+    "Remember superficial-to-deep 'N-V-A' (Nerve \u2192 Vein \u2192 Artery) and confirm full vein collapse under gentle probe compression."
+  ]
+}

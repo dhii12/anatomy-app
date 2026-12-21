@@ -1,0 +1,72 @@
+{
+  "id": "nck_plexus_long_normal",
+  "title": "Lateral Neck \u2014 Interscalene Brachial Plexus Roots (Long Axis)",
+  "short_label": "Brachial Plexus \u00b7 Long Axis",
+  "region": "neck",
+  "scan_window_id": "neck_brachial_plexus",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.058,
+        "y": 0.042,
+        "z": 0.008
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.06,
+        "z": 0.46
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.065,
+        "y": 0.005,
+        "z": 0.013
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.06,
+        "z": 0.46
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.072,
+        "y": -0.032,
+        "z": 0.018
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.06,
+        "z": 0.46
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 obliquely-coronal aligned along the sloping C5\u2013C6 interscalene nerve roots descending from the cervical spine toward the supraclavicular fossa.",
+  "teaching_prompt": "Trace the parallel sloping tubular hypoechoic fascicular Brachial Plexus Trunks bordered by bright epineurium descending smoothly between the scalene muscles.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "CRANIAL (C5\u2013C7) \u25c0 \u25b6 CAUDAL (SUPRACLAVICULAR) \u00b7 Brachial Plexus Long Axis",
+    "start": "Anterior Plane",
+    "end": "Posterior Plane"
+  }
+}

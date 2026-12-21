@@ -1,0 +1,13 @@
+{
+  "id": "gluteus_minimus_tendon",
+  "name": "Gluteus Minimus Tendon",
+  "short_name": "Gluteus Minimus",
+  "category": "tendon",
+  "color": "#06b6d4",
+  "summary": "Deep hip abductor and internal rotator inserting onto the anterior facet of the greater trochanter.",
+  "sonographic_appearance": "Compact hyperechoic fibrillar tendon draping over the smooth anterior facet of the greater trochanter deep to gluteus medius.",
+  "how_to_find": "In transverse axis over the greater trochanter peak, locate the anterior facet immediately to the left/anterior of the bony apex.",
+  "clinical_pearls": [
+    "Often the first tendon affected in calcific tendinopathy or early gluteal tendinosis around the greater trochanter."
+  ]
+}

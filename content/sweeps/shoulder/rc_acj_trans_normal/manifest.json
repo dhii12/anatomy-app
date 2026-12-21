@@ -1,0 +1,72 @@
+{
+  "id": "rc_acj_trans_normal",
+  "title": "Acromioclavicular Joint (ACJ) \u2014 Sagittal Short Axis",
+  "short_label": "AC Joint \u00b7 Short Axis",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_acj",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.036,
+        "y": 0.118,
+        "z": 0.002
+      },
+      "normal": {
+        "x": -0.14,
+        "y": 0.98,
+        "z": 0.12
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.02,
+        "y": 0.118,
+        "z": 0.002
+      },
+      "normal": {
+        "x": -0.14,
+        "y": 0.98,
+        "z": 0.12
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.118,
+        "z": 0.002
+      },
+      "normal": {
+        "x": -0.14,
+        "y": 0.98,
+        "z": 0.12
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate transducer 90\u00b0 sagittally across the AC joint cleft to assess anterior-posterior capsular alignment and joint margins.",
+  "teaching_prompt": "Inspect the smooth congruent articular margins and thin non-bulging superior joint capsule spanning the central cleft.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "ANT \u25c0 \u25b6 POST \u00b7 ACJ Sagittal Short Axis",
+    "start": "Lateral (Acromion)",
+    "end": "Medial (Clavicle)"
+  }
+}

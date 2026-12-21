@@ -1,0 +1,72 @@
+{
+  "id": "hip_fem_long_normal",
+  "title": "Anterior Hip \u2014 Common Femoral Artery & Iliopsoas (Long Axis)",
+  "short_label": "Femoral Vessels \u00b7 Long Axis",
+  "region": "hip",
+  "scan_window_id": "hip_femoral_vessels",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 4.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.026,
+        "y": 0.052,
+        "z": 0.098
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.02,
+        "y": 0.008,
+        "z": 0.096
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.014,
+        "y": -0.036,
+        "z": 0.094
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate linear transducer 90\u00b0 longitudinally over the anterior groin pulse directly over the common femoral artery, gliding slightly medial \u2194 lateral toward the femoral vein and nerve.",
+  "teaching_prompt": "Notice the parallel echogenic walls of the straight anechoic Common Femoral Artery coursing horizontally above the striated iliopsoas muscle and sloping anterior pelvic/femoral cortex.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "CRANIAL \u25c0 \u25b6 CAUDAL \u00b7 Common Femoral Artery Long Axis",
+    "start": "Lateral (Femoral Nerve)",
+    "end": "Medial (Femoral Vein)"
+  }
+}

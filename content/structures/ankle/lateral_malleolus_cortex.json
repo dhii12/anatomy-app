@@ -1,0 +1,24 @@
+{
+  "id": "lateral_malleolus_cortex",
+  "name": "Lateral malleolus (fibula) cortex",
+  "region": "ankle",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "appears_in": [
+    "ank_atfl_long_normal"
+  ],
+  "how_to_find": "Bright curved bony cortex on the left/posterior edge anchoring the fibular end of the ATFL.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "symptoms_suggesting_involvement": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

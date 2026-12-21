@@ -1,0 +1,13 @@
+{
+  "id": "dorsal_extensor_tendons",
+  "name": "Dorsal Extensor Tendons (Compartments II\u2013IV)",
+  "short_name": "Extensor Tendons",
+  "category": "tendon",
+  "color": "#06b6d4",
+  "summary": "ECRL/ECRB, EPL, and EDC/EIP dorsal extensor tendons passing beneath the extensor retinaculum.",
+  "sonographic_appearance": "Bright oval fibrillar cross-sections flanking Lister's tubercle in short axis; sleek parallel superficial bands in long axis.",
+  "how_to_find": "Directly superficial to the dorsal distal radius and radiocarpal joint beneath the thin extensor retinaculum.",
+  "clinical_pearls": [
+    "Follow EPL (Compartment III) distally as it crosses obliquely over Compartment II (distal intersection zone)."
+  ]
+}

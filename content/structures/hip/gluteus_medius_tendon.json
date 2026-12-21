@@ -1,0 +1,14 @@
+{
+  "id": "gluteus_medius_tendon",
+  "name": "Gluteus Medius Muscle & Tendon",
+  "short_name": "Gluteus Medius",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Primary hip abductor & pelvic stabilizer inserting onto the lateral and superoposterior facets of the greater trochanter.",
+  "sonographic_appearance": "Striated hypoechoic muscle proximally tapering into a thick, bright parallel fibrillar tendon over the lateral trochanteric facet.",
+  "how_to_find": "Scan laterally over the greater trochanter in coronal (long) and transverse (short) planes deep to the iliotibial band.",
+  "clinical_pearls": [
+    "Gluteus medius tendinopathy & partial undersurface tears are the leading cause of greater trochanteric pain syndrome (GTPS).",
+    "In transverse axis, the peaked 'roof' of the greater trochanter separates gluteus minimus (anterior facet) from gluteus medius (lateral facet)."
+  ]
+}

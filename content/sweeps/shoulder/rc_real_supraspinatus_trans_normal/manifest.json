@@ -1,0 +1,100 @@
+{
+  "id": "rc_real_supraspinatus_trans_normal",
+  "title": "Real clinical clip — normal supraspinatus (short axis)",
+  "short_label": "REAL · Supraspinatus Short Axis (Normal)",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_supraspinatus",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 3.0,
+  "fps": 15,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.175,
+        "y": 0.255,
+        "z": 0.068
+      },
+      "normal": {
+        "x": 0.58,
+        "y": 0.54,
+        "z": 0.61
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.192,
+        "y": 0.264,
+        "z": 0.038
+      },
+      "normal": {
+        "x": 0.72,
+        "y": 0.58,
+        "z": 0.38
+      },
+      "t": 0.35
+    },
+    {
+      "point": {
+        "x": 0.198,
+        "y": 0.266,
+        "z": 0.005
+      },
+      "normal": {
+        "x": 0.81,
+        "y": 0.57,
+        "z": 0.12
+      },
+      "t": 0.7
+    },
+    {
+      "point": {
+        "x": 0.192,
+        "y": 0.258,
+        "z": -0.028
+      },
+      "normal": {
+        "x": 0.78,
+        "y": 0.52,
+        "z": -0.35
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Real recording from Selame et al. (Cureus 2021): transducer transverse over the anterolateral shoulder in modified Crass position, sweeping across the supraspinatus.",
+  "teaching_prompt": "Compare this real scan with the simulated sweep: uniform convex tendon 'tyre' over the bright humeral head cortex, thin hypoechoic cartilage line, and the deltoid/SASD bursa interface above.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "REAL CLIP · Transverse (Short Axis) · orientation as recorded",
+    "start": "Clip Start",
+    "end": "Clip End"
+  },
+  "source_credit": {
+    "authors": "Selame LAJ, Matsas B, Krauss B, Goldsmith AJ, Shokoohi H",
+    "article": "A Stepwise Guide to Performing Shoulder Ultrasound: The Acromio-Clavicular Joint, Biceps, Subscapularis, Impingement, Supraspinatus Protocol",
+    "journal": "Cureus",
+    "year": 2021,
+    "pmcid": "PMC8553233",
+    "doi": "10.7759/cureus.18354",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_file": "cureus-0013-00000018354-i01.mp4",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8553233/",
+    "segment": "282.0s to 286.0s",
+    "depth_note": "approximate (not stated by source)",
+    "modifications": "Trimmed to a label-free segment, cropped to the B-mode image (burned-in titles, text and machine UI removed), resampled to 60 greyscale frames and letterboxed to 640x480. No anatomy altered."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "shoulder_rc_trans_01",
+  "region": "shoulder",
+  "view": "Rotator cuff (supraspinatus) - transverse",
+  "orientation": "transverse",
+  "sweepDirection": "anterior-to-posterior",
+  "frameCount": 0,
+  "fps": 30,
+  "frames": null,
+  "crop": null,
+  "probeTrack": {
+    "mesh": "shoulder_skin",
+    "points": [
+      [-0.028, 0.052, 0.056],
+      [-0.038, 0.058, 0.020],
+      [-0.044, 0.050, -0.022]
+    ],
+    "longAxis": [0.82, 0.56, 0.0],
+    "t0": 0.0,
+    "t1": 1.0,
+    "startLabel": "Rotator interval / Biceps",
+    "endLabel": "Posterior supraspinatus"
+  },
+  "labelTrack": null,
+  "presets": [],
+  "source": null,
+  "status": "placeholder_awaiting_derek_scan",
+  "placeholderNote": "Awaiting a continuous normal transverse rotator cuff cine sweep (Derek's own recording or an approved CC BY / CC0 source). No morphed, warped, or synthetic ultrasound frames are shown."
+}

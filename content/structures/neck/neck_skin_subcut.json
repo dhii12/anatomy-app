@@ -1,0 +1,13 @@
+{
+  "id": "neck_skin_subcut",
+  "name": "Skin, Platysma & Subcutaneous Tissue",
+  "short_name": "Skin & Subcutis",
+  "category": "soft_tissue",
+  "color": "#94a3b8",
+  "summary": "Superficial cervical dermis, thin platysma sheet, and subcutaneous adipose overlying the anterior/lateral neck.",
+  "sonographic_appearance": "Thin bright epidermal line above sleek hypoechoic subcutis and fine horizontal superficial cervical fascia.",
+  "how_to_find": "Topmost 3\u20135 mm immediately beneath the linear probe footprint.",
+  "clinical_pearls": [
+    "Maintain feather-light transducer contact over the neck so the internal jugular vein does not collapse prematurely."
+  ]
+}

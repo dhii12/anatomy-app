@@ -1,0 +1,72 @@
+{
+  "id": "ank_achilles_trans_normal",
+  "title": "Posterior Ankle \u2014 Achilles Tendon & Kager's Fat Pad (Short Axis)",
+  "short_label": "Achilles Tendon \u00b7 Short Axis",
+  "region": "ankle",
+  "scan_window_id": "ankle_achilles",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.004,
+        "y": 0.082,
+        "z": -0.068
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.05,
+        "z": -0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.0,
+        "y": 0.03,
+        "z": -0.071
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.05,
+        "z": -0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": -0.022,
+        "z": -0.074
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.05,
+        "z": -0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 transversely across the mid-substance Achilles tendon and glide smoothly from the soleus myotendinous junction down to the calcaneal insertion.",
+  "teaching_prompt": "Confirm the flat-to-slightly-concave anterior border of the normal elliptical Achilles Tendon (anterior convexity > 6 mm suggests tendinopathy) atop Kager's fat pad.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "MED \u25c0 \u25b6 LAT \u00b7 Achilles Tendon Short Axis",
+    "start": "Proximal Myotendinous",
+    "end": "Calcaneal Insertion"
+  }
+}

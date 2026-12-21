@@ -1,0 +1,27 @@
+{
+  "id": "quadriceps_aponeurosis",
+  "name": "Deep Quadriceps Aponeurosis",
+  "region": "thigh",
+  "category": "tendon",
+  "color": "#22d3ee",
+  "appears_in": [
+    "thigh_quad_long_normal"
+  ],
+  "how_to_find": "Continuous bright horizontal hyperechoic band bisecting the anterior thigh on longitudinal scans between the superficial pennate quadriceps belly and the deep M. vastus intermedius.",
+  "us_appearance": "Crisp, sharply marginated fibrillar hyperechoic double-line fascia that stays bright when perpendicular to the beam and merges distally into the middle lamina of the quadriceps tendon.",
+  "function": "Force-transmission aponeurotic sheet uniting the pennate quadriceps fascicles into the distal trilaminar quadriceps tendon.",
+  "common_pathologies": [
+    "Intermuscular aponeurotic delamination / myofascial tear",
+    "Perifascial seroma or fluid tracking along aponeurosis",
+    "Distal quadriceps tendinopathy"
+  ],
+  "symptoms_suggesting_involvement": [
+    "Sharp catching pain along the anterior thigh during eccentric deceleration",
+    "Focal tenderness along the distal myotendinous junction"
+  ],
+  "normal_measurements": "Uniform fibrillar thickness ~1.5\u20133.0 mm tapering smoothly toward the suprapatellar quadriceps tendon.",
+  "scan_tips": "Heel-toe rock the linear probe gently on long-axis views until the aponeurosis lights up maximally hyperechoic, eliminating false hypoechoic anisotropy.",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

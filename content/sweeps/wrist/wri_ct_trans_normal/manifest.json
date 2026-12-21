@@ -1,0 +1,72 @@
+{
+  "id": "wri_ct_trans_normal",
+  "title": "Volar Wrist \u2014 Carpal Tunnel & Median Nerve (Short Axis)",
+  "short_label": "Carpal Tunnel \u00b7 Short Axis",
+  "region": "wrist",
+  "scan_window_id": "wrist_carpal_tunnel",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.006,
+        "y": -0.032,
+        "z": 0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.0,
+        "y": -0.01,
+        "z": 0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.006,
+        "y": 0.012,
+        "z": 0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place linear 15 MHz transducer transversely across the distal wrist crease between the scaphoid tubercle (left) and pisiform (right); glide proximal \u2194 distal through the carpal tunnel.",
+  "teaching_prompt": "Spot the iconic flat-oval 'honeycomb' Median Nerve sitting directly under the crisp arched Flexor Retinaculum and superficial to the nine clustered FDS/FDP tendons.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "RAD (SCAPHOID) \u25c0 \u25b6 ULN (PISIFORM) \u00b7 Carpal Tunnel Short Axis",
+    "start": "Proximal Inlet (Pisiform)",
+    "end": "Distal Tunnel (Hamate Hook)"
+  }
+}

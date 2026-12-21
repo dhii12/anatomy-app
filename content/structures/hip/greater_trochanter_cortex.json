@@ -1,0 +1,13 @@
+{
+  "id": "greater_trochanter_cortex",
+  "name": "Greater Trochanter Cortex",
+  "short_name": "Greater Trochanter",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "summary": "Prominent lateral femoral apophysis with distinct anterior, lateral, and superoposterior tendinous facets.",
+  "sonographic_appearance": "Razor-bright continuous hyperechoic cortical contour with dense pitch-black posterior acoustic shadowing; peaked roof shape in short axis.",
+  "how_to_find": "Deepest bright bony landmark in lateral hip scans.",
+  "clinical_pearls": [
+    "Cortical irregularity or enthesophytes along the lateral facet strongly correlate with chronic gluteal tendinopathy."
+  ]
+}

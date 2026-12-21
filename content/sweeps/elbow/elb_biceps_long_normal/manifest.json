@@ -1,0 +1,72 @@
+{
+  "id": "elb_biceps_long_normal",
+  "title": "Anterior Elbow \u2014 Distal Biceps Tendon Insertion (Long Axis)",
+  "short_label": "Distal Biceps \u00b7 Long Axis",
+  "region": "elbow",
+  "scan_window_id": "elbow_distal_biceps",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 4.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.034,
+        "z": 0.046
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.008,
+        "y": 0.0,
+        "z": 0.045
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.012,
+        "y": -0.034,
+        "z": 0.044
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Full forearm supination; place transducer longitudinally in the anterior/medial pronator window and heel-toe distally to align perpendicular to the steeply diving tendon.",
+  "teaching_prompt": "Follow the bright oblique fibrillar Distal Biceps Tendon descending smoothly from upper-left straight onto the radial tuberosity cortex without anisotropic dropout.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX \u25c0 \u25b6 DIST (RADIAL TUBEROSITY) \u00b7 Distal Biceps Long Axis",
+    "start": "Lateral Margin",
+    "end": "Medial (Brachial Artery Side)"
+  }
+}

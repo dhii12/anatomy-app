@@ -1,0 +1,13 @@
+{
+  "id": "posterior_fat_pad",
+  "name": "Posterior Olecranon Fat Pad & Fossa",
+  "short_name": "Posterior Fat Pad",
+  "category": "soft_tissue",
+  "color": "#f59e0b",
+  "summary": "Intracapsular, extrasynovial adipose cushion seated neatly inside the deep concave olecranon fossa.",
+  "sonographic_appearance": "Homogeneous echogenic triangular cushion nestled flush inside the deep concave bright bony olecranon fossa.",
+  "how_to_find": "Directly deep to the distal triceps tendon and just proximal to the olecranon tip.",
+  "clinical_pearls": [
+    "Posterior displacement or fluid halo around this fat pad is the most sensitive ultrasound sign of an elbow joint effusion."
+  ]
+}

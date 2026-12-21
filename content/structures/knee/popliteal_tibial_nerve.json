@@ -1,0 +1,13 @@
+{
+  "id": "popliteal_tibial_nerve",
+  "name": "Tibial Nerve (Popliteal Fossa)",
+  "short_name": "Tibial Nerve",
+  "category": "nerve",
+  "color": "#eab308",
+  "summary": "Major posterior branch of the sciatic nerve descending superficially over the popliteal vein and artery.",
+  "sonographic_appearance": "Crisp oval bright honeycomb fascicular nerve sitting most superficially in the central popliteal N-V-A stack.",
+  "how_to_find": "Superficial center of the popliteal fossa between semimembranosus/medial gastrocnemius (medial) and biceps femoris/lateral gastrocnemius (lateral).",
+  "clinical_pearls": [
+    "Trace the medial border between the semimembranosus tendon and medial head of gastrocnemius to check for the neck of a Baker's cyst."
+  ]
+}

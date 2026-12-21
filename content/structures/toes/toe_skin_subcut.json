@@ -1,0 +1,13 @@
+{
+  "id": "toe_skin_subcut",
+  "name": "Plantar / Dorsal Forefoot Skin & Fat Pad",
+  "short_name": "Forefoot Fat Pad",
+  "category": "soft_tissue",
+  "color": "#94a3b8",
+  "summary": "Thick weight-bearing plantar forefoot fat pad or ultra-thin dorsal forefoot skin.",
+  "sonographic_appearance": "Compact echogenic fibrous fat pad on plantar scans; ultra-thin bright skin layer on dorsal MTP scans.",
+  "how_to_find": "Superficial layer immediately beneath the 16 MHz transducer footprint.",
+  "clinical_pearls": [
+    "Use ample gel to couple smoothly over the curved metatarsal heads and toe webs."
+  ]
+}

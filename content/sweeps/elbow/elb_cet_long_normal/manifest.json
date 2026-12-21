@@ -1,0 +1,72 @@
+{
+  "id": "elb_cet_long_normal",
+  "title": "Lateral Elbow \u2014 Common Extensor Tendon & RCL (Long Axis)",
+  "short_label": "Common Extensor \u00b7 Long Axis",
+  "region": "elbow",
+  "scan_window_id": "elbow_lateral_cet",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.055,
+        "y": 0.032,
+        "z": 0.02
+      },
+      "normal": {
+        "x": -0.95,
+        "y": 0.04,
+        "z": 0.28
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.0555,
+        "y": 0.005,
+        "z": 0.004
+      },
+      "normal": {
+        "x": -0.95,
+        "y": 0.04,
+        "z": 0.28
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.056,
+        "y": -0.022,
+        "z": -0.012
+      },
+      "normal": {
+        "x": -0.95,
+        "y": 0.04,
+        "z": 0.28
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place linear transducer longitudinally over the lateral epicondyle bridging down to the radial head. Glide slightly anterior \u2194 posterior to scan ECRB and EDC fibers.",
+  "teaching_prompt": "Inspect the uniform bright fibrillar Common Extensor Tendon arising cleanly off the lateral epicondyle directly superficial to the radial collateral ligament and radiohumeral joint.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (EPICONDYLE) \u25c0 \u25b6 DIST (RADIAL HEAD) \u00b7 Lateral Elbow Long Axis",
+    "start": "Anterior CET",
+    "end": "Posterior CET"
+  }
+}

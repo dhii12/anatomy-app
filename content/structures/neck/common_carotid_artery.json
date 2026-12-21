@@ -1,0 +1,13 @@
+{
+  "id": "common_carotid_artery",
+  "name": "Common Carotid Artery (CCA)",
+  "short_name": "Common Carotid Artery",
+  "category": "vessel",
+  "color": "#ef4444",
+  "summary": "Major arterial trunk ascending inside the carotid sheath medial to the IJV and lateral to the thyroid lobe.",
+  "sonographic_appearance": "Crisp round non-compressible pulsatile anechoic circle in short axis; wide horizontal tube with crisp double-line intima-media thickness (IMT) in long axis.",
+  "how_to_find": "Deep to SCM and lateral to the thyroid lobe; does not collapse with gentle probe pressure.",
+  "clinical_pearls": [
+    "Normal posterior-wall intima-media thickness (IMT) measures < 0.9 mm in long axis."
+  ]
+}

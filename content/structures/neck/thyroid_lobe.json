@@ -1,0 +1,13 @@
+{
+  "id": "thyroid_lobe",
+  "name": "Thyroid Gland (Right Lobe)",
+  "short_name": "Thyroid Lobe",
+  "category": "soft_tissue",
+  "color": "#f59e0b",
+  "summary": "Homogeneous endocrine gland sitting immediately medial to the common carotid artery and lateral to the trachea.",
+  "sonographic_appearance": "Uniform medium-to-bright finely granular parenchyma contrasting sharply with the darker overlying strap muscles and black carotid lumen.",
+  "how_to_find": "Medial side (left of screen) immediately adjacent to the round common carotid artery in short axis.",
+  "clinical_pearls": [
+    "Serves as a rock-solid medial landmark to orient the carotid sheath instantly."
+  ]
+}

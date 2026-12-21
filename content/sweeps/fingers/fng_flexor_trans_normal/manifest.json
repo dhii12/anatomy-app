@@ -1,0 +1,72 @@
+{
+  "id": "fng_flexor_trans_normal",
+  "title": "Palmar Finger \u2014 Flexor Tendons & A1 Pulley (Short Axis)",
+  "short_label": "Flexors & A1 Pulley \u00b7 Short Axis",
+  "region": "fingers",
+  "scan_window_id": "fingers_flexor_pulleys",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.8,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.022,
+        "y": -0.022,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.006,
+        "y": -0.021,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.034,
+        "y": -0.02,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 transversely over the palmar MCP head and glide distally past the A1 and A2 pulleys while gently flexing the fingertip.",
+  "teaching_prompt": "Notice the delicate thin dark arched A1 Pulley hood tightly embracing the bright oval FDS/FDP flexor tendon pair over the convex metacarpal cortex.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "RAD \u25c0 \u25b6 ULN \u00b7 Palmar MCP Flexors Short Axis",
+    "start": "Proximal A1 Pulley",
+    "end": "Distal A2 Pulley"
+  }
+}

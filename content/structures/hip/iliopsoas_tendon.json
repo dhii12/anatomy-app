@@ -1,0 +1,13 @@
+{
+  "id": "iliopsoas_tendon",
+  "name": "Iliopsoas Tendon",
+  "short_name": "Iliopsoas Tendon",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Strong conjoint tendon of psoas major and iliacus gliding over the iliopectineal eminence and anterior hip capsule to insert onto the lesser trochanter.",
+  "sonographic_appearance": "Sharply demarcated, compact hyperechoic oval fibrillar structure on short axis; bright parallel fibrillar band gliding over the anterior capsule on long axis.",
+  "how_to_find": "Look at the posteromedial aspect of the iliopsoas muscle directly anterior to the femoral head cortex.",
+  "clinical_pearls": [
+    "Dynamic frog-leg to extension maneuver under short-axis ultrasound confirms internal snapping hip (coxa saltans interna) as the tendon abruptly snaps over the iliopectineal eminence."
+  ]
+}

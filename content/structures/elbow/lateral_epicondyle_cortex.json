@@ -1,0 +1,25 @@
+{
+  "id": "lateral_epicondyle_cortex",
+  "name": "Lateral epicondyle & capitellum cortex",
+  "region": "elbow",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "appears_in": [
+    "elb_cet_long_normal",
+    "elb_cet_trans_normal"
+  ],
+  "how_to_find": "Bright hyperechoic humeral cortex on the proximal/left side casting a dark posterior shadow.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "symptoms_suggesting_involvement": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

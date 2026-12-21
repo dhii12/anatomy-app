@@ -1,0 +1,13 @@
+{
+  "id": "common_flexor_tendon",
+  "name": "Common Flexor Tendon (CFT)",
+  "short_name": "Common Flexor Tendon",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Confluent medial epicondylar origin of pronator teres, FCR, palmaris longus, FDS, and FCU.",
+  "sonographic_appearance": "Short, stout uniform bright fibrillar tendon arising off the medial epicondyle and coursing distally over the medial UCL.",
+  "how_to_find": "Place transducer longitudinally over the medial epicondyle with forearm supinated and elbow slightly flexed.",
+  "clinical_pearls": [
+    "Shorter and broader than the lateral common extensor tendon; tendinosis causes golfer's elbow (medial epicondylitis)."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "knee_quad_trans_normal",
+  "title": "Anterior Knee \u2014 Quadriceps Tendon & Femoral Trochlea (Short Axis)",
+  "short_label": "Quadriceps Tendon \u00b7 Short Axis",
+  "region": "knee",
+  "scan_window_id": "knee_quad",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 4.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.102,
+        "z": 0.068
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.08,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.065,
+        "z": 0.068
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.08,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.028,
+        "z": 0.068
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.08,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 transversely directly superior to the patella and glide cranial \u2194 caudal to assess full tendon width and parapatellar gutters.",
+  "teaching_prompt": "Inspect the broad uniform oval Quadriceps Tendon cross-section centered cleanly above the arched distal femoral cortex.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "LAT \u25c0 \u25b6 MED \u00b7 Suprapatellar Quadriceps Short Axis",
+    "start": "Proximal Myotendinous",
+    "end": "Superior Patellar Pole"
+  }
+}

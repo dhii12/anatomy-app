@@ -1,0 +1,13 @@
+{
+  "id": "iliotibial_band",
+  "name": "Iliotibial Band (ITB) & Fascia Lata",
+  "short_name": "Iliotibial Band",
+  "category": "ligament",
+  "color": "#a855f7",
+  "summary": "Thick lateral condensation of the fascia lata gliding smoothly over the greater trochanter.",
+  "sonographic_appearance": "Thin, crisp taut horizontal hyperechoic fibrillar line directly deep to subcutaneous fat overlying the trochanter.",
+  "how_to_find": "First continuous bright fascial plane encountered beneath subcutaneous adipose over the lateral hip.",
+  "clinical_pearls": [
+    "Dynamic hip flexion/extension reveals snapping of a thickened ITB catching over the greater trochanter (external coxa saltans)."
+  ]
+}

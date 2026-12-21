@@ -1,0 +1,86 @@
+{
+  "id": "thigh_rf_trans_normal",
+  "title": "M. rectus femoris \u2014 Transverse Sweep (Real 8.4 MHz UMUD Scan)",
+  "short_label": "REAL \u00b7 M. rectus femoris Transverse (UMUD)",
+  "region": "thigh",
+  "scan_window_id": "thigh_rectus_femoris",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 5.0,
+  "fps": 15,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.092,
+        "y": -0.175,
+        "z": 0.088
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.05,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.09,
+        "y": -0.25,
+        "z": 0.082
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.088,
+        "y": -0.325,
+        "z": 0.072
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.03,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place the linear transducer transversely over the right anterior mid-thigh and glide smoothly proximal \u2192 distal. M. rectus femoris sits superficially inside a crisp hyperechoic epimysial envelope over M. vastus intermedius and the bright curved anterior femoral cortex.",
+  "teaching_prompt": "Hover or click M. rectus femoris to highlight its anatomical cross-section from the UMUD CC BY 4.0 benchmark dataset. Switch to Anatomy to compare side-by-side with the synced Visible Human thigh cross-section.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "LAT \u25c0 \u25b6 MED \u00b7 Right Anterior Thigh Short Axis (8.4 MHz Linear)",
+    "start": "Mid-Thigh",
+    "end": "Distal-Mid Thigh"
+  },
+  "source_credit": {
+    "authors": "Ritsche P, Cronin NJ, Seynnes O, Kr\u00e4henb\u00fchl P, Sarto F, Santini F",
+    "article": "UMUD: A Web Application for Easy Access to Musculoskeletal Ultrasonography Datasets (Benchmark RF ACSA v0.1.0)",
+    "journal": "OSF Data Repository (xbawc)",
+    "year": 2024,
+    "pmcid": "OSF:xbawc",
+    "doi": "10.17605/OSF.IO/XBAWC",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://osf.io/xbawc/",
+    "source_file": "benchmark_dataset_csa_RF_v0.1.0 (rf_img_15.tif, rf_img_19.tif)",
+    "depth_note": "Siemens Acuson Juniper 12L3 (THI 8.4 MHz linear array), 5.0 cm depth",
+    "modifications": "Cropped scanner UI/depth ticks strictly to B-mode field, converted to 640x480 greyscale WebP, smoothly interpolated mid-to-distal transverse sequence with interactive structure overlays."
+  }
+}

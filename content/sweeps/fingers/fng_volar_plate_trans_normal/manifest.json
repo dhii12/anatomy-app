@@ -1,0 +1,72 @@
+{
+  "id": "fng_volar_plate_trans_normal",
+  "title": "Palmar PIP Joint \u2014 Volar Plate & FDS Chiasm (Short Axis)",
+  "short_label": "PIP Volar Plate \u00b7 Short Axis",
+  "region": "fingers",
+  "scan_window_id": "fingers_volar_plate",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.6,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.004,
+        "y": -0.02,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.024,
+        "y": -0.019,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.044,
+        "y": -0.018,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 transversely across the palmar PIP bicondylar groove to see the central FDP flanked by the two splitting FDS slips directly atop the flat echogenic volar plate.",
+  "teaching_prompt": "Spot the classic splitting FDS chiasm wings cradling the central FDP tendon directly above the smooth echogenic PIP Volar Plate.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "RAD \u25c0 \u25b6 ULN \u00b7 Palmar PIP Short Axis",
+    "start": "Proximal PIP Condyles",
+    "end": "Distal Mid-Phalanx Base"
+  }
+}

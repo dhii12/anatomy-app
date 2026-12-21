@@ -1,0 +1,72 @@
+{
+  "id": "elb_cft_long_normal",
+  "title": "Medial Elbow \u2014 Common Flexor Tendon & Medial UCL (Long Axis)",
+  "short_label": "Common Flexor & UCL \u00b7 Long Axis",
+  "region": "elbow",
+  "scan_window_id": "elbow_medial_cft",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.05,
+        "y": 0.026,
+        "z": 0.016
+      },
+      "normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": 0.38
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.049,
+        "y": 0.0,
+        "z": 0.014
+      },
+      "normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": 0.38
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.048,
+        "y": -0.026,
+        "z": 0.012
+      },
+      "normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": 0.38
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Supinate forearm, place probe longitudinally over the medial epicondyle down to the sublime tubercle of the ulna to evaluate both the CFT and underlying anterior band of UCL.",
+  "teaching_prompt": "Notice the stout fibrillar Common Flexor Tendon superficially and the fan-like Medial UCL bridging directly across the triangular ulnohumeral joint space below.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (MED EPICONDYLE) \u25c0 \u25b6 DIST (ULNA) \u00b7 Medial Elbow Long Axis",
+    "start": "Anterior CFT",
+    "end": "Posterior CFT"
+  }
+}

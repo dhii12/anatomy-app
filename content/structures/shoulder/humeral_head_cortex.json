@@ -1,0 +1,23 @@
+{
+  "id": "humeral_head_cortex",
+  "name": "Humeral head cortex & articular cartilage",
+  "region": "shoulder",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "appears_in": [
+    "rc_supraspinatus_trans_normal",
+    "rc_supraspinatus_long_normal",
+    "rc_subscapularis_long_normal",
+    "rc_infraspinatus_long_normal"
+  ],
+  "how_to_find": "Bright smooth convex bony arc deep to the thin dark articular cartilage strip, casting a clean black acoustic shadow underneath.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": ["PLACEHOLDER — Derek to confirm"],
+  "symptoms_suggesting_involvement": ["PLACEHOLDER — Derek to confirm"],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

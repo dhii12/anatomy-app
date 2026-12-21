@@ -1,0 +1,13 @@
+{
+  "id": "femoral_vein",
+  "name": "Common Femoral Vein",
+  "short_name": "Femoral Vein",
+  "category": "vessel",
+  "color": "#38bdf8",
+  "summary": "Primary deep venous outflow of the lower extremity located medial to the common femoral artery within the femoral sheath.",
+  "sonographic_appearance": "Ovoid, thin-walled, anechoic lumen that collapses completely with gentle transducer compression.",
+  "how_to_find": "Immediately MEDIAL to the round pulsatile femoral artery in short-axis view.",
+  "clinical_pearls": [
+    "Full coaptation of the anterior and posterior walls under gentle probe compression excludes acute occlusive proximal DVT at this level."
+  ]
+}

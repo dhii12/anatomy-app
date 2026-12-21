@@ -1,0 +1,13 @@
+{
+  "id": "vagus_nerve",
+  "name": "Vagus Nerve (CN X)",
+  "short_name": "Vagus Nerve",
+  "category": "nerve",
+  "color": "#eab308",
+  "summary": "Cranial nerve X descending cleanly inside the posterior cleft between the common carotid artery and internal jugular vein.",
+  "sonographic_appearance": "Compact small bright-rimmed ovoid fascicular nerve sitting posteriorly in the angle between CCA and IJV.",
+  "how_to_find": "Directly posterior to the junction between the common carotid artery and internal jugular vein.",
+  "clinical_pearls": [
+    "Look carefully in the posterior carotid-jugular groove \u2014 the vagus nerve sits consistently within the carotid sheath."
+  ]
+}

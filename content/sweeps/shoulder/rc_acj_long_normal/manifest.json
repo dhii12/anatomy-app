@@ -1,0 +1,72 @@
+{
+  "id": "rc_acj_long_normal",
+  "title": "Acromioclavicular Joint (ACJ) \u2014 Coronal Long Axis",
+  "short_label": "AC Joint \u00b7 Long Axis",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_acj",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.02,
+        "y": 0.118,
+        "z": -0.016
+      },
+      "normal": {
+        "x": -0.14,
+        "y": 0.98,
+        "z": 0.12
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.02,
+        "y": 0.118,
+        "z": 0.002
+      },
+      "normal": {
+        "x": -0.14,
+        "y": 0.98,
+        "z": 0.12
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.02,
+        "y": 0.118,
+        "z": 0.02
+      },
+      "normal": {
+        "x": -0.14,
+        "y": 0.98,
+        "z": 0.12
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place linear transducer coronally atop the superior shoulder bridging the distal clavicle (left) and acromion (right). Sweep anterior \u2194 posterior across the joint cleft.",
+  "teaching_prompt": "Hover ACJ Capsule to inspect the flat taut superior acromioclavicular ligament bridging smoothly across the narrow V-shaped bony cleft without superior capsular bulging.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "MED (CLAVICLE) \u25c0 \u25b6 LAT (ACROMION) \u00b7 ACJ Coronal Long Axis",
+    "start": "Posterior ACJ",
+    "end": "Anterior ACJ"
+  }
+}

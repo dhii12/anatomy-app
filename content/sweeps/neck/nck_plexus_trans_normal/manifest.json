@@ -1,0 +1,72 @@
+{
+  "id": "nck_plexus_trans_normal",
+  "title": "Lateral Neck \u2014 Interscalene Brachial Plexus C5\u2013C7 'Stoplight' (Short Axis)",
+  "short_label": "Brachial Plexus \u00b7 Short Axis",
+  "region": "neck",
+  "scan_window_id": "neck_brachial_plexus",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.058,
+        "y": 0.042,
+        "z": 0.008
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.06,
+        "z": 0.46
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.065,
+        "y": 0.005,
+        "z": 0.013
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.06,
+        "z": 0.46
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.072,
+        "y": -0.032,
+        "z": 0.018
+      },
+      "normal": {
+        "x": -0.88,
+        "y": 0.06,
+        "z": 0.46
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Slide transducer posteriorly off the carotid sheath beneath the lateral border of SCM at the cricoid (C6) level until the vertical 3-root 'stoplight' stack emerges between the scalene muscles.",
+  "teaching_prompt": "Spot the classic vertical 'traffic-light / stoplight' stack of C5, C6, and C7 roots nestled inside the interscalene groove between Anterior Scalene (left) and Middle Scalene (right)!",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "ANT (ANT SCALENE) \u25c0 \u25b6 POST (MID SCALENE) \u00b7 Interscalene Short Axis",
+    "start": "C5\u2013C6 Root Level",
+    "end": "Supraclavicular Trunk Level"
+  }
+}

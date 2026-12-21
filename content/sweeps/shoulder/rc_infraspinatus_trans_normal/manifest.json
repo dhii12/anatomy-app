@@ -1,0 +1,72 @@
+{
+  "id": "rc_infraspinatus_trans_normal",
+  "title": "Posterior Shoulder \u2014 Infraspinatus Tendon (Short Axis)",
+  "short_label": "Infraspinatus \u00b7 Short Axis",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_infraspinatus",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 4.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.048,
+        "y": 0.078,
+        "z": -0.074
+      },
+      "normal": {
+        "x": -0.34,
+        "y": 0.12,
+        "z": -0.93
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.05,
+        "y": 0.045,
+        "z": -0.072
+      },
+      "normal": {
+        "x": -0.34,
+        "y": 0.12,
+        "z": -0.93
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.052,
+        "y": 0.012,
+        "z": -0.07
+      },
+      "normal": {
+        "x": -0.34,
+        "y": 0.12,
+        "z": -0.93
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place linear transducer vertically (short axis to tendon fibers) over the posterior humeral head just inferior to the scapular spine. Sweep medial \u2194 lateral along the posterior facet.",
+  "teaching_prompt": "Hover or click Infraspinatus Tendon to highlight its broad uniform convex fibrillar cross-section curving over the smooth posterior humeral head cortex deep to posterior deltoid.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "SUP \u25c0 \u25b6 INF \u00b7 Posterior Shoulder Infraspinatus Short Axis",
+    "start": "Medial (Glenoid Side)",
+    "end": "Lateral (Greater Tuberosity)"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "wri_ext_trans_normal",
+  "title": "Dorsal Wrist \u2014 Lister's Tubercle & Extensor Compartments II\u2013IV (Short Axis)",
+  "short_label": "Dorsal Extensors \u00b7 Short Axis",
+  "region": "wrist",
+  "scan_window_id": "wrist_dorsal_extensors",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.2,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.006,
+        "y": -0.032,
+        "z": -0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": -0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.001,
+        "y": -0.007,
+        "z": -0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": -0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.018,
+        "z": -0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": -0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place transducer transversely across the center of the dorsal distal radius until the sharp peaked bony lighthouse of Lister's tubercle appears dead center.",
+  "teaching_prompt": "Use Lister's Tubercle as your dorsal wrist compass: ECRL/ECRB (Comp II) sit radial/left, EPL (Comp III) sits snugly ulnar/right of the peak, and EDC (Comp IV) sits further ulnar.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "RAD (COMP II) \u25c0 \u25b6 ULN (COMP III & IV) \u00b7 Dorsal Wrist Short Axis",
+    "start": "Proximal Radius",
+    "end": "Distal Carpus"
+  }
+}

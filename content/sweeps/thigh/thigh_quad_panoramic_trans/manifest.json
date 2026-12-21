@@ -1,0 +1,86 @@
+{
+  "id": "thigh_quad_panoramic_trans",
+  "title": "Quadriceps Panoramic \u2014 70% \u2192 50% \u2192 30% Thigh (Real EFOV Scan)",
+  "short_label": "REAL \u00b7 Quadriceps Panoramic (70\u219230%)",
+  "region": "thigh",
+  "scan_window_id": "thigh_quad_panoramic",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 9.5,
+  "fps": 15,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.094,
+        "y": -0.14,
+        "z": 0.088
+      },
+      "normal": {
+        "x": -0.1,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.09,
+        "y": -0.24,
+        "z": 0.082
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.087,
+        "y": -0.34,
+        "z": 0.07
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.03,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Extended-field-of-view (EFOV) transverse panoramic sweep on the same healthy 26-year-old adult from 70% proximal femur length down to 30% distal thigh (~10 cm above the patella). Watch M. rectus femoris taper anteriorly while M. vastus medialis expands distally.",
+  "teaching_prompt": "Compare all four quadriceps heads simultaneously: massive lateral M. vastus lateralis (left), superficial oval M. rectus femoris (12 o'clock), deep horseshoe M. vastus intermedius hugging the circular femur, and medial M. vastus medialis (right).",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "LAT (VL) \u25c0 \u25b6 MED (VM) \u00b7 Panoramic Quadriceps Cross-Section",
+    "start": "Proximal Thigh (70% Femur)",
+    "end": "Distal Thigh (30% \u00b7 ~10 cm above Patella)"
+  },
+  "source_credit": {
+    "authors": "Sarto F, Franchi MV, McPhee JS, Stashuk DW, Paganini M, Monti E, Rossi M, Sirago G, Zampieri S, Narici MV",
+    "article": "NeuAge_YOUNG: Longitudinal and Extended-Field-of-View Quadriceps Ultrasound Dataset in Healthy Young Adults",
+    "journal": "J Cachexia Sarcopenia Muscle (2024;15(5):1797-1810) / OSF bf8ut",
+    "year": 2024,
+    "pmcid": "PMC11446718",
+    "doi": "10.17605/OSF.IO/BF8UT",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://osf.io/bf8ut/",
+    "source_file": "NeuAge_Young_Images/NAY_5/timepoint1/ANON_54, ANON_56, ANON_58.tiff",
+    "depth_note": "Esaote MyLab 70 (7.5 MHz 47mm linear array EFOV), ~9.5 cm field",
+    "modifications": "Cropped Esaote scanner chrome/annotations, rotated anterior-up (42 deg clockwise) for standard MSK anatomical orientation, optical-flow interpolated to 60 frames at 640x480 greyscale with interactive four-head quadriceps polygons."
+  }
+}

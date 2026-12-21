@@ -1,0 +1,72 @@
+{
+  "id": "toe_mortons_long_normal",
+  "title": "Plantar Forefoot \u2014 Interdigital Nerve in Webspace (Long Axis)",
+  "short_label": "Interdigital Nerve \u00b7 Long Axis",
+  "region": "toes",
+  "scan_window_id": "toes_mortons",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.2,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.018,
+        "y": -0.022,
+        "z": 0.006
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.004,
+        "y": -0.022,
+        "z": 0.006
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.026,
+        "y": -0.022,
+        "z": 0.006
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 sagittally right inside the 2nd\u20133rd or 3rd\u20134th intermetatarsal cleft to trace the slender interdigital nerve entering the webspace in continuity.",
+  "teaching_prompt": "Follow the sleek continuous linear Interdigital Nerve coursing calmly through uniform webspace adipose without focal fusiform neuroma enlargement.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX \u25c0 \u25b6 DIST (TOE WEB) \u00b7 Interdigital Nerve Long Axis",
+    "start": "Medial Web Margin",
+    "end": "Lateral Web Margin"
+  }
+}

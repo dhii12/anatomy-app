@@ -1,0 +1,29 @@
+{
+  "id": "thigh_skin_subcut",
+  "name": "Subcutaneous Tissue & Fascia Lata",
+  "region": "thigh",
+  "category": "skin_subcut",
+  "color": "#f59e0b",
+  "appears_in": [
+    "thigh_rf_trans_normal",
+    "thigh_quad_panoramic_trans",
+    "thigh_quad_long_normal"
+  ],
+  "how_to_find": "Most superficial curved band directly beneath the transducer footprint, bounded deeply by the bright linear fascia lata investing the quadriceps.",
+  "us_appearance": "Thin bright epidermal entry echo over hypoechoic adipose lobules traversed by fine curvilinear fibrous septa, ending in the crisp hyperechoic fascia lata.",
+  "function": "Superficial cutaneous envelope, adipose cushioning, and deep investing fascial sleeve (fascia lata) constraining the anterior thigh compartment.",
+  "common_pathologies": [
+    "Subcutaneous hematoma or contusion",
+    "Morel-Lavall\u00e9e degloving lesion",
+    "Superficial cellulitis / cobblestone edema"
+  ],
+  "symptoms_suggesting_involvement": [
+    "Localized anterior thigh swelling or bruising",
+    "Fluctuant superficial fluid collection after blunt trauma"
+  ],
+  "normal_measurements": "Typical anterior thigh subcutis thickness 4\u201314 mm depending on habitus.",
+  "scan_tips": "Use generous coupling gel and light transducer pressure so superficial veins and thin subcutaneous fat are not compressed flat.",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

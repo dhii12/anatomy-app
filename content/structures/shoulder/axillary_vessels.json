@@ -1,0 +1,18 @@
+{
+  "id": "axillary_vessels",
+  "name": "Axillary artery & vein (circumflex branches)",
+  "region": "shoulder",
+  "category": "vessel",
+  "color": "#ef4444",
+  "appears_in": ["live_3d_shoulder"],
+  "how_to_find": "Round/tubular anechoic (dark) lumina with crisp bright walls anteriorly below the coracoid and wrapping around the humeral neck, with subtle posterior enhancement.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": ["PLACEHOLDER — Derek to confirm"],
+  "symptoms_suggesting_involvement": ["PLACEHOLDER — Derek to confirm"],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

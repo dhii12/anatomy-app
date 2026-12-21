@@ -1,0 +1,13 @@
+{
+  "id": "distal_triceps_tendon",
+  "name": "Distal Triceps Brachii Tendon",
+  "short_name": "Distal Triceps Tendon",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Conjoint three-head extensor tendon inserting broadly onto the posterior olecranon process.",
+  "sonographic_appearance": "Thick parallel bright fibrillar band coursing horizontally onto the olecranon tip over the posterior fat pad.",
+  "how_to_find": "Scan posteriorly with elbow flexed 90\u00b0 longitudinally and transversely just proximal to the olecranon.",
+  "clinical_pearls": [
+    "Look for avulsed osseous flecks ('flake sign') off the olecranon tip in acute partial or full-thickness tears."
+  ]
+}

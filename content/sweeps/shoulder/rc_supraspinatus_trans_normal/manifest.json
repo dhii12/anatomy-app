@@ -1,0 +1,80 @@
+{
+  "id": "rc_supraspinatus_trans_normal",
+  "title": "Rotator cuff — supraspinatus transverse sweep",
+  "short_label": "Supraspinatus — Transverse",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_supraspinatus",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 4,
+  "fps": 18,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.175,
+        "y": 0.255,
+        "z": 0.068
+      },
+      "normal": {
+        "x": 0.58,
+        "y": 0.54,
+        "z": 0.61
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.192,
+        "y": 0.264,
+        "z": 0.038
+      },
+      "normal": {
+        "x": 0.72,
+        "y": 0.58,
+        "z": 0.38
+      },
+      "t": 0.35
+    },
+    {
+      "point": {
+        "x": 0.198,
+        "y": 0.266,
+        "z": 0.005
+      },
+      "normal": {
+        "x": 0.81,
+        "y": 0.57,
+        "z": 0.12
+      },
+      "t": 0.7
+    },
+    {
+      "point": {
+        "x": 0.192,
+        "y": 0.258,
+        "z": -0.028
+      },
+      "normal": {
+        "x": 0.78,
+        "y": 0.52,
+        "z": -0.35
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "DRAFT FOR REVIEW: Right shoulder transverse (short-axis 0°) — probe marker faces posteriorly (screen left = posterior supraspinatus dome; screen right = anterior rotator interval / biceps). Glide smoothly left-to-right from posterior toward anterior.",
+  "teaching_prompt": "DRAFT FOR REVIEW: Right shoulder view — start posteriorly on the uniform \"bicycle tire\" supraspinatus arch (left of slider), then glide right toward the anterior rotator interval and watch the compact horizontally oval biceps long head tendon enter inline on the RIGHT (anterior) side of the scan.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null
+}

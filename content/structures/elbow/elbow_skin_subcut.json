@@ -1,0 +1,27 @@
+{
+  "id": "elbow_skin_subcut",
+  "name": "Skin & subcutaneous tissue",
+  "region": "elbow",
+  "category": "skin_subcut",
+  "color": "#f59e0b",
+  "appears_in": [
+    "elb_cet_long_normal",
+    "elb_cet_trans_normal",
+    "elb_ulnar_trans_normal",
+    "elb_ulnar_long_normal"
+  ],
+  "how_to_find": "Thin bright dermal stripe over hypoechoic subcutis immediately beneath the probe.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "symptoms_suggesting_involvement": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

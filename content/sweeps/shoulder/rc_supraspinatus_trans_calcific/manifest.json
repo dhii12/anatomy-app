@@ -1,0 +1,83 @@
+{
+  "id": "rc_supraspinatus_trans_calcific",
+  "title": "Pathology — supraspinatus calcific tendinosis (transverse)",
+  "short_label": "Supraspinatus — Calcific Tendinosis",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_supraspinatus",
+  "mode": "pathological",
+  "pathology_name": "Calcific tendinosis",
+  "whats_different": "PLACEHOLDER — Derek to confirm",
+  "anatomical_counterpart_id": "rc_supraspinatus_trans_normal",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 4,
+  "fps": 18,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.1763,
+        "y": 0.0687,
+        "z": 0.0315
+      },
+      "normal": {
+        "x": -0.4505,
+        "y": 0.0655,
+        "z": 0.8904
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.1955,
+        "y": 0.0923,
+        "z": 0.0161
+      },
+      "normal": {
+        "x": -0.5806,
+        "y": 0.6302,
+        "z": 0.5155
+      },
+      "t": 0.35
+    },
+    {
+      "point": {
+        "x": -0.2043,
+        "y": 0.0986,
+        "z": -0.0161
+      },
+      "normal": {
+        "x": -0.6366,
+        "y": 0.7615,
+        "z": 0.1218
+      },
+      "t": 0.7
+    },
+    {
+      "point": {
+        "x": -0.2021,
+        "y": 0.0928,
+        "z": -0.0522
+      },
+      "normal": {
+        "x": -0.5986,
+        "y": 0.5993,
+        "z": -0.5316
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "DRAFT FOR REVIEW: Same supraspinatus transverse window — sweep smoothly across the bright intratendinous calcific focus and verify orthogonal views to confirm intratendinous location.",
+  "teaching_prompt": "DRAFT FOR REVIEW: Notice the intense bright intratendinous arc casting a clean posterior acoustic shadow that blanks out the underlying humeral cortex.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null
+}

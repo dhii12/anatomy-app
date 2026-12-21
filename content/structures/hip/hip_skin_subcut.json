@@ -1,0 +1,14 @@
+{
+  "id": "hip_skin_subcut",
+  "name": "Skin & Subcutaneous Tissue",
+  "short_name": "Skin & Subcutis",
+  "category": "soft_tissue",
+  "color": "#94a3b8",
+  "summary": "Superficial dermal layer and subcutaneous adipose lobules overlying the inguinal crease and anterior thigh.",
+  "sonographic_appearance": "Thin echogenic epidermis/dermis at the top of the field over hypoechoic fat lobules interlaced with thin horizontal echogenic connective septa.",
+  "how_to_find": "Topmost 0.5\u20131.0 cm layer immediately beneath the transducer footprint.",
+  "clinical_pearls": [
+    "Maintain gentle, steady transducer pressure to avoid compressing the superficial femoral vein when assessing DVT.",
+    "Superficial inguinal lymph nodes may normally appear as small oval structures with an echogenic fatty hilum in this layer."
+  ]
+}

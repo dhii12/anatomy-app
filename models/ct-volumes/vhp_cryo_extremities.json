@@ -1,0 +1,1861 @@
+{
+  "source": "v6 Bilateral 3D-Tracked Septum-Locked Extremity Muscle & Full-Marrow Bone Atlas (Cadaver + Real CT)",
+  "licence": "NIH NLM Visible Human Project Terms & Conditions (Public Domain) + Original Patch & Pixel Segmentation",
+  "voxel_dims": [
+    512,
+    320,
+    384
+  ],
+  "id_offset": 300,
+  "count": 168,
+  "labels": [
+    {
+      "id": 1,
+      "code": "ext_humerus_right",
+      "name": "Right Humerus",
+      "category": "bones",
+      "color": [
+        245,
+        228,
+        188
+      ]
+    },
+    {
+      "id": 2,
+      "code": "ext_humerus_left",
+      "name": "Left Humerus",
+      "category": "bones",
+      "color": [
+        245,
+        228,
+        188
+      ]
+    },
+    {
+      "id": 3,
+      "code": "ext_radius_right",
+      "name": "Right Radius",
+      "category": "bones",
+      "color": [
+        245,
+        228,
+        188
+      ]
+    },
+    {
+      "id": 4,
+      "code": "ext_radius_left",
+      "name": "Left Radius",
+      "category": "bones",
+      "color": [
+        245,
+        228,
+        188
+      ]
+    },
+    {
+      "id": 5,
+      "code": "ext_ulna_right",
+      "name": "Right Ulna",
+      "category": "bones",
+      "color": [
+        240,
+        222,
+        180
+      ]
+    },
+    {
+      "id": 6,
+      "code": "ext_ulna_left",
+      "name": "Left Ulna",
+      "category": "bones",
+      "color": [
+        240,
+        222,
+        180
+      ]
+    },
+    {
+      "id": 7,
+      "code": "ext_hand_bones_right",
+      "name": "Right Carpal & Hand Bones",
+      "category": "bones",
+      "color": [
+        242,
+        225,
+        185
+      ]
+    },
+    {
+      "id": 8,
+      "code": "ext_hand_bones_left",
+      "name": "Left Carpal & Hand Bones",
+      "category": "bones",
+      "color": [
+        242,
+        225,
+        185
+      ]
+    },
+    {
+      "id": 9,
+      "code": "deltoid_right",
+      "name": "Right Deltoid",
+      "category": "muscles",
+      "color": [
+        238,
+        102,
+        102
+      ]
+    },
+    {
+      "id": 10,
+      "code": "deltoid_left",
+      "name": "Left Deltoid",
+      "category": "muscles",
+      "color": [
+        238,
+        102,
+        102
+      ]
+    },
+    {
+      "id": 11,
+      "code": "biceps_brachii_right",
+      "name": "Right Biceps Brachii",
+      "category": "muscles",
+      "color": [
+        244,
+        106,
+        106
+      ]
+    },
+    {
+      "id": 12,
+      "code": "biceps_brachii_left",
+      "name": "Left Biceps Brachii",
+      "category": "muscles",
+      "color": [
+        244,
+        106,
+        106
+      ]
+    },
+    {
+      "id": 13,
+      "code": "coracobrachialis_right",
+      "name": "Right Coracobrachialis",
+      "category": "muscles",
+      "color": [
+        230,
+        122,
+        112
+      ]
+    },
+    {
+      "id": 14,
+      "code": "coracobrachialis_left",
+      "name": "Left Coracobrachialis",
+      "category": "muscles",
+      "color": [
+        230,
+        122,
+        112
+      ]
+    },
+    {
+      "id": 15,
+      "code": "brachialis_right",
+      "name": "Right Brachialis",
+      "category": "muscles",
+      "color": [
+        220,
+        92,
+        110
+      ]
+    },
+    {
+      "id": 16,
+      "code": "brachialis_left",
+      "name": "Left Brachialis",
+      "category": "muscles",
+      "color": [
+        220,
+        92,
+        110
+      ]
+    },
+    {
+      "id": 17,
+      "code": "triceps_brachii_right",
+      "name": "Right Triceps Brachii",
+      "category": "muscles",
+      "color": [
+        246,
+        124,
+        98
+      ]
+    },
+    {
+      "id": 18,
+      "code": "triceps_brachii_left",
+      "name": "Left Triceps Brachii",
+      "category": "muscles",
+      "color": [
+        246,
+        124,
+        98
+      ]
+    },
+    {
+      "id": 19,
+      "code": "brachioradialis_right",
+      "name": "Right Brachioradialis",
+      "category": "muscles",
+      "color": [
+        242,
+        114,
+        102
+      ]
+    },
+    {
+      "id": 20,
+      "code": "brachioradialis_left",
+      "name": "Left Brachioradialis",
+      "category": "muscles",
+      "color": [
+        242,
+        114,
+        102
+      ]
+    },
+    {
+      "id": 21,
+      "code": "forearm_flexors_right",
+      "name": "Right Forearm Flexors (FCR / FDS / FDP / FCU)",
+      "category": "muscles",
+      "color": [
+        232,
+        98,
+        112
+      ]
+    },
+    {
+      "id": 22,
+      "code": "forearm_flexors_left",
+      "name": "Left Forearm Flexors (FCR / FDS / FDP / FCU)",
+      "category": "muscles",
+      "color": [
+        232,
+        98,
+        112
+      ]
+    },
+    {
+      "id": 23,
+      "code": "forearm_extensors_right",
+      "name": "Right Forearm Extensors (ECR / ED / ECU)",
+      "category": "muscles",
+      "color": [
+        246,
+        128,
+        104
+      ]
+    },
+    {
+      "id": 24,
+      "code": "forearm_extensors_left",
+      "name": "Left Forearm Extensors (ECR / ED / ECU)",
+      "category": "muscles",
+      "color": [
+        246,
+        128,
+        104
+      ]
+    },
+    {
+      "id": 25,
+      "code": "hand_intrinsics_right",
+      "name": "Right Thenar & Hypothenar Muscles",
+      "category": "muscles",
+      "color": [
+        236,
+        112,
+        116
+      ]
+    },
+    {
+      "id": 26,
+      "code": "hand_intrinsics_left",
+      "name": "Left Thenar & Hypothenar Muscles",
+      "category": "muscles",
+      "color": [
+        236,
+        112,
+        116
+      ]
+    },
+    {
+      "id": 27,
+      "code": "ext_patella_right",
+      "name": "Right Patella",
+      "category": "bones",
+      "color": [
+        246,
+        232,
+        192
+      ]
+    },
+    {
+      "id": 28,
+      "code": "ext_patella_left",
+      "name": "Left Patella",
+      "category": "bones",
+      "color": [
+        246,
+        232,
+        192
+      ]
+    },
+    {
+      "id": 29,
+      "code": "ext_tibia_right",
+      "name": "Right Tibia",
+      "category": "bones",
+      "color": [
+        245,
+        228,
+        188
+      ]
+    },
+    {
+      "id": 30,
+      "code": "ext_tibia_left",
+      "name": "Left Tibia",
+      "category": "bones",
+      "color": [
+        245,
+        228,
+        188
+      ]
+    },
+    {
+      "id": 31,
+      "code": "ext_fibula_right",
+      "name": "Right Fibula",
+      "category": "bones",
+      "color": [
+        240,
+        222,
+        182
+      ]
+    },
+    {
+      "id": 32,
+      "code": "ext_fibula_left",
+      "name": "Left Fibula",
+      "category": "bones",
+      "color": [
+        240,
+        222,
+        182
+      ]
+    },
+    {
+      "id": 33,
+      "code": "ext_foot_bones_right",
+      "name": "Right Tarsal & Foot Bones",
+      "category": "bones",
+      "color": [
+        242,
+        224,
+        184
+      ]
+    },
+    {
+      "id": 34,
+      "code": "ext_foot_bones_left",
+      "name": "Left Tarsal & Foot Bones",
+      "category": "bones",
+      "color": [
+        242,
+        224,
+        184
+      ]
+    },
+    {
+      "id": 37,
+      "code": "rectus_femoris_right",
+      "name": "Right Rectus Femoris",
+      "category": "muscles",
+      "color": [
+        238,
+        96,
+        108
+      ]
+    },
+    {
+      "id": 38,
+      "code": "rectus_femoris_left",
+      "name": "Left Rectus Femoris",
+      "category": "muscles",
+      "color": [
+        238,
+        96,
+        108
+      ]
+    },
+    {
+      "id": 39,
+      "code": "vastus_lateralis_right",
+      "name": "Right Vastus Lateralis",
+      "category": "muscles",
+      "color": [
+        248,
+        114,
+        102
+      ]
+    },
+    {
+      "id": 40,
+      "code": "vastus_lateralis_left",
+      "name": "Left Vastus Lateralis",
+      "category": "muscles",
+      "color": [
+        248,
+        114,
+        102
+      ]
+    },
+    {
+      "id": 41,
+      "code": "vastus_intermedius_right",
+      "name": "Right Vastus Intermedius",
+      "category": "muscles",
+      "color": [
+        226,
+        98,
+        124
+      ]
+    },
+    {
+      "id": 42,
+      "code": "vastus_intermedius_left",
+      "name": "Left Vastus Intermedius",
+      "category": "muscles",
+      "color": [
+        226,
+        98,
+        124
+      ]
+    },
+    {
+      "id": 43,
+      "code": "vastus_medialis_right",
+      "name": "Right Vastus Medialis",
+      "category": "muscles",
+      "color": [
+        236,
+        116,
+        116
+      ]
+    },
+    {
+      "id": 44,
+      "code": "vastus_medialis_left",
+      "name": "Left Vastus Medialis",
+      "category": "muscles",
+      "color": [
+        236,
+        116,
+        116
+      ]
+    },
+    {
+      "id": 45,
+      "code": "sartorius_right",
+      "name": "Right Sartorius",
+      "category": "muscles",
+      "color": [
+        250,
+        134,
+        102
+      ]
+    },
+    {
+      "id": 46,
+      "code": "sartorius_left",
+      "name": "Left Sartorius",
+      "category": "muscles",
+      "color": [
+        250,
+        134,
+        102
+      ]
+    },
+    {
+      "id": 47,
+      "code": "gracilis_right",
+      "name": "Right Gracilis",
+      "category": "muscles",
+      "color": [
+        228,
+        118,
+        134
+      ]
+    },
+    {
+      "id": 48,
+      "code": "gracilis_left",
+      "name": "Left Gracilis",
+      "category": "muscles",
+      "color": [
+        228,
+        118,
+        134
+      ]
+    },
+    {
+      "id": 49,
+      "code": "adductor_longus_brevis_right",
+      "name": "Right Adductor Longus & Brevis",
+      "category": "muscles",
+      "color": [
+        216,
+        94,
+        116
+      ]
+    },
+    {
+      "id": 50,
+      "code": "adductor_longus_brevis_left",
+      "name": "Left Adductor Longus & Brevis",
+      "category": "muscles",
+      "color": [
+        216,
+        94,
+        116
+      ]
+    },
+    {
+      "id": 51,
+      "code": "adductor_magnus_right",
+      "name": "Right Adductor Magnus",
+      "category": "muscles",
+      "color": [
+        204,
+        88,
+        108
+      ]
+    },
+    {
+      "id": 52,
+      "code": "adductor_magnus_left",
+      "name": "Left Adductor Magnus",
+      "category": "muscles",
+      "color": [
+        204,
+        88,
+        108
+      ]
+    },
+    {
+      "id": 53,
+      "code": "biceps_femoris_right",
+      "name": "Right Biceps Femoris",
+      "category": "muscles",
+      "color": [
+        242,
+        104,
+        96
+      ]
+    },
+    {
+      "id": 54,
+      "code": "biceps_femoris_left",
+      "name": "Left Biceps Femoris",
+      "category": "muscles",
+      "color": [
+        242,
+        104,
+        96
+      ]
+    },
+    {
+      "id": 55,
+      "code": "semitendinosus_right",
+      "name": "Right Semitendinosus",
+      "category": "muscles",
+      "color": [
+        234,
+        122,
+        106
+      ]
+    },
+    {
+      "id": 56,
+      "code": "semitendinosus_left",
+      "name": "Left Semitendinosus",
+      "category": "muscles",
+      "color": [
+        234,
+        122,
+        106
+      ]
+    },
+    {
+      "id": 57,
+      "code": "semimembranosus_right",
+      "name": "Right Semimembranosus",
+      "category": "muscles",
+      "color": [
+        214,
+        92,
+        102
+      ]
+    },
+    {
+      "id": 58,
+      "code": "semimembranosus_left",
+      "name": "Left Semimembranosus",
+      "category": "muscles",
+      "color": [
+        214,
+        92,
+        102
+      ]
+    },
+    {
+      "id": 59,
+      "code": "popliteus_right",
+      "name": "Right Popliteus",
+      "category": "muscles",
+      "color": [
+        222,
+        104,
+        120
+      ]
+    },
+    {
+      "id": 60,
+      "code": "popliteus_left",
+      "name": "Left Popliteus",
+      "category": "muscles",
+      "color": [
+        222,
+        104,
+        120
+      ]
+    },
+    {
+      "id": 61,
+      "code": "tibialis_anterior_right",
+      "name": "Right Tibialis Anterior",
+      "category": "muscles",
+      "color": [
+        246,
+        112,
+        102
+      ]
+    },
+    {
+      "id": 62,
+      "code": "tibialis_anterior_left",
+      "name": "Left Tibialis Anterior",
+      "category": "muscles",
+      "color": [
+        246,
+        112,
+        102
+      ]
+    },
+    {
+      "id": 63,
+      "code": "extensor_digitorum_longus_right",
+      "name": "Right Extensor Digitorum Longus",
+      "category": "muscles",
+      "color": [
+        236,
+        128,
+        98
+      ]
+    },
+    {
+      "id": 64,
+      "code": "extensor_digitorum_longus_left",
+      "name": "Left Extensor Digitorum Longus",
+      "category": "muscles",
+      "color": [
+        236,
+        128,
+        98
+      ]
+    },
+    {
+      "id": 65,
+      "code": "fibularis_longus_brevis_right",
+      "name": "Right Peroneal Longus & Brevis",
+      "category": "muscles",
+      "color": [
+        244,
+        102,
+        122
+      ]
+    },
+    {
+      "id": 66,
+      "code": "fibularis_longus_brevis_left",
+      "name": "Left Peroneal Longus & Brevis",
+      "category": "muscles",
+      "color": [
+        244,
+        102,
+        122
+      ]
+    },
+    {
+      "id": 67,
+      "code": "gastrocnemius_medial_right",
+      "name": "Right Gastrocnemius (Medial Head)",
+      "category": "muscles",
+      "color": [
+        238,
+        96,
+        104
+      ]
+    },
+    {
+      "id": 68,
+      "code": "gastrocnemius_medial_left",
+      "name": "Left Gastrocnemius (Medial Head)",
+      "category": "muscles",
+      "color": [
+        238,
+        96,
+        104
+      ]
+    },
+    {
+      "id": 69,
+      "code": "gastrocnemius_lateral_right",
+      "name": "Right Gastrocnemius (Lateral Head)",
+      "category": "muscles",
+      "color": [
+        248,
+        118,
+        112
+      ]
+    },
+    {
+      "id": 70,
+      "code": "gastrocnemius_lateral_left",
+      "name": "Left Gastrocnemius (Lateral Head)",
+      "category": "muscles",
+      "color": [
+        248,
+        118,
+        112
+      ]
+    },
+    {
+      "id": 71,
+      "code": "soleus_right",
+      "name": "Right Soleus",
+      "category": "muscles",
+      "color": [
+        218,
+        92,
+        112
+      ]
+    },
+    {
+      "id": 72,
+      "code": "soleus_left",
+      "name": "Left Soleus",
+      "category": "muscles",
+      "color": [
+        218,
+        92,
+        112
+      ]
+    },
+    {
+      "id": 73,
+      "code": "tibialis_posterior_right",
+      "name": "Right Tibialis Posterior",
+      "category": "muscles",
+      "color": [
+        206,
+        96,
+        126
+      ]
+    },
+    {
+      "id": 74,
+      "code": "tibialis_posterior_left",
+      "name": "Left Tibialis Posterior",
+      "category": "muscles",
+      "color": [
+        206,
+        96,
+        126
+      ]
+    },
+    {
+      "id": 75,
+      "code": "flexor_digitorum_hallucis_right",
+      "name": "Right Flexor Digitorum & Hallucis Longus",
+      "category": "muscles",
+      "color": [
+        226,
+        110,
+        118
+      ]
+    },
+    {
+      "id": 76,
+      "code": "flexor_digitorum_hallucis_left",
+      "name": "Left Flexor Digitorum & Hallucis Longus",
+      "category": "muscles",
+      "color": [
+        226,
+        110,
+        118
+      ]
+    },
+    {
+      "id": 77,
+      "code": "plantar_intrinsics_right",
+      "name": "Right Plantar Intrinsic Muscles",
+      "category": "muscles",
+      "color": [
+        234,
+        108,
+        112
+      ]
+    },
+    {
+      "id": 78,
+      "code": "plantar_intrinsics_left",
+      "name": "Left Plantar Intrinsic Muscles",
+      "category": "muscles",
+      "color": [
+        234,
+        108,
+        112
+      ]
+    },
+    {
+      "id": 79,
+      "code": "axillary_artery_right",
+      "name": "Right Axillary Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 80,
+      "code": "axillary_artery_left",
+      "name": "Left Axillary Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 81,
+      "code": "axillary_vein_right",
+      "name": "Right Axillary Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 82,
+      "code": "axillary_vein_left",
+      "name": "Left Axillary Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 83,
+      "code": "brachial_artery_right",
+      "name": "Right Brachial Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 84,
+      "code": "brachial_artery_left",
+      "name": "Left Brachial Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 85,
+      "code": "brachial_vein_right",
+      "name": "Right Brachial Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 86,
+      "code": "brachial_vein_left",
+      "name": "Left Brachial Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 87,
+      "code": "radial_artery_right",
+      "name": "Right Radial Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 88,
+      "code": "radial_artery_left",
+      "name": "Left Radial Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 89,
+      "code": "ulnar_artery_right",
+      "name": "Right Ulnar Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 90,
+      "code": "ulnar_artery_left",
+      "name": "Left Ulnar Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 91,
+      "code": "cephalic_vein_right",
+      "name": "Right Cephalic Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 92,
+      "code": "cephalic_vein_left",
+      "name": "Left Cephalic Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 93,
+      "code": "basilic_vein_right",
+      "name": "Right Basilic Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 94,
+      "code": "basilic_vein_left",
+      "name": "Left Basilic Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 95,
+      "code": "femoral_artery_right",
+      "name": "Right Femoral Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 96,
+      "code": "femoral_artery_left",
+      "name": "Left Femoral Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 97,
+      "code": "femoral_vein_right",
+      "name": "Right Femoral Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 98,
+      "code": "femoral_vein_left",
+      "name": "Left Femoral Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 99,
+      "code": "deep_femoral_artery_right",
+      "name": "Right Deep Femoral Artery",
+      "category": "vessels",
+      "color": [
+        248,
+        113,
+        113
+      ]
+    },
+    {
+      "id": 100,
+      "code": "deep_femoral_artery_left",
+      "name": "Left Deep Femoral Artery",
+      "category": "vessels",
+      "color": [
+        248,
+        113,
+        113
+      ]
+    },
+    {
+      "id": 101,
+      "code": "great_saphenous_vein_right",
+      "name": "Right Great Saphenous Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 102,
+      "code": "great_saphenous_vein_left",
+      "name": "Left Great Saphenous Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 103,
+      "code": "popliteal_artery_right",
+      "name": "Right Popliteal Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 104,
+      "code": "popliteal_artery_left",
+      "name": "Left Popliteal Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 105,
+      "code": "popliteal_vein_right",
+      "name": "Right Popliteal Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 106,
+      "code": "popliteal_vein_left",
+      "name": "Left Popliteal Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 107,
+      "code": "anterior_tibial_artery_right",
+      "name": "Right Anterior Tibial Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 108,
+      "code": "anterior_tibial_artery_left",
+      "name": "Left Anterior Tibial Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 109,
+      "code": "anterior_tibial_vein_right",
+      "name": "Right Anterior Tibial Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 110,
+      "code": "anterior_tibial_vein_left",
+      "name": "Left Anterior Tibial Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 111,
+      "code": "posterior_tibial_artery_right",
+      "name": "Right Posterior Tibial Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 112,
+      "code": "posterior_tibial_artery_left",
+      "name": "Left Posterior Tibial Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 113,
+      "code": "posterior_tibial_vein_right",
+      "name": "Right Posterior Tibial Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 114,
+      "code": "posterior_tibial_vein_left",
+      "name": "Left Posterior Tibial Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 115,
+      "code": "fibular_artery_right",
+      "name": "Right Fibular (Peroneal) Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 116,
+      "code": "fibular_artery_left",
+      "name": "Left Fibular (Peroneal) Artery",
+      "category": "vessels",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    {
+      "id": 117,
+      "code": "fibular_vein_right",
+      "name": "Right Fibular (Peroneal) Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 118,
+      "code": "fibular_vein_left",
+      "name": "Left Fibular (Peroneal) Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 119,
+      "code": "small_saphenous_vein_right",
+      "name": "Right Small Saphenous Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 120,
+      "code": "small_saphenous_vein_left",
+      "name": "Left Small Saphenous Vein",
+      "category": "vessels",
+      "color": [
+        96,
+        165,
+        250
+      ]
+    },
+    {
+      "id": 121,
+      "code": "quadriceps_conjoint_tendon_right",
+      "name": "Right Quadriceps Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 122,
+      "code": "quadriceps_conjoint_tendon_left",
+      "name": "Left Quadriceps Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 123,
+      "code": "hamstring_conjoint_tendon_right",
+      "name": "Right Proximal Hamstring Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 124,
+      "code": "hamstring_conjoint_tendon_left",
+      "name": "Left Proximal Hamstring Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 125,
+      "code": "achilles_conjoint_tendon_right",
+      "name": "Right Calcaneal (Achilles) Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 126,
+      "code": "achilles_conjoint_tendon_left",
+      "name": "Left Calcaneal (Achilles) Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 127,
+      "code": "iliopsoas_conjoint_tendon_right",
+      "name": "Right Iliopsoas Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 128,
+      "code": "iliopsoas_conjoint_tendon_left",
+      "name": "Left Iliopsoas Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 129,
+      "code": "pes_anserinus_conjoint_tendon_right",
+      "name": "Right Pes Anserinus Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 130,
+      "code": "pes_anserinus_conjoint_tendon_left",
+      "name": "Left Pes Anserinus Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 131,
+      "code": "coracoid_conjoint_tendon_right",
+      "name": "Right Coracoid Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 132,
+      "code": "coracoid_conjoint_tendon_left",
+      "name": "Left Coracoid Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 133,
+      "code": "rotator_cuff_conjoint_tendon_right",
+      "name": "Right Rotator Cuff Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 134,
+      "code": "rotator_cuff_conjoint_tendon_left",
+      "name": "Left Rotator Cuff Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 135,
+      "code": "triceps_conjoint_tendon_right",
+      "name": "Right Triceps Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 136,
+      "code": "triceps_conjoint_tendon_left",
+      "name": "Left Triceps Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 137,
+      "code": "distal_biceps_conjoint_tendon_right",
+      "name": "Right Distal Biceps Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 138,
+      "code": "distal_biceps_conjoint_tendon_left",
+      "name": "Left Distal Biceps Conjoint Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 139,
+      "code": "common_extensor_tendon_right",
+      "name": "Right Common Extensor Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 140,
+      "code": "common_extensor_tendon_left",
+      "name": "Left Common Extensor Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 141,
+      "code": "common_flexor_tendon_right",
+      "name": "Right Common Flexor Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 142,
+      "code": "common_flexor_tendon_left",
+      "name": "Left Common Flexor Tendon",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 143,
+      "code": "inguinal_conjoint_tendon_right",
+      "name": "Right Inguinal Conjoint Tendon (Falx Inguinalis)",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 144,
+      "code": "inguinal_conjoint_tendon_left",
+      "name": "Left Inguinal Conjoint Tendon (Falx Inguinalis)",
+      "category": "ligaments",
+      "color": [
+        216,
+        180,
+        254
+      ]
+    },
+    {
+      "id": 145,
+      "code": "plantar_fascia_right",
+      "name": "Right Plantar Fascia (Plantar Aponeurosis)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 146,
+      "code": "plantar_fascia_left",
+      "name": "Left Plantar Fascia (Plantar Aponeurosis)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 147,
+      "code": "patellar_ligament_right",
+      "name": "Right Patellar Ligament",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 148,
+      "code": "patellar_ligament_left",
+      "name": "Left Patellar Ligament",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 149,
+      "code": "acl_right",
+      "name": "Right Anterior Cruciate Ligament (ACL)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 150,
+      "code": "acl_left",
+      "name": "Left Anterior Cruciate Ligament (ACL)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 151,
+      "code": "pcl_right",
+      "name": "Right Posterior Cruciate Ligament (PCL)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 152,
+      "code": "pcl_left",
+      "name": "Left Posterior Cruciate Ligament (PCL)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 153,
+      "code": "mcl_knee_right",
+      "name": "Right Medial Collateral Ligament (Knee)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 154,
+      "code": "mcl_knee_left",
+      "name": "Left Medial Collateral Ligament (Knee)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 155,
+      "code": "lcl_knee_right",
+      "name": "Right Lateral Collateral Ligament (Knee)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 156,
+      "code": "lcl_knee_left",
+      "name": "Left Lateral Collateral Ligament (Knee)",
+      "category": "ligaments",
+      "color": [
+        196,
+        181,
+        253
+      ]
+    },
+    {
+      "id": 157,
+      "code": "sciatic_nerve_right",
+      "name": "Right Sciatic Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 158,
+      "code": "sciatic_nerve_left",
+      "name": "Left Sciatic Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 159,
+      "code": "femoral_nerve_right",
+      "name": "Right Femoral Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 160,
+      "code": "femoral_nerve_left",
+      "name": "Left Femoral Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 161,
+      "code": "tibial_nerve_right",
+      "name": "Right Tibial Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 162,
+      "code": "tibial_nerve_left",
+      "name": "Left Tibial Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 163,
+      "code": "common_fibular_nerve_right",
+      "name": "Right Common Fibular Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 164,
+      "code": "common_fibular_nerve_left",
+      "name": "Left Common Fibular Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 165,
+      "code": "median_nerve_right",
+      "name": "Right Median Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 166,
+      "code": "median_nerve_left",
+      "name": "Left Median Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 167,
+      "code": "ulnar_nerve_right",
+      "name": "Right Ulnar Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 168,
+      "code": "ulnar_nerve_left",
+      "name": "Left Ulnar Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 169,
+      "code": "radial_nerve_right",
+      "name": "Right Radial Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    },
+    {
+      "id": 170,
+      "code": "radial_nerve_left",
+      "name": "Left Radial Nerve",
+      "category": "nerves",
+      "color": [
+        250,
+        204,
+        21
+      ]
+    }
+  ]
+}

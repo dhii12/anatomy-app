@@ -1,0 +1,72 @@
+{
+  "id": "fng_nv_trans_normal",
+  "title": "Palmar Finger \u2014 Proper Palmar Digital Artery & Nerve (Short Axis)",
+  "short_label": "Digital NV Bundle \u00b7 Short Axis",
+  "region": "fingers",
+  "scan_window_id": "fingers_digital_nv",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.6,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.01,
+        "y": -0.014,
+        "z": 0.018
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.62,
+        "z": 0.78
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.016,
+        "y": -0.013,
+        "z": 0.017
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.62,
+        "z": 0.78
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.042,
+        "y": -0.012,
+        "z": 0.016
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.62,
+        "z": 0.78
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Use feather-light probe contact on a thick gel cushion transversely across the palmar proximal phalanx so the tiny flanking digital arteries remain patent and round.",
+  "teaching_prompt": "Look symmetrically to both sides of the central oval flexor tendon: each palmar gutter houses a jet-black proper digital artery paired with a fine honeycomb digital nerve!",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "RAD NV BUNDLE \u25c0 \u25b6 ULN NV BUNDLE \u00b7 Digital Neurovascular Short Axis",
+    "start": "Proximal Phalanx Base",
+    "end": "Mid-Phalanx"
+  }
+}

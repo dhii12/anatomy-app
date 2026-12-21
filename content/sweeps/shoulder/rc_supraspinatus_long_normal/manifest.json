@@ -1,0 +1,80 @@
+{
+  "id": "rc_supraspinatus_long_normal",
+  "title": "Rotator cuff — supraspinatus longitudinal sweep",
+  "short_label": "Supraspinatus — Longitudinal",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_supraspinatus",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 4,
+  "fps": 18,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.178,
+        "y": 0.258,
+        "z": 0.062
+      },
+      "normal": {
+        "x": 0.62,
+        "y": 0.56,
+        "z": 0.55
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.194,
+        "y": 0.265,
+        "z": 0.028
+      },
+      "normal": {
+        "x": 0.76,
+        "y": 0.57,
+        "z": 0.31
+      },
+      "t": 0.4
+    },
+    {
+      "point": {
+        "x": 0.198,
+        "y": 0.264,
+        "z": -0.008
+      },
+      "normal": {
+        "x": 0.82,
+        "y": 0.56,
+        "z": -0.1
+      },
+      "t": 0.75
+    },
+    {
+      "point": {
+        "x": 0.19,
+        "y": 0.256,
+        "z": -0.036
+      },
+      "normal": {
+        "x": 0.76,
+        "y": 0.51,
+        "z": -0.4
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "DRAFT FOR REVIEW: Right shoulder longitudinal (long-axis 90°) — probe marker faces laterally (screen left = greater tuberosity; screen right = medial humeral head). Sweep smoothly left-to-right from posterior to anterior across the footprint.",
+  "teaching_prompt": "DRAFT FOR REVIEW: Right shoulder view — follow the classic \"bird's beak\" taper of the supraspinatus onto the compact upward \"ski-slope\" superior facet of the greater tuberosity on the LEFT (lateral), with the rounded humeral head and thin dark hyaline cartilage on the RIGHT (medial).",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null
+}

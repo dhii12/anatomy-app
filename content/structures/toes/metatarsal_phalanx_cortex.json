@@ -1,0 +1,13 @@
+{
+  "id": "metatarsal_phalanx_cortex",
+  "name": "Metatarsal Head & Proximal Phalanx Cortex",
+  "short_name": "Metatarsal / Phalanx",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "summary": "Osseous contours of the metatarsal heads (covered by thin dark hyaline cartilage) and proximal phalangeal bases.",
+  "sonographic_appearance": "Razor-bright smooth cortical outlines with pitch-black posterior acoustic shadowing.",
+  "how_to_find": "Deep osseous landmarks across all plantar and dorsal forefoot windows.",
+  "clinical_pearls": [
+    "Check the dorsal 1st metatarsal head hyaline cartilage for a bright 'double-contour sign' in crystal arthropathy (gout)."
+  ]
+}

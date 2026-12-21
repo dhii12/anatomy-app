@@ -1,0 +1,193 @@
+{
+  "region": "ankle",
+  "windows": [
+    {
+      "id": "ankle_achilles",
+      "region": "ankle",
+      "label": "Posterior Heel / Achilles Tendon",
+      "anchor_point": {
+        "x": 0,
+        "y": 0.02,
+        "z": -0.072
+      },
+      "surface_normal": {
+        "x": 0,
+        "y": 0.05,
+        "z": -0.99
+      },
+      "snap_radius_m": 0.03,
+      "contact_radius_m": 0.06,
+      "footprint_size_m": {
+        "width": 0.044,
+        "height": 0.012
+      },
+      "available_sweeps": [
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "ank_achilles_long_normal"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "ank_achilles_trans_normal"
+        }
+      ],
+      "camera_preset": {
+        "position": {
+          "x": -0.22,
+          "y": 0.08,
+          "z": -0.46
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    {
+      "id": "ankle_lateral_atfl",
+      "region": "ankle",
+      "label": "Lateral Ankle / ATFL Ligament",
+      "anchor_point": {
+        "x": -0.045,
+        "y": 0.002,
+        "z": 0.018
+      },
+      "surface_normal": {
+        "x": -0.88,
+        "y": 0.05,
+        "z": 0.47
+      },
+      "snap_radius_m": 0.03,
+      "contact_radius_m": 0.06,
+      "footprint_size_m": {
+        "width": 0.044,
+        "height": 0.012
+      },
+      "available_sweeps": [
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "ank_atfl_long_normal"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "ank_atfl_trans_normal"
+        }
+      ],
+      "camera_preset": {
+        "position": {
+          "x": -0.44,
+          "y": 0.08,
+          "z": 0.28
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    {
+      "id": "ankle_medial_tarsal",
+      "region": "ankle",
+      "label": "Medial Ankle / Tarsal Tunnel",
+      "anchor_point": {
+        "x": 0.042,
+        "y": 0.002,
+        "z": -0.004
+      },
+      "surface_normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": -0.38
+      },
+      "snap_radius_m": 0.03,
+      "contact_radius_m": 0.06,
+      "footprint_size_m": {
+        "width": 0.044,
+        "height": 0.012
+      },
+      "available_sweeps": [
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "ank_tarsal_trans_normal"
+        },
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "ank_tarsal_long_normal"
+        }
+      ],
+      "camera_preset": {
+        "position": {
+          "x": 0.42,
+          "y": 0.08,
+          "z": -0.22
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    {
+      "id": "ankle_plantar_fascia",
+      "region": "ankle",
+      "label": "Plantar Heel / Plantar Fascia",
+      "anchor_point": {
+        "x": 0.006,
+        "y": -0.078,
+        "z": 0.005
+      },
+      "surface_normal": {
+        "x": 0.0,
+        "y": -0.98,
+        "z": 0.14
+      },
+      "snap_radius_m": 0.03,
+      "contact_radius_m": 0.06,
+      "footprint_size_m": {
+        "width": 0.044,
+        "height": 0.012
+      },
+      "available_sweeps": [
+        {
+          "orientation": "longitudinal",
+          "angle_deg": 90,
+          "mode": "anatomical",
+          "sweep_id": "ank_plantar_long_normal"
+        },
+        {
+          "orientation": "transverse",
+          "angle_deg": 0,
+          "mode": "anatomical",
+          "sweep_id": "ank_plantar_trans_normal"
+        }
+      ],
+      "camera_preset": {
+        "position": {
+          "x": 0.26,
+          "y": -0.34,
+          "z": 0.32
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    }
+  ]
+}

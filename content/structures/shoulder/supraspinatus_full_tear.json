@@ -1,0 +1,18 @@
+{
+  "id": "supraspinatus_full_tear",
+  "name": "Full-thickness supraspinatus tear",
+  "region": "shoulder",
+  "category": "tendon",
+  "color": "#ef4444",
+  "appears_in": ["rc_supraspinatus_trans_tear", "live_3d_shoulder"],
+  "how_to_find": "Focal dark hypoechoic/anechoic discontinuity spanning full tendon thickness, with overlying deltoid sagging into the gap and a bright cartilage interface line below.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": ["PLACEHOLDER — Derek to confirm"],
+  "symptoms_suggesting_involvement": ["PLACEHOLDER — Derek to confirm"],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

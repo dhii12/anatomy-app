@@ -1,0 +1,72 @@
+{
+  "id": "wri_ext_long_normal",
+  "title": "Dorsal Wrist \u2014 Extensor Tendons & Radiocarpal Joint (Long Axis)",
+  "short_label": "Dorsal Extensors \u00b7 Long Axis",
+  "region": "wrist",
+  "scan_window_id": "wrist_dorsal_extensors",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.2,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.006,
+        "y": -0.032,
+        "z": -0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": -0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.001,
+        "y": -0.007,
+        "z": -0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": -0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.018,
+        "z": -0.026
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.04,
+        "z": -0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 longitudinally over the dorsal radiocarpal joint to inspect extensor tendon continuity and rule out dorsal radiocarpal synovitis or occult ganglion cysts.",
+  "teaching_prompt": "Follow the sleek superficial Dorsal Extensor Tendons gliding effortlessly across the dorsal distal radius, lunate, and capitate.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (RADIUS) \u25c0 \u25b6 DIST (CARPUS) \u00b7 Dorsal Extensors Long Axis",
+    "start": "Radial Side",
+    "end": "Ulnar Side"
+  }
+}

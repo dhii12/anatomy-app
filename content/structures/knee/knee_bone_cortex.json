@@ -1,0 +1,13 @@
+{
+  "id": "knee_bone_cortex",
+  "name": "Femur, Patella & Tibia Cortex",
+  "short_name": "Knee Bone Cortex",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "summary": "Articular bony landmarks (distal femur/trochlea, patella, tibial plateau & tuberosity).",
+  "sonographic_appearance": "Razor-bright hyperechoic cortical lines (with thin dark uniform hyaline cartilage over femoral trochlea) and black posterior acoustic shadowing.",
+  "how_to_find": "Deep osseous floor in every anterior, medial, and posterior knee window.",
+  "clinical_pearls": [
+    "Short-axis flexion views over the trochlear groove allow direct assessment of hyaline cartilage thickness and focal defects."
+  ]
+}

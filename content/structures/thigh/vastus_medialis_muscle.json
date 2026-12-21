@@ -1,0 +1,28 @@
+{
+  "id": "vastus_medialis_muscle",
+  "name": "M. vastus medialis",
+  "region": "thigh",
+  "category": "muscle",
+  "color": "#3b82f6",
+  "appears_in": [
+    "thigh_rf_trans_normal",
+    "thigh_quad_panoramic_trans"
+  ],
+  "how_to_find": "Medial flank of the anterior thigh (screen-right in right thigh transverse view), modest proximally and expanding markedly distally as the vastus medialis obliquus (VMO) approaching the superomedial patella.",
+  "us_appearance": "Hypoechoic muscle belly with fine fibroadipose septa hugging the medial femoral shaft and expanding medially in distal 30% thigh scans.",
+  "function": "Medial knee extensor; distal oblique fibers (VMO) actively counter lateral patellar tracking in terminal extension.",
+  "common_pathologies": [
+    "Selective VMO atrophy following ACL / knee injury",
+    "Medial quadriceps strain",
+    "Patellofemoral maltracking dysfunction"
+  ],
+  "symptoms_suggesting_involvement": [
+    "Medial peripatellar pain or giving way in terminal knee extension",
+    "Visible distal medial thigh wasting compared with contralateral limb"
+  ],
+  "normal_measurements": "Distal (30% femur) cross-sectional area expands rapidly to ~12\u201320 cm\u00b2.",
+  "scan_tips": "Slide distally to 30% femur length (~10 cm above patella) and compare thickness bilaterally when assessing post-surgical quadriceps wasting.",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

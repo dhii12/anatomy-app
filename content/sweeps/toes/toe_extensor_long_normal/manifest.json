@@ -1,0 +1,72 @@
+{
+  "id": "toe_extensor_long_normal",
+  "title": "Dorsal 1st MTP \u2014 EHL Extensor Tendon & Dorsal Capsule (Long Axis)",
+  "short_label": "Dorsal MTP & EHL \u00b7 Long Axis",
+  "region": "toes",
+  "scan_window_id": "toes_extensor",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.8,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.022,
+        "y": 0.024,
+        "z": -0.012
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": -0.06
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.004,
+        "y": 0.023,
+        "z": -0.012
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": -0.06
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.03,
+        "y": 0.022,
+        "z": -0.012
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": -0.06
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Float the 16 MHz probe longitudinally over the dorsal 1st MTP joint with ample gel to evaluate the EHL tendon, dorsal joint capsule, and hyaline cartilage.",
+  "teaching_prompt": "Check the sleek horizontal EHL Extensor Tendon gliding directly over the flat non-distended dorsal 1st MTP joint cleft and smooth cartilage-capped metatarsal head.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (1ST MT HEAD) \u25c0 \u25b6 DIST (PHALANX) \u00b7 Dorsal 1st MTP Long Axis",
+    "start": "Medial Aspect",
+    "end": "Lateral Aspect"
+  }
+}

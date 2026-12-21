@@ -1,0 +1,72 @@
+{
+  "id": "toe_plantar_plate_long_normal",
+  "title": "Plantar 2nd MTP \u2014 Plantar Plate & FDL Tendon (Long Axis)",
+  "short_label": "2nd MTP Plantar Plate \u00b7 Long Axis",
+  "region": "toes",
+  "scan_window_id": "toes_plantar_plate",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.022,
+        "y": -0.022,
+        "z": -0.004
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.06
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.003,
+        "y": -0.022,
+        "z": -0.004
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.06
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.028,
+        "y": -0.022,
+        "z": -0.004
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.06
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place 16 MHz hockey-stick probe sagittally under the 2nd MTP head while gently dorsiflexing the 2nd toe to tension the plantar plate and inspect its phalangeal base insertion.",
+  "teaching_prompt": "Spot the smooth homogeneous echogenic curved Plantar Plate hugging the dark hyaline cartilage of the 2nd metatarsal head directly deep to the bright FDL tendon.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (2ND MT HEAD) \u25c0 \u25b6 DIST (PHALANX) \u00b7 Plantar Plate Long Axis",
+    "start": "Medial Margin",
+    "end": "Lateral Margin"
+  }
+}

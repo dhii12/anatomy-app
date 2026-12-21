@@ -1,0 +1,72 @@
+{
+  "id": "toe_extensor_trans_normal",
+  "title": "Dorsal 1st MTP \u2014 EHL Tendon & Articular Cartilage (Short Axis)",
+  "short_label": "Dorsal MTP & EHL \u00b7 Short Axis",
+  "region": "toes",
+  "scan_window_id": "toes_extensor",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.8,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.022,
+        "y": 0.024,
+        "z": -0.012
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": -0.06
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.004,
+        "y": 0.023,
+        "z": -0.012
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": -0.06
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.03,
+        "y": 0.022,
+        "z": -0.012
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": -0.06
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 transversely across the dorsal 1st metatarsal head to assess the EHL cross-section and smooth dark hyaline cartilage rim.",
+  "teaching_prompt": "Verify the smooth uniform thin anechoic hyaline cartilage covering the dorsal 1st metatarsal head directly deep to the flat-oval EHL tendon (no bright gout double-contour).",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "MED \u25c0 \u25b6 LAT \u00b7 Dorsal 1st MTP Short Axis",
+    "start": "Metatarsal Head",
+    "end": "MTP Joint Line"
+  }
+}

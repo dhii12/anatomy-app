@@ -1,0 +1,72 @@
+{
+  "id": "knee_pop_long_normal",
+  "title": "Posterior Knee \u2014 Popliteal Vessels & Tibial Nerve (Long Axis)",
+  "short_label": "Popliteal Vessels \u00b7 Long Axis",
+  "region": "knee",
+  "scan_window_id": "knee_popliteal",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 5.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.002,
+        "y": 0.056,
+        "z": -0.068
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.02,
+        "z": -0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.002,
+        "y": 0.004,
+        "z": -0.067
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.02,
+        "z": -0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.002,
+        "y": -0.048,
+        "z": -0.066
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.02,
+        "z": -0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 longitudinally centered over the popliteal neurovascular bundle to assess arterial wall caliber, venous patency, and tibial nerve continuity.",
+  "teaching_prompt": "Compare the linear fascicular Tibial Nerve running immediately superficial to the straight horizontal anechoic Popliteal Vessels above the posterior knee cortex.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX \u25c0 \u25b6 DIST \u00b7 Popliteal Fossa Long Axis",
+    "start": "Medial Border",
+    "end": "Lateral Border"
+  }
+}

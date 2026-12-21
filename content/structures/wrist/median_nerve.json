@@ -1,0 +1,14 @@
+{
+  "id": "median_nerve",
+  "name": "Median Nerve (Carpal Tunnel)",
+  "short_name": "Median Nerve",
+  "category": "nerve",
+  "color": "#eab308",
+  "summary": "Primary sensory-motor nerve of the volar hand coursing superficially inside the carpal tunnel beneath the flexor retinaculum.",
+  "sonographic_appearance": "Classic flat-oval 'honeycomb' fascicular pattern in short axis; uniform parallel linear fascicles in long axis (less anisotropic than adjacent tendons).",
+  "how_to_find": "Immediately deep to the flexor retinaculum and superficial to the FDS/FDP tendons at the pisiform-scaphoid level.",
+  "clinical_pearls": [
+    "Normal CSA at the carpal tunnel inlet is < 10 mm\u00b2; CSA > 12 mm\u00b2 or wrist-to-forearm ratio > 1.4 indicates carpal tunnel syndrome.",
+    "Tilt the probe slightly \u2014 tendons turn dark (anisotropic) while the median nerve stays bright and clearly demarcated!"
+  ]
+}

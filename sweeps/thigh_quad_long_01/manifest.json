@@ -1,0 +1,60 @@
+{
+  "id": "thigh_quad_long_01",
+  "region": "thigh",
+  "view": "Quadriceps - longitudinal",
+  "orientation": "longitudinal",
+  "sweepDirection": "proximal-to-distal",
+  "depthCm": 3.3,
+  "frameCount": 180,
+  "fps": 30,
+  "frameSize": {
+    "width": 434,
+    "height": 376
+  },
+  "frames": {
+    "type": "stack",
+    "folder": "/sweeps/thigh_quad_long_01/frames/",
+    "pattern": "f_%04d.webp",
+    "startIndex": 1
+  },
+  "crop": {
+    "x": 120,
+    "y": 48,
+    "width": 434,
+    "height": 376,
+    "sourceWidth": 640,
+    "sourceHeight": 480,
+    "trimStartSec": 3.0,
+    "trimEndSec": 9.0,
+    "note": "Removed 3.0 s opening title card, SonoSite UI chrome, orientation dot, and depth scale; native 1:1 cropped B-mode pixels preserved with zero rescaling."
+  },
+  "probeTrack": {
+    "mesh": "thigh_skin",
+    "points": [
+      [-0.012, 0.145, 0.095],
+      [-0.008, 0.025, 0.088],
+      [-0.004, -0.105, 0.076]
+    ],
+    "longAxis": [0.02, -0.995, -0.09],
+    "t0": 0.0,
+    "t1": 1.0,
+    "startLabel": "Proximal thigh",
+    "endLabel": "Distal thigh"
+  },
+  "labelTrack": "/sweeps/thigh_quad_long_01/labels.json",
+  "presets": [
+    { "id": "proximal", "label": "Proximal Belly", "t": 0.04 },
+    { "id": "mid_septum", "label": "Mid-Thigh Septum", "t": 0.47 },
+    { "id": "transition", "label": "Fascial Plane", "t": 0.75 },
+    { "id": "distal_femur", "label": "Distal Shaft / Femur", "t": 0.94 }
+  ],
+  "source": {
+    "title": "Additional file 1: normal quadriceps muscle, longitudinal axis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3598820/",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "Tichter A, Riley DC. Crit Ultrasound J. 2013;5:3 (PMC3598820). CC BY 2.0. Trimmed past opening title slide and cropped to B-mode field.",
+    "modified": true
+  },
+  "status": "active"
+}

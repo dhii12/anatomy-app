@@ -1,0 +1,13 @@
+{
+  "id": "scalene_muscles",
+  "name": "Anterior & Middle Scalene Muscles",
+  "short_name": "Scalene Muscles",
+  "category": "muscle",
+  "color": "#14b8a6",
+  "summary": "Deep lateral neck muscles framing the interscalene groove that transmits the brachial plexus and subclavian artery.",
+  "sonographic_appearance": "Paired striated hypoechoic oval muscle bellies flanking the vertical C5\u2013C7 roots (anterior scalene medial/left, middle scalene lateral/right).",
+  "how_to_find": "Directly deep to SCM on both sides of the 'traffic light' brachial plexus stack.",
+  "clinical_pearls": [
+    "The interscalene groove lies strictly between the anterior and middle scalene fascial planes."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "interdigital_nerve_webspace",
+  "name": "Interdigital Nerve & Intermetatarsal Webspace (Morton Zone)",
+  "short_name": "Interdigital Nerve",
+  "category": "nerve",
+  "color": "#eab308",
+  "summary": "Common plantar digital nerve coursing beneath the deep transverse metatarsal ligament (DTML) between the 2nd\u20133rd or 3rd\u20134th metatarsal heads.",
+  "sonographic_appearance": "Uniform echogenic webspace fat containing a delicate horizontal DTML and tiny normal (< 3 mm) hypoechoic interdigital nerve.",
+  "how_to_find": "Plantar or dorsal transverse scan spanning two adjacent metatarsal heads while applying lateral forefoot squeeze (sonographic Mulder test).",
+  "clinical_pearls": [
+    "A well-defined hypoechoic ovoid mass > 5 mm herniating plantarward with an audible click on forefoot squeeze confirms Morton's neuroma."
+  ]
+}

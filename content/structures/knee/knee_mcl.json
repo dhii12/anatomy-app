@@ -1,0 +1,13 @@
+{
+  "id": "knee_mcl",
+  "name": "Medial Collateral Ligament (MCL)",
+  "short_name": "MCL",
+  "category": "ligament",
+  "color": "#a855f7",
+  "summary": "Primary valgus stabilizer spanning the medial femoral condyle to the proximal medial tibia in superficial and deep layers.",
+  "sonographic_appearance": "Sleek taut continuous hyperechoic fibrillar band bridging femur and tibia directly superficial to the medial meniscus.",
+  "how_to_find": "Coronal longitudinal plane centered over the medial joint line with knee slightly flexed and externally rotated.",
+  "clinical_pearls": [
+    "Dynamic gentle valgus stress tests MCL integrity and reveals deep meniscotibial or meniscofemoral sprains."
+  ]
+}

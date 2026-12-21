@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "sweeps": [
+    "/sweeps/thigh_quad_long_01/manifest.json",
+    "/sweeps/shoulder_rc_trans_01/manifest.json",
+    "/sweeps/shoulder_rc_long_01/manifest.json",
+    "/sweeps/arm_biceps_01/manifest.json",
+    "/sweeps/neck_vessels_trans_01/manifest.json",
+    "/sweeps/hip_anterior_01/manifest.json",
+    "/sweeps/wrist_carpal_trans_01/manifest.json"
+  ]
+}

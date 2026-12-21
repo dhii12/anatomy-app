@@ -1,0 +1,72 @@
+{
+  "id": "fng_flexor_long_normal",
+  "title": "Palmar Finger \u2014 FDS/FDP Flexor Tendons & A1 Pulley (Long Axis)",
+  "short_label": "Flexors & A1 Pulley \u00b7 Long Axis",
+  "region": "fingers",
+  "scan_window_id": "fingers_flexor_pulleys",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.8,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.022,
+        "y": -0.022,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.006,
+        "y": -0.021,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.034,
+        "y": -0.02,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": 0.08
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Use an 18 MHz hockey-stick probe with a generous standoff gel mound longitudinally over the palmar MCP joint; glide slightly radial \u2194 ulnar across the flexor sheath.",
+  "teaching_prompt": "Hover A1 / A2 Pulley to spot the razor-thin (< 0.6 mm) hypoechoic retinacular hood tethering the bright parallel FDS/FDP tendons snugly against the MCP joint.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (METACARPAL) \u25c0 \u25b6 DIST (PHALANX) \u00b7 Palmar MCP Long Axis",
+    "start": "Radial Border",
+    "end": "Ulnar Border"
+  }
+}

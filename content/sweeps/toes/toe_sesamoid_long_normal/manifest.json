@@ -1,0 +1,72 @@
+{
+  "id": "toe_sesamoid_long_normal",
+  "title": "Plantar 1st MTP \u2014 Medial Hallux Sesamoid & FHL Tendon (Long Axis)",
+  "short_label": "Hallux Sesamoid \u00b7 Long Axis",
+  "region": "toes",
+  "scan_window_id": "toes_sesamoids",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.02,
+        "y": -0.022,
+        "z": -0.022
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": -0.1
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.002,
+        "y": -0.022,
+        "z": -0.022
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": -0.1
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.024,
+        "y": -0.022,
+        "z": -0.022
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.99,
+        "z": -0.1
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 longitudinally under the medial sesamoid and glide laterally across the FHL tendon and lateral sesamoid to inspect smooth cortical contours (no fracture step).",
+  "teaching_prompt": "Trace the horizontal fibrillar FHL Tendon gliding cleanly over the smooth elongated cortex of the Hallux Sesamoid toward the 1st proximal phalanx.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (SESAMOID) \u25c0 \u25b6 DIST (PHALANX) \u00b7 1st MTP Long Axis",
+    "start": "Medial Sesamoid",
+    "end": "Lateral Sesamoid"
+  }
+}

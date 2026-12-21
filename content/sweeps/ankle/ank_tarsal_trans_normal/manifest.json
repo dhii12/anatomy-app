@@ -1,0 +1,72 @@
+{
+  "id": "ank_tarsal_trans_normal",
+  "title": "Medial Ankle \u2014 Tarsal Tunnel (Tom, Dick, And Very Nervous Harry \u00b7 Short Axis)",
+  "short_label": "Tarsal Tunnel \u00b7 Short Axis",
+  "region": "ankle",
+  "scan_window_id": "ankle_medial_tarsal",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.04,
+        "y": 0.036,
+        "z": -0.014
+      },
+      "normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": -0.38
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.041,
+        "y": 0.004,
+        "z": 0.0
+      },
+      "normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": -0.38
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.042,
+        "y": -0.028,
+        "z": 0.014
+      },
+      "normal": {
+        "x": 0.92,
+        "y": 0.04,
+        "z": -0.38
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place transducer transversely just posterior to the medial malleolus perpendicular to the medial tendons; glide from supramalleolar down around the medial malleolar curve.",
+  "teaching_prompt": "Read anterior-to-posterior: large Tibialis Posterior (left), smaller FDL (second), crisp black Posterior Tibial Artery + veins (center), and bright honeycomb Tibial Nerve (right)!",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "ANT (TP \u00b7 FDL) \u25c0 \u25b6 POST (VESSELS \u00b7 TIBIAL N.) \u00b7 Tarsal Tunnel Short Axis",
+    "start": "Proximal Retromalleolar",
+    "end": "Distal Sustentaculum"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "medial_ucl",
+  "name": "Medial Ulnar Collateral Ligament (Anterior Band)",
+  "short_name": "Medial UCL",
+  "category": "ligament",
+  "color": "#38bdf8",
+  "summary": "Primary valgus stabilizer of the elbow bridging the medial epicondyle to the sublime tubercle of the ulna.",
+  "sonographic_appearance": "Thin taut fan-like hyperechoic fibrillar band deep to the common flexor tendon spanning the dark ulnohumeral joint cleft.",
+  "how_to_find": "Immediately deep to the common flexor tendon crossing the triangular ulnohumeral joint gap.",
+  "clinical_pearls": [
+    "Apply gentle valgus stress dynamically at 30\u00b0 elbow flexion to measure ulnohumeral joint space widening."
+  ]
+}

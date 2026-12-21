@@ -1,0 +1,13 @@
+{
+  "id": "femoral_artery",
+  "name": "Common Femoral Artery",
+  "short_name": "Femoral Artery",
+  "category": "vessel",
+  "color": "#ef4444",
+  "summary": "Primary arterial trunk supplying the lower limb, entering the femoral triangle deep to the midpoint of the inguinal ligament.",
+  "sonographic_appearance": "Round, thick-walled, anechoic (black) pulsatile lumen with subtle posterior acoustic enhancement; non-compressible under normal probe pressure.",
+  "how_to_find": "Central landmark of the femoral triangle in short axis \u2014 sits directly medial to the femoral nerve and lateral to the femoral vein.",
+  "clinical_pearls": [
+    "Always trace slightly distally to distinguish the common femoral artery from its bifurcation into superficial and profunda (deep) femoral arteries."
+  ]
+}

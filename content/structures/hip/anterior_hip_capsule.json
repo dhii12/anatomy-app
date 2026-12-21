@@ -1,0 +1,14 @@
+{
+  "id": "anterior_hip_capsule",
+  "name": "Anterior Joint Capsule & Iliofemoral Ligament",
+  "short_name": "Anterior Capsule",
+  "category": "ligament",
+  "color": "#2dd4bf",
+  "summary": "Thickest capsular ligament in the human body reinforcing the anterior hip joint from the AIIS/acetabular rim down to the intertrochanteric line, enclosing the anterior joint recess.",
+  "sonographic_appearance": "Bright echogenic fibrillar band hugging the femoral head and dipping smoothly into a normal CONCAVE anterior recess along the femoral neck.",
+  "how_to_find": "In oblique long-axis view, trace the continuous echogenic band bridging directly from the acetabular labrum onto the femoral neck cortex.",
+  "clinical_pearls": [
+    "Normal anterior capsule-to-neck bone distance is typically < 5\u20137 mm (or < 2 mm side-to-side difference) with a concave contour.",
+    "Hip joint effusion turns this concave recess into a convex, hypoechoic/anechoic anterior bulge \u2014 the primary site for ultrasound-guided hip arthrocentesis."
+  ]
+}

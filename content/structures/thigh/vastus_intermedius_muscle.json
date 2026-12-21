@@ -1,0 +1,29 @@
+{
+  "id": "vastus_intermedius_muscle",
+  "name": "M. vastus intermedius",
+  "region": "thigh",
+  "category": "muscle",
+  "color": "#a855f7",
+  "appears_in": [
+    "thigh_rf_trans_normal",
+    "thigh_quad_panoramic_trans",
+    "thigh_quad_long_normal"
+  ],
+  "how_to_find": "Deep horseshoe-shaped quadriceps belly sitting directly underneath M. rectus femoris and the bright deep aponeurosis, draping immediately over the curved anterior femoral cortex.",
+  "us_appearance": "Moderately hypoechoic muscle layer separated from superficial quadriceps by a bright continuous intermuscular aponeurosis and bounded deeply by the blazing-white curved femoral cortex.",
+  "function": "Deep central knee extensor contributing the deep lamina of the trilaminar quadriceps tendon.",
+  "common_pathologies": [
+    "Deep quadriceps contusion against the femur ('charley horse')",
+    "Myositis ossificans traumatica (calcifying hematoma adjacent to cortex)",
+    "Deep intramuscular tear"
+  ],
+  "symptoms_suggesting_involvement": [
+    "Deep anterior thigh stiffness and restricted knee flexion following direct impact",
+    "Persistent hard mass developing 3\u20136 weeks post-contusion"
+  ],
+  "normal_measurements": "Mid-thigh anterior thickness ~16\u201326 mm between deep aponeurosis and anterior femoral cortex.",
+  "scan_tips": "Because M. vastus intermedius sits deep over bone, increase depth to 5\u20137 cm and slightly lower frequency (8\u201310 MHz) to inspect its entire interface along the femoral cortex.",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

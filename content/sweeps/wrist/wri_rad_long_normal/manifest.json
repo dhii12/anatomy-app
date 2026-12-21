@@ -1,0 +1,72 @@
+{
+  "id": "wri_rad_long_normal",
+  "title": "Volar-Radial Wrist \u2014 Radial Artery (Long Axis)",
+  "short_label": "Radial Artery \u00b7 Long Axis",
+  "region": "wrist",
+  "scan_window_id": "wrist_radial_artery",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.2,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.028,
+        "y": -0.052,
+        "z": 0.022
+      },
+      "normal": {
+        "x": 0.42,
+        "y": 0.04,
+        "z": 0.9
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.027,
+        "y": -0.028,
+        "z": 0.022
+      },
+      "normal": {
+        "x": 0.42,
+        "y": 0.04,
+        "z": 0.9
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.026,
+        "y": -0.004,
+        "z": 0.022
+      },
+      "normal": {
+        "x": 0.42,
+        "y": 0.04,
+        "z": 0.9
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 longitudinally directly over the radial artery centerline with light gel contact so the lumen stays wide open along its course.",
+  "teaching_prompt": "Observe the crisp parallel bright intimal walls of the straight anechoic Radial Artery coursing above the pronator quadratus and flat volar distal radius.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX \u25c0 \u25b6 DIST \u00b7 Radial Artery Long Axis",
+    "start": "Radial Edge",
+    "end": "Ulnar Edge"
+  }
+}

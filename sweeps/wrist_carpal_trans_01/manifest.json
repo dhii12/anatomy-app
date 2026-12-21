@@ -1,0 +1,29 @@
+{
+  "id": "wrist_carpal_trans_01",
+  "region": "wrist",
+  "view": "Wrist / median nerve / carpal tunnel - transverse",
+  "orientation": "transverse",
+  "sweepDirection": "proximal-to-distal",
+  "frameCount": 0,
+  "fps": 30,
+  "frames": null,
+  "crop": null,
+  "probeTrack": {
+    "mesh": "wrist_skin",
+    "points": [
+      [-0.006, 0.048, 0.032],
+      [-0.004, 0.004, 0.030],
+      [-0.002, -0.042, 0.028]
+    ],
+    "longAxis": [0.04, -0.995, -0.05],
+    "t0": 0.0,
+    "t1": 1.0,
+    "startLabel": "Distal forearm (PQ)",
+    "endLabel": "Distal carpal tunnel"
+  },
+  "labelTrack": null,
+  "presets": [],
+  "source": null,
+  "status": "placeholder_awaiting_derek_scan",
+  "placeholderNote": "Awaiting a continuous normal transverse wrist / median nerve / carpal tunnel cine sweep (Derek's own recording or an approved CC BY / CC0 source)."
+}

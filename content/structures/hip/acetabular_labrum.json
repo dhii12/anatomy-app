@@ -1,0 +1,13 @@
+{
+  "id": "acetabular_labrum",
+  "name": "Anterior Acetabular Labrum",
+  "short_name": "Acetabular Labrum",
+  "category": "ligament",
+  "color": "#a78bfa",
+  "summary": "Fibrocartilaginous ring rimming the bony acetabulum that deepens the hip socket and maintains the intra-articular suction seal.",
+  "sonographic_appearance": "Crisp, homogeneously hyperechoic solid triangular wedge anchored firmly to the bony acetabular rim.",
+  "how_to_find": "On long axis, look at the cranial (left) margin where the bony acetabulum meets the curved femoral head.",
+  "clinical_pearls": [
+    "A sharp linear anechoic cleft extending through the base or paralabral cyst adjacent to this triangle suggests an anterior labral tear."
+  ]
+}

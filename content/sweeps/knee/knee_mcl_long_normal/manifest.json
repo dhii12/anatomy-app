@@ -1,0 +1,72 @@
+{
+  "id": "knee_mcl_long_normal",
+  "title": "Medial Knee \u2014 MCL & Medial Meniscus (Long Axis)",
+  "short_label": "MCL & Meniscus \u00b7 Long Axis",
+  "region": "knee",
+  "scan_window_id": "knee_mcl",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.056,
+        "y": 0.042,
+        "z": 0.012
+      },
+      "normal": {
+        "x": 0.95,
+        "y": 0.02,
+        "z": 0.3
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.055,
+        "y": 0.0,
+        "z": 0.013
+      },
+      "normal": {
+        "x": 0.95,
+        "y": 0.02,
+        "z": 0.3
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.054,
+        "y": -0.042,
+        "z": 0.014
+      },
+      "normal": {
+        "x": 0.95,
+        "y": 0.02,
+        "z": 0.3
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Flex knee slightly with mild external hip rotation; place linear transducer coronally directly across the medial tibiofemoral joint line bridging femur (left) to tibia (right).",
+  "teaching_prompt": "Spot the textbook homogeneous triangular Medial Meniscus seated flush inside the V-shaped joint cleft immediately deep to the taut superficial and deep fibers of the MCL.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (FEMUR) \u25c0 \u25b6 DIST (TIBIA) \u00b7 Medial Knee Coronal Long Axis",
+    "start": "Anterior Medial Line",
+    "end": "Posterior Medial Line"
+  }
+}

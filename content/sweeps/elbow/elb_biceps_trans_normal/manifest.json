@@ -1,0 +1,72 @@
+{
+  "id": "elb_biceps_trans_normal",
+  "title": "Anterior Elbow \u2014 Distal Biceps, Brachial Artery & Median Nerve (Short Axis)",
+  "short_label": "Distal Biceps & Artery \u00b7 Short Axis",
+  "region": "elbow",
+  "scan_window_id": "elbow_distal_biceps",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.034,
+        "z": 0.046
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.008,
+        "y": 0.0,
+        "z": 0.045
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.012,
+        "y": -0.034,
+        "z": 0.044
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place transducer transversely across the anterior cubital fossa and glide distally into the radial neck; keep the round pulsatile brachial artery centered as your medial anchor.",
+  "teaching_prompt": "Read the cubital fossa lateral-to-medial: oval bright Distal Biceps Tendon (left), crisp round anechoic Brachial Artery (center), and honeycomb Median Nerve (right).",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "LAT (BICEPS) \u25c0 \u25b6 MED (ARTERY / NERVE) \u00b7 Cubital Fossa Short Axis",
+    "start": "Proximal Cubital Crease",
+    "end": "Distal Radial Tuberosity"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "rc_real_supraspinatus_long_normal",
+  "title": "Real clinical scan \u2014 normal supraspinatus (long axis)",
+  "short_label": "REAL \u00b7 Supraspinatus Long Axis (Normal)",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_supraspinatus",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.178,
+        "y": 0.258,
+        "z": 0.062
+      },
+      "normal": {
+        "x": 0.62,
+        "y": 0.56,
+        "z": 0.55
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.194,
+        "y": 0.265,
+        "z": 0.028
+      },
+      "normal": {
+        "x": 0.76,
+        "y": 0.57,
+        "z": 0.31
+      },
+      "t": 0.4
+    },
+    {
+      "point": {
+        "x": 0.198,
+        "y": 0.264,
+        "z": -0.008
+      },
+      "normal": {
+        "x": 0.82,
+        "y": 0.56,
+        "z": -0.1
+      },
+      "t": 0.75
+    },
+    {
+      "point": {
+        "x": 0.19,
+        "y": 0.256,
+        "z": -0.036
+      },
+      "normal": {
+        "x": 0.76,
+        "y": 0.51,
+        "z": -0.4
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Real normal right shoulder long-axis scan (Zitek et al., West J Emerg Med 2025, CC BY 4.0): transducer aligned parallel to the supraspinatus fibers showing the uniform, convex, fibrillar 'bird's beak' insertion onto the greater tuberosity.",
+  "teaching_prompt": "Inspect the crisp, homogeneous fibrillar supraspinatus tendon arching smoothly to its greater tuberosity footprint beneath the thin hypoechoic SASD bursa and deltoid muscle.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "LAT (GT) \u25c0 \u25b6 MED (HEAD) \u00b7 Normal Right Supraspinatus Long Axis",
+    "start": "Posterior Footprint",
+    "end": "Anterior Footprint"
+  },
+  "source_credit": {
+    "authors": "Zitek T, Farrow RA 2nd, Shalaby M, Puebla D, Sanoja A, Lopez E",
+    "article": "Supra-Short Ultrasound Protocol for Rotator Cuff Tears in the Emergency Department: Pilot Study",
+    "journal": "Western Journal of Emergency Medicine",
+    "year": 2025,
+    "pmcid": "PMC12591634",
+    "doi": "10.5811/westjem.46984",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_file": "wjem-26-1431-g002.jpg (panel b)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12591634/",
+    "depth_note": "approximate (~3.5 cm MSK linear preset)",
+    "modifications": "Cropped panel (b) clean B-mode field (excluding panel label and borders), normalized to 640x480 greyscale, and paired with gentle micro-sweep framing and interactive anatomical structure overlays."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "brachial_artery",
+  "name": "Brachial Artery & Median Nerve",
+  "short_name": "Brachial Artery",
+  "category": "vessel",
+  "color": "#ef4444",
+  "summary": "Main anterior neurovascular landmark of the cubital fossa running immediately medial to the distal biceps tendon.",
+  "sonographic_appearance": "Crisp round pulsatile anechoic (black) artery immediately medial to the biceps tendon and lateral to the honeycomb median nerve.",
+  "how_to_find": "Superficial anterior cubital fossa in short axis \u2014 serves as the ideal acoustic landmark to locate the distal biceps tendon laterally.",
+  "clinical_pearls": [
+    "Use the brachial artery as a natural acoustic window when tracking the distal biceps insertion."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "scm_muscle",
+  "name": "Sternocleidomastoid (SCM) Muscle",
+  "short_name": "SCM Muscle",
+  "category": "muscle",
+  "color": "#f43f5e",
+  "summary": "Superficial diagonal strap muscle forming the key acoustic roof over both the carotid sheath and interscalene groove.",
+  "sonographic_appearance": "Triangular/tapering striated hypoechoic muscle belly with fine bright fibroadipose septa directly superficial to the IJV and scalenes.",
+  "how_to_find": "Directly deep to subcutaneous tissue across lateral neck carotid and interscalene windows.",
+  "clinical_pearls": [
+    "Slide posteriorly to the lateral border of SCM to drop straight onto the interscalene groove and C5\u2013C7 roots."
+  ]
+}

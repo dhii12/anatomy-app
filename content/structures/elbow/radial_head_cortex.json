@@ -1,0 +1,25 @@
+{
+  "id": "radial_head_cortex",
+  "name": "Radial head cortex",
+  "region": "elbow",
+  "category": "bone",
+  "color": "#cbd5e1",
+  "appears_in": [
+    "elb_cet_long_normal",
+    "elb_cet_trans_normal"
+  ],
+  "how_to_find": "Squared-off bright distal cortex across the humeroradial joint cleft on the right.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "symptoms_suggesting_involvement": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

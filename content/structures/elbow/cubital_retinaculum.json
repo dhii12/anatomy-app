@@ -1,0 +1,24 @@
+{
+  "id": "cubital_retinaculum",
+  "name": "Cubital tunnel retinaculum (Osborne)",
+  "region": "elbow",
+  "category": "tendon",
+  "color": "#2dd4bf",
+  "appears_in": [
+    "elb_ulnar_trans_normal"
+  ],
+  "how_to_find": "Thin bright fibrous roof spanning from medial epicondyle to olecranon over the ulnar nerve.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "symptoms_suggesting_involvement": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

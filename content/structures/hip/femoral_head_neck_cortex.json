@@ -1,0 +1,13 @@
+{
+  "id": "femoral_head_neck_cortex",
+  "name": "Femoral Head & Neck Cortex",
+  "short_name": "Femoral Head / Neck",
+  "category": "bone",
+  "color": "#fbbf24",
+  "summary": "Spherical articular head (covered by smooth hyaline cartilage) and sloping femoral neck serving as the primary deep osseous landmark for anterior hip sonography.",
+  "sonographic_appearance": "Intensely bright, smooth hyperechoic curvilinear bone interface topped by a thin 1.5\u20132 mm anechoic hyaline cartilage rim, with clean black posterior acoustic shadowing.",
+  "how_to_find": "Forms the unmistakable deep bright convex arch (short & long axis) sloping distally into the femoral neck on long axis.",
+  "clinical_pearls": [
+    "Evaluate the head-neck junction concavity for cam-type femoroacetabular impingement (FAI) osseous bumps or cortical osteophytes in osteoarthritis."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "pip_volar_plate",
+  "name": "PIP / MCP Volar Plate",
+  "short_name": "Volar Plate",
+  "category": "ligament",
+  "color": "#06b6d4",
+  "summary": "Thick palmar fibrocartilaginous ligament preventing hyperextension of the PIP and MCP joints.",
+  "sonographic_appearance": "Crisp homogeneous echogenic triangular/trapezoidal pad spanning the dark joint cleft directly deep to the flexor tendons.",
+  "how_to_find": "Directly beneath FDS/FDP bridging the head of the proximal phalanx to the palmar base of the middle phalanx.",
+  "clinical_pearls": [
+    "Look for distal avulsion fractures or focal hypoechoic clefts at the middle-phalanx base after jammed-finger hyperextension injuries."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "thigh_quad_cine_long_normal",
+  "title": "Normal Quadriceps \u2014 Real Continuous Cine (Long Axis, CC BY 2.0)",
+  "short_label": "REAL CINE \u00b7 Normal Quadriceps Long",
+  "region": "thigh",
+  "scan_window_id": "thigh_quad_cine",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 3.3,
+  "fps": 10,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.092,
+        "y": -0.195,
+        "z": 0.086
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.09,
+        "y": -0.265,
+        "z": 0.08
+      },
+      "normal": {
+        "x": -0.08,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.088,
+        "y": -0.335,
+        "z": 0.07
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.03,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place the high-frequency linear probe longitudinally over the anterior thigh (3.3 cm superficial setting). Sweep smoothly along the long axis to observe continuous real-time fibrillar pennation of M. rectus femoris above the bright deep aponeurosis and M. vastus intermedius.",
+  "teaching_prompt": "Real continuous bedside ultrasound cine of normal anterior thigh musculature (Tichter & Riley, Critical Ultrasound Journal 2013, CC BY 2.0). Press Play or scrub to inspect normal fibrillar architecture and dynamic probe sweeping.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX \u25c0 \u25b6 DIST \u00b7 Normal Quadriceps Continuous Long-Axis Cine (3.3 cm)",
+    "start": "Cine Start (0.0 s)",
+    "end": "Cine End (6.0 s)"
+  },
+  "source_credit": {
+    "authors": "Tichter A, Riley D",
+    "article": "Emergency department diagnosis of a quadriceps intramuscular loculated abscess/pyomyositis using dynamic compression bedside ultrasonography (Additional File 1 \u2014 Normal Quadriceps Muscle)",
+    "journal": "Critical Ultrasound Journal (2013; 5:3)",
+    "year": 2013,
+    "pmcid": "PMC3675374",
+    "doi": "10.1186/2036-7902-5-3",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Emergency-department-diagnosis-of-a-quadriceps-intramuscular-loculated-abscesspyomyositis-using-2036-7902-5-3-S1.ogv",
+    "source_file": "2036-7902-5-3-S1.ogv (normal quadriceps muscle control clip)",
+    "depth_note": "High-frequency linear bedside probe, 3.3 cm depth",
+    "modifications": "Trimmed opening title slide (frames 0\u201388), cropped scanner chrome and depth scale strictly to clean B-mode field (x=122..554, y=32..422), removed corner marker dot, resampled 6.0 s continuous clip to 60 greyscale WebP frames (640x480) with interactive layer overlays."
+  }
+}

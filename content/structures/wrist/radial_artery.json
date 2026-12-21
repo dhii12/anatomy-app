@@ -1,0 +1,13 @@
+{
+  "id": "radial_artery",
+  "name": "Radial Artery & FCR Tendon",
+  "short_name": "Radial Artery",
+  "category": "vessel",
+  "color": "#ef4444",
+  "summary": "Lateral volar arterial trunk coursing alongside the flexor carpi radialis (FCR) tendon over the distal radius.",
+  "sonographic_appearance": "Crisp round pulsatile anechoic (black) vessel in short axis and double-walled horizontal tube in long axis, flanked by tiny paired veins.",
+  "how_to_find": "Radial-volar wrist pulse groove directly superficial to pronator quadratus and the flat volar distal radius.",
+  "clinical_pearls": [
+    "Always identify the radial artery before any volar-radial ganglion aspiration or wrist joint injection."
+  ]
+}

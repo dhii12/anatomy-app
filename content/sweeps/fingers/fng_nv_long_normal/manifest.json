@@ -1,0 +1,72 @@
+{
+  "id": "fng_nv_long_normal",
+  "title": "Palmar-Lateral Finger \u2014 Proper Palmar Digital NV Bundle (Long Axis)",
+  "short_label": "Digital NV Bundle \u00b7 Long Axis",
+  "region": "fingers",
+  "scan_window_id": "fingers_digital_nv",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.6,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.01,
+        "y": -0.014,
+        "z": 0.018
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.62,
+        "z": 0.78
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.016,
+        "y": -0.013,
+        "z": 0.017
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.62,
+        "z": 0.78
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.042,
+        "y": -0.012,
+        "z": 0.016
+      },
+      "normal": {
+        "x": 0.0,
+        "y": -0.62,
+        "z": 0.78
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 longitudinally along the radial or ulnar palmar gutter of the proximal phalanx with minimal pressure to trace nerve continuity and exclude traumatic neuromas.",
+  "teaching_prompt": "Follow the fine continuous parallel neurovascular tract coursing horizontally above the flat bright palmar phalangeal shaft cortex.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX \u25c0 \u25b6 DIST \u00b7 Digital NV Bundle Long Axis",
+    "start": "Palmar Border",
+    "end": "Lateral Border"
+  }
+}

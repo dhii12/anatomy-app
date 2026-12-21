@@ -1,0 +1,24 @@
+{
+  "id": "fdl_tendon",
+  "name": "Flexor digitorum longus (FDL) tendon",
+  "region": "ankle",
+  "category": "tendon",
+  "color": "#fb7185",
+  "appears_in": [
+    "ank_tarsal_trans_normal"
+  ],
+  "how_to_find": "Smaller bright oval tendon immediately posterior to the tibialis posterior tendon.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "symptoms_suggesting_involvement": [
+    "PLACEHOLDER — Derek to confirm"
+  ],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

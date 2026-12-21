@@ -1,0 +1,72 @@
+{
+  "id": "hip_anterior_trans_normal",
+  "title": "Anterior Hip \u2014 Short Axis (Femoral Triangle & Iliopsoas)",
+  "short_label": "Anterior Hip \u00b7 Short Axis",
+  "region": "hip",
+  "scan_window_id": "hip_anterior_joint",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 5.0,
+  "fps": 15,
+  "frame_count": 60,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.png",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.095,
+        "y": 0.025,
+        "z": 0.088
+      },
+      "normal": {
+        "x": -0.1,
+        "y": 0.06,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.095,
+        "y": -0.015,
+        "z": 0.088
+      },
+      "normal": {
+        "x": -0.1,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.095,
+        "y": -0.055,
+        "z": 0.086
+      },
+      "normal": {
+        "x": -0.1,
+        "y": 0.02,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Place linear transducer transversely just below the inguinal crease over the right anterior hip. Identify the pulsatile femoral artery, compressible medial femoral vein, lateral honeycomb femoral nerve under fascia iliaca, and the iliopsoas muscle & tendon over the femoral head.",
+  "teaching_prompt": "Hover or click any structure in the Inspect list to highlight it directly on the short-axis anterior hip scan (lateral \u2192 medial: Sartorius, Iliopsoas, Femoral Nerve, Femoral Artery, Femoral Vein).",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "LAT \u25c0 \u25b6 MED \u00b7 Right Anterior Hip Short Axis (Femoral Triangle)",
+    "start": "Cranial (Inguinal Crease)",
+    "end": "Caudal (Femoral Head)"
+  }
+}

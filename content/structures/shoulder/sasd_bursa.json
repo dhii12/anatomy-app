@@ -1,0 +1,22 @@
+{
+  "id": "sasd_bursa",
+  "name": "Subacromial–subdeltoid (SASD) bursa",
+  "region": "shoulder",
+  "category": "bursa",
+  "color": "#38bdf8",
+  "appears_in": [
+    "rc_supraspinatus_trans_normal",
+    "rc_supraspinatus_long_normal",
+    "rc_subscapularis_long_normal"
+  ],
+  "how_to_find": "Thin dark curvilinear line sandwiched between two bright peribursal fat planes, right between the deltoid and supraspinatus tendon.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": ["PLACEHOLDER — Derek to confirm"],
+  "symptoms_suggesting_involvement": ["PLACEHOLDER — Derek to confirm"],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

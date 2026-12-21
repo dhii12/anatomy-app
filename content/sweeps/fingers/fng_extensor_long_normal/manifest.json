@@ -1,0 +1,72 @@
+{
+  "id": "fng_extensor_long_normal",
+  "title": "Dorsal Finger \u2014 Extensor Hood & Central Slip (Long Axis)",
+  "short_label": "Extensor Hood \u00b7 Long Axis",
+  "region": "fingers",
+  "scan_window_id": "fingers_extensor_hood",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.016,
+        "y": 0.022,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": 0.08
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.014,
+        "y": 0.021,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": 0.08
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.044,
+        "y": 0.02,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": 0.08
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Float an 18 MHz probe on a gel pillow longitudinally over the dorsal MCP/PIP joint to keep the ultra-superficial extensor hood crisp inside the focal zone.",
+  "teaching_prompt": "Track the wafer-thin continuous bright Dorsal Extensor Hood gliding immediately beneath skin across the dorsal joint cleft and inserting onto the dorsal phalangeal base.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX \u25c0 \u25b6 DIST \u00b7 Dorsal Finger Extensor Long Axis",
+    "start": "Radial Aspect",
+    "end": "Ulnar Aspect"
+  }
+}

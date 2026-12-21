@@ -1,0 +1,29 @@
+{
+  "id": "shoulder_rc_long_01",
+  "region": "shoulder",
+  "view": "Rotator cuff (supraspinatus) - longitudinal",
+  "orientation": "longitudinal",
+  "sweepDirection": "anterior-to-posterior",
+  "frameCount": 0,
+  "fps": 30,
+  "frames": null,
+  "crop": null,
+  "probeTrack": {
+    "mesh": "shoulder_skin",
+    "points": [
+      [-0.026, 0.055, 0.052],
+      [-0.036, 0.060, 0.018],
+      [-0.042, 0.052, -0.020]
+    ],
+    "longAxis": [0.78, 0.62, 0.0],
+    "t0": 0.0,
+    "t1": 1.0,
+    "startLabel": "Anterior margin",
+    "endLabel": "Posterior margin"
+  },
+  "labelTrack": null,
+  "presets": [],
+  "source": null,
+  "status": "placeholder_awaiting_derek_scan",
+  "placeholderNote": "Awaiting a continuous normal longitudinal supraspinatus cine sweep (Derek's own recording or an approved CC BY / CC0 source). Riley et al. (PMC3675373, CC BY 2.0) pathology clips are held separately for the Pathology toggle."
+}

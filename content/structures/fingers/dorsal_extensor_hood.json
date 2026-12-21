@@ -1,0 +1,13 @@
+{
+  "id": "dorsal_extensor_hood",
+  "name": "Dorsal Extensor Hood, Central Slip & Sagittal Bands",
+  "short_name": "Extensor Hood",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Triangular dorsal extensor aponeurosis centering the EDC tendon at the MCP (sagittal bands) and inserting at PIP (central slip) & DIP (terminal tendon).",
+  "sonographic_appearance": "Wafer-thin bright fibrillar band directly beneath dorsal skin; thin lateral sagittal wings draping both sides of the MCP head in short axis.",
+  "how_to_find": "Immediately beneath dorsal digital skin over the MCP, PIP, and DIP joints.",
+  "clinical_pearls": [
+    "Dynamic MCP flexion in short axis instantly reveals extensor tendon subluxation from a torn radial sagittal band ('boxer's knuckle')."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "knee_pat_trans_normal",
+  "title": "Anterior Knee \u2014 Patellar Tendon & Hoffa's Fat Pad (Short Axis)",
+  "short_label": "Patellar Tendon \u00b7 Short Axis",
+  "region": "knee",
+  "scan_window_id": "knee_patellar",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.006,
+        "z": 0.066
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": -0.029,
+        "z": 0.064
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": -0.064,
+        "z": 0.062
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 transversely at the mid-patellar tendon and glide smoothly from the inferior patellar pole straight down to the tibial tuberosity.",
+  "teaching_prompt": "Highlight Patellar Tendon to check its flat-oval uniformly echogenic cross-section above Hoffa's infrapatellar fat pad.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "LAT \u25c0 \u25b6 MED \u00b7 Patellar Tendon Short Axis",
+    "start": "Inferior Patellar Pole",
+    "end": "Tibial Tuberosity"
+  }
+}

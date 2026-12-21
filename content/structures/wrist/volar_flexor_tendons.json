@@ -1,0 +1,13 @@
+{
+  "id": "volar_flexor_tendons",
+  "name": "Volar Flexor Tendons (FDS & FDP)",
+  "short_name": "Flexor Tendons (FDS/FDP)",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Nine digital flexor tendons (4 FDS, 4 FDP, 1 FPL) gliding smoothly inside the carpal canal.",
+  "sonographic_appearance": "Clustered bright speckled oval tendons in short axis; stacked parallel taut fibrillar bands (FDS over FDP) in long axis.",
+  "how_to_find": "Occupying the central carpal tunnel directly deep to the median nerve and flexor retinaculum.",
+  "clinical_pearls": [
+    "Have the patient gently wiggle individual fingers to verify independent gliding and differentiate tendons from the stationary median nerve."
+  ]
+}

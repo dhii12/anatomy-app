@@ -1,0 +1,13 @@
+{
+  "id": "flexor_retinaculum",
+  "name": "Flexor Retinaculum (Transverse Carpal Ligament)",
+  "short_name": "Flexor Retinaculum",
+  "category": "ligament",
+  "color": "#a855f7",
+  "summary": "Strong fibrous roof of the carpal tunnel bridging scaphoid/trapezium radially to pisiform/hamate ulnarly.",
+  "sonographic_appearance": "Thin taut smoothly curved echogenic band roofing the carpal tunnel superficial to the median nerve.",
+  "how_to_find": "Directly deep to the palmar subcutis spanning between scaphoid tubercle (left) and pisiform (right).",
+  "clinical_pearls": [
+    "Palmar bowing > 2\u20133 mm above the scaphoid-pisiform line supports elevated carpal tunnel pressure."
+  ]
+}

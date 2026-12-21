@@ -1,0 +1,13 @@
+{
+  "id": "finger_flexor_tendons",
+  "name": "Digital Flexor Tendons (FDS & FDP)",
+  "short_name": "FDS & FDP Tendons",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Flexor digitorum superficialis & profundus gliding smoothly inside the fibro-osseous digital flexor sheath.",
+  "sonographic_appearance": "Bright tightly packed parallel fibrillar bands in long axis; compact speckled oval bundle over the palmar phalanx in short axis.",
+  "how_to_find": "Palmar aspect of MCP and proximal/middle phalanges directly beneath the A1\u2013A4 pulleys.",
+  "clinical_pearls": [
+    "Dynamic gentle DIP flexion moves FDP alone while PIP flexion moves both FDS & FDP \u2014 immediately confirming tendon continuity."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "elb_ulnar_long_normal",
+  "title": "Posteromedial Elbow \u2014 Ulnar Nerve (Long Axis)",
+  "short_label": "Ulnar Nerve \u00b7 Long Axis",
+  "region": "elbow",
+  "scan_window_id": "elbow_cubital_ulnar",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 2.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.044,
+        "y": 0.034,
+        "z": -0.036
+      },
+      "normal": {
+        "x": 0.46,
+        "y": 0.02,
+        "z": -0.89
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.041,
+        "y": 0.002,
+        "z": -0.036
+      },
+      "normal": {
+        "x": 0.46,
+        "y": 0.02,
+        "z": -0.89
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.038,
+        "y": -0.03,
+        "z": -0.036
+      },
+      "normal": {
+        "x": 0.46,
+        "y": 0.02,
+        "z": -0.89
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Rotate 90\u00b0 longitudinally directly over the ulnar nerve inside the cubital groove to check for focal caliber narrowing or proximal fusiform swelling.",
+  "teaching_prompt": "Observe the uniform parallel cable-like fascicular bands of the Ulnar Nerve maintaining even caliber across the cubital groove floor.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX \u25c0 \u25b6 DIST \u00b7 Ulnar Nerve Long Axis",
+    "start": "Medial Margin",
+    "end": "Lateral Margin"
+  }
+}

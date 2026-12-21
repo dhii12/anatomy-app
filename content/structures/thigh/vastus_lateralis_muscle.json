@@ -1,0 +1,28 @@
+{
+  "id": "vastus_lateralis_muscle",
+  "name": "M. vastus lateralis",
+  "region": "thigh",
+  "category": "muscle",
+  "color": "#f43f5e",
+  "appears_in": [
+    "thigh_rf_trans_normal",
+    "thigh_quad_panoramic_trans"
+  ],
+  "how_to_find": "Largest quadriceps head wrapping along the lateral aspect of the thigh (screen-left in right anterior thigh transverse view) beneath the iliotibial tract, flanking M. rectus femoris and M. vastus intermedius.",
+  "us_appearance": "Broad hypoechoic unipennate/multipennate muscle architecture with prominent oblique echogenic fascial planes and a crisp deep aponeurosis against M. vastus intermedius.",
+  "function": "Primary lateral knee extensor and dynamic lateral stabilizer of the patella.",
+  "common_pathologies": [
+    "Lateral thigh contusion ('corked thigh' / charley horse)",
+    "Distal myotendinous strain",
+    "Lateral fascial herniation"
+  ],
+  "symptoms_suggesting_involvement": [
+    "Lateral thigh ache after blunt impact or high-volume endurance loading",
+    "Palpable intramuscular lump on contraction"
+  ],
+  "normal_measurements": "Mid-thigh thickness ~22\u201332 mm; cross-sectional area ~22\u201336 cm\u00b2 (largest quadriceps component).",
+  "scan_tips": "Rotate slightly laterally along the thigh curve to keep the superficial and deep aponeuroses perpendicular to the ultrasound beam.",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

@@ -1,0 +1,13 @@
+{
+  "id": "carpal_bone_cortex",
+  "name": "Carpal & Distal Radius Cortex",
+  "short_name": "Carpal / Radius Cortex",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "summary": "Osseous floor and margins of the wrist (distal radius, scaphoid, lunate, capitate, pisiform).",
+  "sonographic_appearance": "Razor-bright continuous hyperechoic cortical surfaces with crisp pitch-black posterior acoustic shadowing.",
+  "how_to_find": "Deep bony floor across all volar and dorsal wrist windows.",
+  "clinical_pearls": [
+    "Identify scaphoid (radial) and pisiform (ulnar) to verify you are at the exact proximal carpal tunnel inlet."
+  ]
+}

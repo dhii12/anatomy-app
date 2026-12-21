@@ -1,0 +1,13 @@
+{
+  "id": "sartorius_muscle",
+  "name": "Sartorius Muscle",
+  "short_name": "Sartorius",
+  "category": "muscle",
+  "color": "#fb7185",
+  "summary": "Longest strap muscle in the body originating from the ASIS and coursing obliquely across the anterior thigh forming the lateral border of the femoral triangle.",
+  "sonographic_appearance": "Well-circumscribed oval-to-fusiform hypoechoic muscle belly with fine hyperechoic fibroadipose septa ('starry night' short-axis pattern).",
+  "how_to_find": "Superficial lateral anterior thigh muscle sitting directly above the iliopsoas and lateral to the femoral nerve.",
+  "clinical_pearls": [
+    "Useful anatomical landmark for locating the lateral femoral cutaneous nerve (just superficial/lateral) and femoral nerve (just medial/deep)."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "knee_pat_long_normal",
+  "title": "Anterior Knee \u2014 Patellar Tendon & Hoffa's Fat Pad (Long Axis)",
+  "short_label": "Patellar Tendon \u00b7 Long Axis",
+  "region": "knee",
+  "scan_window_id": "knee_patellar",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.004,
+        "y": 0.006,
+        "z": 0.066
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": -0.029,
+        "z": 0.064
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.004,
+        "y": -0.064,
+        "z": 0.062
+      },
+      "normal": {
+        "x": -0.06,
+        "y": 0.04,
+        "z": 0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Keep knee flexed 20\u201330\u00b0 and bridge longitudinally from the inferior patellar apex (left) to the tibial tuberosity (right), gliding medial \u2194 lateral across the entire tendon.",
+  "teaching_prompt": "Observe the crisp uniform horizontal fibrillar Patellar Tendon (3\u20135 mm thick) spanning cleanly over mottled echogenic Hoffa's fat pad without proximal deep hypoechoic thickening.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (PATELLA) \u25c0 \u25b6 DIST (TIBIA) \u00b7 Patellar Tendon Long Axis",
+    "start": "Medial Border",
+    "end": "Lateral Border"
+  }
+}

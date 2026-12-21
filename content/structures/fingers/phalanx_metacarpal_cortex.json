@@ -1,0 +1,13 @@
+{
+  "id": "phalanx_metacarpal_cortex",
+  "name": "Metacarpal & Phalangeal Cortex",
+  "short_name": "Phalanx / Metacarpal",
+  "category": "bone",
+  "color": "#e2e8f0",
+  "summary": "Smooth convex articular heads and shafts of the metacarpals and proximal/middle/distal phalanges.",
+  "sonographic_appearance": "Razor-bright hyperechoic cortical outlines with dark joint clefts, thin dark hyaline cartilage rims, and pitch-black posterior shadowing.",
+  "how_to_find": "Deep osseous floor across all volar and dorsal finger scans.",
+  "clinical_pearls": [
+    "Inspect the dorsal & palmar cortical margins closely for tiny marginal erosions or avulsion fragments."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "a1_annular_pulley",
+  "name": "A1\u2013A2 Annular Pulleys",
+  "short_name": "A1 / A2 Pulley",
+  "category": "ligament",
+  "color": "#a855f7",
+  "summary": "Focal fibrous retinacular bands tethering the flexor tendons snugly against the metacarpal head and proximal phalanx.",
+  "sonographic_appearance": "Delicate thin (< 0.6 mm) hypoechoic arched hood directly overlying the superficial border of the flexor tendons at the MCP joint.",
+  "how_to_find": "Directly superficial to the FDS/FDP tendons at the palmar MCP joint line.",
+  "clinical_pearls": [
+    "Focal A1 pulley thickening (> 0.8\u20131.0 mm) with dynamic tendon catching confirms trigger finger (stenosing tenosynovitis)."
+  ]
+}

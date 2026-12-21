@@ -1,0 +1,87 @@
+{
+  "id": "rc_subscapularis_long_normal",
+  "title": "Real clinical clip — Subscapularis tendon (long axis)",
+  "short_label": "REAL · Subscapularis Long Axis",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_subscapularis",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 4.0,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.024,
+        "y": 0.068,
+        "z": 0.066
+      },
+      "normal": {
+        "x": -0.24,
+        "y": 0.05,
+        "z": 0.97
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.027,
+        "y": 0.038,
+        "z": 0.065
+      },
+      "normal": {
+        "x": -0.24,
+        "y": 0.05,
+        "z": 0.97
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.03,
+        "y": 0.008,
+        "z": 0.064
+      },
+      "normal": {
+        "x": -0.24,
+        "y": 0.05,
+        "z": 0.97
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Real scan from Selame et al. (Cureus 2021, CC BY 3.0): keep the probe transverse to the body (long axis to the subscapularis fibers) while externally rotating the arm to pull the broad fibrillar subscapularis out from under the coracoid.",
+  "teaching_prompt": "Watch the thick convex hyperechoic subscapularis tendon glide smoothly across the anterior lesser tuberosity beneath the anterior deltoid and thin subdeltoid bursa.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "REAL CLIP · LAT (LESSER TUB) ◀ ▶ MED (CORACOID) · Subscapularis Long Axis",
+    "start": "Clip Start",
+    "end": "Clip End"
+  },
+  "source_credit": {
+    "authors": "Selame LAJ, Matsas B, Krauss B, Goldsmith AJ, Shokoohi H",
+    "article": "A Stepwise Guide to Performing Shoulder Ultrasound: The Acromio-Clavicular Joint, Biceps, Subscapularis, Impingement, Supraspinatus Protocol",
+    "journal": "Cureus",
+    "year": 2021,
+    "pmcid": "PMC8553233",
+    "doi": "10.7759/cureus.18354",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_file": "cureus-0013-00000018354-i01.mp4",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8553233/",
+    "segment": "197.5s to 201.5s",
+    "depth_note": "approximate (not stated by source)",
+    "modifications": "Trimmed to label-free B-mode segment, cropped to remove PiP camera and black borders, resampled to 48 greyscale 640x480 WebP frames with calibrated interactive overlays. No anatomy altered."
+  }
+}

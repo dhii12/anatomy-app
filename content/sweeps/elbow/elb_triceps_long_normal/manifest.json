@@ -1,0 +1,72 @@
+{
+  "id": "elb_triceps_long_normal",
+  "title": "Posterior Elbow \u2014 Distal Triceps Tendon & Olecranon Fossa (Long Axis)",
+  "short_label": "Distal Triceps \u00b7 Long Axis",
+  "region": "elbow",
+  "scan_window_id": "elbow_distal_triceps",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 3.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": 0.002,
+        "y": 0.056,
+        "z": -0.044
+      },
+      "normal": {
+        "x": 0.04,
+        "y": 0.04,
+        "z": -0.99
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.002,
+        "y": 0.019,
+        "z": -0.046
+      },
+      "normal": {
+        "x": 0.04,
+        "y": 0.04,
+        "z": -0.99
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.002,
+        "y": -0.018,
+        "z": -0.048
+      },
+      "normal": {
+        "x": 0.04,
+        "y": 0.04,
+        "z": -0.99
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Flex elbow 90\u00b0, place linear transducer longitudinally over the posterior distal humerus to the olecranon tip; sweep medial \u2194 lateral across the entire insertion footprint.",
+  "teaching_prompt": "Check both the thick taut Distal Triceps Tendon inserting on the olecranon tip and the homogeneous Posterior Fat Pad resting flush inside the deep concave olecranon fossa.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "PROX (HUMERUS) \u25c0 \u25b6 DIST (OLECRANON) \u00b7 Posterior Elbow Long Axis",
+    "start": "Medial Margin",
+    "end": "Lateral Margin"
+  }
+}

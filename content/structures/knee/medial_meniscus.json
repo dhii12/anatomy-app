@@ -1,0 +1,13 @@
+{
+  "id": "medial_meniscus",
+  "name": "Medial Meniscus",
+  "short_name": "Medial Meniscus",
+  "category": "cartilage",
+  "color": "#06b6d4",
+  "summary": "C-shaped medial fibrocartilage load-distributor seated flush inside the medial tibiofemoral joint cleft.",
+  "sonographic_appearance": "Crisp homogeneous echogenic triangular wedge nestled tightly between the bright femoral condyle and tibial plateau cortices.",
+  "how_to_find": "Deep to the deep MCL fibers right inside the V-shaped medial tibiofemoral joint space.",
+  "clinical_pearls": [
+    "Meniscal extrusion > 3 mm medially past the cortical line in weight-bearing or supine view correlates with root tears or OA."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "heel_fat_pad",
+  "name": "Plantar Heel Fat Pad & FDB Muscle",
+  "short_name": "Heel Fat Pad",
+  "category": "soft_tissue",
+  "color": "#f59e0b",
+  "summary": "Specialized shock-absorbing fibro-adipose chambers superficial to the plantar fascia, plus flexor digitorum brevis deep to it.",
+  "sonographic_appearance": "Thick echogenic honeycomb adipose cushion superficially and darker striated flexor digitorum brevis muscle deep to the fascia.",
+  "how_to_find": "Directly superficial (fat pad) and immediately deep (FDB muscle) to the plantar fascia.",
+  "clinical_pearls": [
+    "Compare plantar fascia thickness directly against the asymptomatic contralateral heel."
+  ]
+}

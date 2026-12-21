@@ -1,0 +1,13 @@
+{
+  "id": "toe_flexor_tendons",
+  "name": "Flexor Digitorum Longus (FDL) & FHL Tendons",
+  "short_name": "FDL / FHL Tendon",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Plantar toe flexors coursing directly superficial to the plantar plates (FDL) and between the hallux sesamoids (FHL).",
+  "sonographic_appearance": "Crisp bright parallel fibrillar cord in long axis; bright round-oval tendon cradled between the sesamoids (FHL) or over the plantar plate (FDL).",
+  "how_to_find": "Directly superficial to the plantar plate (2nd toe) or nestled between the medial and lateral hallux sesamoids (1st toe).",
+  "clinical_pearls": [
+    "Gentle passive great-toe flexion confirms dynamic gliding of FHL through the intersesamoid groove."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "rc_infraspinatus_long_normal",
+  "title": "Real clinical clip — Infraspinatus tendon (long axis)",
+  "short_label": "REAL · Infraspinatus Long Axis",
+  "region": "shoulder",
+  "scan_window_id": "shoulder_infraspinatus",
+  "mode": "anatomical",
+  "orientation": "longitudinal",
+  "sweep_direction": "slide",
+  "is_synthetic": false,
+  "depth_cm": 4.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.048,
+        "y": 0.078,
+        "z": -0.074
+      },
+      "normal": {
+        "x": -0.34,
+        "y": 0.12,
+        "z": -0.93
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": -0.05,
+        "y": 0.045,
+        "z": -0.072
+      },
+      "normal": {
+        "x": -0.34,
+        "y": 0.12,
+        "z": -0.93
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": -0.052,
+        "y": 0.012,
+        "z": -0.07
+      },
+      "normal": {
+        "x": -0.34,
+        "y": 0.12,
+        "z": -0.93
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Real scan from Selame et al. (Cureus 2021, CC BY 3.0): place transducer horizontally over the posterior shoulder inferior to the scapular spine to sweep the infraspinatus tendon onto the posterior greater tuberosity.",
+  "teaching_prompt": "Observe the sleek hyperechoic central tendon of infraspinatus gliding deep to the posterior deltoid over the smooth convex posterior humeral head cortex and articular cartilage.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "REAL CLIP · MED (FOSSA) ◀ ▶ LAT (HUMERAL HEAD) · Infraspinatus Long Axis",
+    "start": "Clip Start",
+    "end": "Clip End"
+  },
+  "source_credit": {
+    "authors": "Selame LAJ, Matsas B, Krauss B, Goldsmith AJ, Shokoohi H",
+    "article": "A Stepwise Guide to Performing Shoulder Ultrasound: The Acromio-Clavicular Joint, Biceps, Subscapularis, Impingement, Supraspinatus Protocol",
+    "journal": "Cureus",
+    "year": 2021,
+    "pmcid": "PMC8553233",
+    "doi": "10.7759/cureus.18354",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_file": "cureus-0013-00000018354-i01.mp4",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8553233/",
+    "segment": "376.0s to 379.8s",
+    "depth_note": "approximate (not stated by source)",
+    "modifications": "Trimmed to label-free B-mode segment, cropped to remove PiP camera and black borders, resampled to 48 greyscale 640x480 WebP frames with calibrated interactive overlays. No anatomy altered."
+  }
+}

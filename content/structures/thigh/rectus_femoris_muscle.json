@@ -1,0 +1,30 @@
+{
+  "id": "rectus_femoris_muscle",
+  "name": "M. rectus femoris",
+  "region": "thigh",
+  "category": "muscle",
+  "color": "#14b8a6",
+  "appears_in": [
+    "thigh_rf_trans_normal",
+    "thigh_quad_panoramic_trans",
+    "thigh_quad_long_normal"
+  ],
+  "how_to_find": "Superficial anterior oval belly centered directly under the fascia lata at 12 o'clock over M. vastus intermedius, tapering smoothly distally into the superficial lamina of the quadriceps tendon.",
+  "us_appearance": "Hypoechoic bipennate muscle fascicles speckled with echogenic perimysial fibroadipose septa ('starry night' short axis, feathery pennate stripes long axis) and a bright central intramuscular aponeurosis (bull's-eye sign proximally).",
+  "function": "Only bi-articular quadriceps head: flexes the hip and extends the knee; primary sprint acceleration and kicking muscle.",
+  "common_pathologies": [
+    "Central aponeurosis ('bull's-eye') myotendinous strain",
+    "Myofascial epimysial tear / perifascial fluid",
+    "Proximal direct/reflected tendon avulsion",
+    "Intramuscular hematoma / myositis ossificans"
+  ],
+  "symptoms_suggesting_involvement": [
+    "Acute anterior thigh pop during sprinting or kicking",
+    "Pain with resisted knee extension or hip flexion"
+  ],
+  "normal_measurements": "Mid-thigh cross-sectional area ~8\u201314 cm\u00b2 in healthy young adults; thickness ~20\u201328 mm.",
+  "scan_tips": "Sweep completely from AIIS origin down to the distal myotendinous junction (~10 cm above the patella) in short axis to detect subtle central tendon delamination.",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}

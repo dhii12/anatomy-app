@@ -1,0 +1,13 @@
+{
+  "id": "internal_jugular_vein",
+  "name": "Internal Jugular Vein (IJV)",
+  "short_name": "Internal Jugular Vein",
+  "category": "vessel",
+  "color": "#3b82f6",
+  "summary": "Thin-walled compressible central vein lying anterolateral to the common carotid artery inside the carotid sheath.",
+  "sonographic_appearance": "Oval/triangular anechoic thin-walled lumen immediately anterolateral to the CCA that expands on Valsalva and collapses with light probe pressure.",
+  "how_to_find": "Superficial-lateral to the common carotid artery directly beneath the posterior belly of SCM.",
+  "clinical_pearls": [
+    "Always verify collapsibility and respiratory variation to distinguish the IJV cleanly from the pulsatile CCA."
+  ]
+}

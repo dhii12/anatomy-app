@@ -1,0 +1,72 @@
+{
+  "id": "fng_extensor_trans_normal",
+  "title": "Dorsal Finger \u2014 Extensor Tendon & Sagittal Bands (Short Axis)",
+  "short_label": "Extensor & Sagittal Bands \u00b7 Short Axis",
+  "region": "fingers",
+  "scan_window_id": "fingers_extensor_hood",
+  "mode": "anatomical",
+  "orientation": "transverse",
+  "sweep_direction": "slide",
+  "is_synthetic": true,
+  "depth_cm": 1.5,
+  "fps": 15,
+  "frame_count": 48,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "frame_folder": "frames",
+  "frame_pattern": "frame_{index:03d}.webp",
+  "label_track_file": "labels.json",
+  "spline_path": [
+    {
+      "point": {
+        "x": -0.016,
+        "y": 0.022,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": 0.08
+      },
+      "t": 0
+    },
+    {
+      "point": {
+        "x": 0.014,
+        "y": 0.021,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": 0.08
+      },
+      "t": 0.5
+    },
+    {
+      "point": {
+        "x": 0.044,
+        "y": 0.02,
+        "z": 0.002
+      },
+      "normal": {
+        "x": 0.0,
+        "y": 0.99,
+        "z": 0.08
+      },
+      "t": 1
+    }
+  ],
+  "probe_guidance": "Scan transversely across the dorsal MCP knuckle while the patient slowly makes a fist \u2014 confirm the extensor tendon remains centered between the bilateral sagittal bands.",
+  "teaching_prompt": "Highlight Extensor Hood to see the flat central extensor tendon centered directly atop the MCP head with symmetric radial & ulnar sagittal band wings draping both sides.",
+  "habitus": "normal",
+  "sex": "neutral",
+  "correlate_id": null,
+  "axis_label": {
+    "marker": "RAD SAGITTAL BAND \u25c0 \u25b6 ULN SAGITTAL BAND \u00b7 Dorsal MCP Short Axis",
+    "start": "Proximal Knuckle",
+    "end": "Distal MCP"
+  }
+}

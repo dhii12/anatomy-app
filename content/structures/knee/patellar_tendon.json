@@ -1,0 +1,13 @@
+{
+  "id": "patellar_tendon",
+  "name": "Patellar Tendon (Ligament) & Hoffa's Fat Pad",
+  "short_name": "Patellar Tendon",
+  "category": "tendon",
+  "color": "#14b8a6",
+  "summary": "Stout parallel collagen cord transmitting extensor force from the inferior patellar pole to the tibial tuberosity.",
+  "sonographic_appearance": "Crisp uniform horizontal bright parallel fibrillar band (3\u20135 mm thick) bridging patella to tibia over mottled echogenic Hoffa's fat pad.",
+  "how_to_find": "Anterior infrapatellar region in 20\u201330\u00b0 flexion from inferior patellar apex straight down to tibial tuberosity.",
+  "clinical_pearls": [
+    "Proximal deep-central hypoechoic thickening at the inferior patellar pole is the classic hallmark of jumper's knee."
+  ]
+}

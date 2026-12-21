@@ -1,0 +1,13 @@
+{
+  "id": "palmar_digital_nv",
+  "name": "Proper Palmar Digital Artery & Nerve",
+  "short_name": "Digital NV Bundle",
+  "category": "nerve",
+  "color": "#eab308",
+  "summary": "Paired radial and ulnar neurovascular bundles supplying sensation and perfusion to each digit.",
+  "sonographic_appearance": "Tiny round jet-black pulsatile artery paired snugly with a fine fascicular/honeycomb digital nerve flanking each side of the flexor sheath.",
+  "how_to_find": "Lateral palmar gutters immediately radial and ulnar to the flexor tendons along the proximal phalanx.",
+  "clinical_pearls": [
+    "Use ultra-light probe pressure \u2014 even minimal compression collapses the tiny palmar digital artery!"
+  ]
+}

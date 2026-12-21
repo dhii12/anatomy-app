@@ -1,0 +1,29 @@
+{
+  "id": "neck_vessels_trans_01",
+  "region": "neck",
+  "view": "Neck vessels (CCA / IJV) - transverse",
+  "orientation": "transverse",
+  "sweepDirection": "inferior-to-superior",
+  "frameCount": 0,
+  "fps": 30,
+  "frames": null,
+  "crop": null,
+  "probeTrack": {
+    "mesh": "neck_skin",
+    "points": [
+      [-0.040, -0.048, 0.040],
+      [-0.042, 0.002, 0.038],
+      [-0.044, 0.048, 0.034]
+    ],
+    "longAxis": [-0.04, 0.995, -0.05],
+    "t0": 0.0,
+    "t1": 1.0,
+    "startLabel": "Supraclavicular CCA",
+    "endLabel": "Carotid bifurcation"
+  },
+  "labelTrack": null,
+  "presets": [],
+  "source": null,
+  "status": "placeholder_awaiting_derek_scan",
+  "placeholderNote": "Awaiting a continuous normal transverse carotid / internal jugular vein cine sweep (Derek's own recording or an approved CC BY / CC0 source)."
+}

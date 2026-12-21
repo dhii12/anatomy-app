@@ -1,0 +1,25 @@
+{
+  "id": "deltoid_muscle",
+  "name": "Deltoid muscle",
+  "region": "shoulder",
+  "category": "muscle",
+  "color": "#22c55e",
+  "appears_in": [
+    "rc_supraspinatus_trans_normal",
+    "rc_supraspinatus_long_normal",
+    "rc_biceps_trans_normal",
+    "rc_biceps_long_normal",
+    "rc_subscapularis_long_normal",
+    "rc_infraspinatus_long_normal"
+  ],
+  "how_to_find": "Broad mid-grey muscular layer immediately deep to the subcutaneous fat, showing bright fibroadipose septa.",
+  "us_appearance": "PLACEHOLDER — Derek to confirm",
+  "function": "PLACEHOLDER — Derek to confirm",
+  "common_pathologies": ["PLACEHOLDER — Derek to confirm"],
+  "symptoms_suggesting_involvement": ["PLACEHOLDER — Derek to confirm"],
+  "normal_measurements": "PLACEHOLDER — Derek to confirm",
+  "scan_tips": "PLACEHOLDER — Derek to confirm",
+  "audio": null,
+  "reviewed_by": "Derek Hii",
+  "reviewed_on": null
+}
